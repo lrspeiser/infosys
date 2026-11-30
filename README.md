@@ -33,3 +33,8 @@ videos/
 ```
 
 Rendered frames and mixed soundtracks are rebuilt by each video's `build.sh` and are not kept in git.
+
+
+## 29-story vertical series
+
+See the [episode catalog](series/README.md) and [production guide](SERIES_PRODUCTION.md). The existing GPS movie and its original workflow are unchanged. The new shared runner is `python3 tools/series_video.py`.
