@@ -1,0 +1,263 @@
+[
+  {
+    "id": 1,
+    "slug": "sputnik-flip-60",
+    "title": "THE FLIP",
+    "category": "Space & navigation",
+    "hook": "How a satellite's beep became a way to find yourself",
+    "script": "videos/sputnik-flip-60/script.md",
+    "input": "videos/sputnik-flip-60/episode.json"
+  },
+  {
+    "id": 2,
+    "slug": "cosmic-pigeons",
+    "title": "THE NOISE",
+    "category": "Astronomy",
+    "hook": "Why two pigeons helped reveal the early universe",
+    "script": "videos/cosmic-pigeons/script.md",
+    "input": "videos/cosmic-pigeons/episode.json"
+  },
+  {
+    "id": 3,
+    "slug": "vela-starbursts",
+    "title": "THE WRONG FLASH",
+    "category": "Astronomy",
+    "hook": "How treaty-monitoring satellites discovered cosmic explosions",
+    "script": "videos/vela-starbursts/script.md",
+    "input": "videos/vela-starbursts/episode.json"
+  },
+  {
+    "id": 4,
+    "slug": "hamming-code",
+    "title": "THE COMPUTER THAT FIXED ITSELF",
+    "category": "Computing",
+    "hook": "A ruined weekend inspired error-correcting codes",
+    "script": "videos/hamming-code/script.md",
+    "input": "videos/hamming-code/episode.json"
+  },
+  {
+    "id": 5,
+    "slug": "magnetic-seafloor",
+    "title": "THE OCEAN'S TAPE RECORDER",
+    "category": "Earth science",
+    "hook": "The seafloor recorded the movement of continents",
+    "script": "videos/magnetic-seafloor/script.md",
+    "input": "videos/magnetic-seafloor/episode.json"
+  },
+  {
+    "id": 6,
+    "slug": "crispr-bacterial-memory",
+    "title": "THE BACTERIAL LIBRARY",
+    "category": "Biology",
+    "hook": "Bacteria kept a record of their attackers, inspiring gene editing",
+    "script": "videos/crispr-bacterial-memory/script.md",
+    "input": "videos/crispr-bacterial-memory/episode.json"
+  },
+  {
+    "id": 7,
+    "slug": "pulsar-scruff",
+    "title": "LITTLE GREEN MEN",
+    "category": "Astronomy",
+    "hook": "A tiny scribble on a chart revealed a cosmic lighthouse",
+    "script": "videos/pulsar-scruff/script.md",
+    "input": "videos/pulsar-scruff/episode.json"
+  },
+  {
+    "id": 8,
+    "slug": "pyramid-muons",
+    "title": "THE INVISIBLE ROOM",
+    "category": "Archaeology & physics",
+    "hook": "How cosmic rays revealed an unknown void inside a pyramid",
+    "script": "videos/pyramid-muons/script.md",
+    "input": "videos/pyramid-muons/episode.json"
+  },
+  {
+    "id": 9,
+    "slug": "ct-reconstruction",
+    "title": "THE INVISIBLE SLICE",
+    "category": "Medicine & mathematics",
+    "hook": "How adding up shadows gave doctors a picture inside the body",
+    "script": "videos/ct-reconstruction/script.md",
+    "input": "videos/ct-reconstruction/episode.json"
+  },
+  {
+    "id": 10,
+    "slug": "computer-moth",
+    "title": "THE ACTUAL BUG",
+    "category": "Computing & language",
+    "hook": "Why a real moth became the world's most famous software bug",
+    "script": "videos/computer-moth/script.md",
+    "input": "videos/computer-moth/episode.json"
+  },
+  {
+    "id": 11,
+    "slug": "tizard-mission",
+    "title": "THE SECRET SUITCASE",
+    "category": "History & invention",
+    "hook": "How Britain shared scientific secrets with America in 1940",
+    "script": "videos/tizard-mission/script.md",
+    "input": "videos/tizard-mission/episode.json"
+  },
+  {
+    "id": 12,
+    "slug": "microwave-oven",
+    "title": "THE MELTED SNACK",
+    "category": "Invention",
+    "hook": "A radar engineer noticed that microwaves could cook food",
+    "script": "videos/microwave-oven/script.md",
+    "input": "videos/microwave-oven/episode.json"
+  },
+  {
+    "id": 13,
+    "slug": "grok-from-mars",
+    "title": "A WORD FROM MARS",
+    "category": "Language & technology",
+    "hook": "A fictional Martian word became the name of an AI",
+    "script": "videos/grok-from-mars/script.md",
+    "input": "videos/grok-from-mars/episode.json"
+  },
+  {
+    "id": 14,
+    "slug": "bluetooth-viking",
+    "title": "THE VIKING IN YOUR PHONE",
+    "category": "Language & technology",
+    "hook": "Bluetooth's name and logo come from a medieval king",
+    "script": "videos/bluetooth-viking/script.md",
+    "input": "videos/bluetooth-viking/episode.json"
+  },
+  {
+    "id": 15,
+    "slug": "barcode-in-sand",
+    "title": "LINES IN THE SAND",
+    "category": "Invention & retail",
+    "hook": "Morse code on a beach inspired the barcode",
+    "script": "videos/barcode-in-sand/script.md",
+    "input": "videos/barcode-in-sand/episode.json"
+  },
+  {
+    "id": 16,
+    "slug": "shipping-container",
+    "title": "THE BOX THAT CHANGED THE WORLD",
+    "category": "Business & logistics",
+    "hook": "A trucker's idea transformed global shipping",
+    "script": "videos/shipping-container/script.md",
+    "input": "videos/shipping-container/episode.json"
+  },
+  {
+    "id": 17,
+    "slug": "michelin-stars",
+    "title": "WHY TIRES RATE RESTAURANTS",
+    "category": "Business & culture",
+    "hook": "A tire company created one of the world's famous dining guides",
+    "script": "videos/michelin-stars/script.md",
+    "input": "videos/michelin-stars/episode.json"
+  },
+  {
+    "id": 18,
+    "slug": "guinness-records",
+    "title": "THE ARGUMENT BOOK",
+    "category": "Business & culture",
+    "hook": "An argument about birds inspired a record book",
+    "script": "videos/guinness-records/script.md",
+    "input": "videos/guinness-records/episode.json"
+  },
+  {
+    "id": 19,
+    "slug": "monopoly-paradox",
+    "title": "THE GAME THAT BACKFIRED",
+    "category": "History & business",
+    "hook": "The game intended to expose landlord advantages evolved into Monopoly",
+    "script": "videos/monopoly-paradox/script.md",
+    "input": "videos/monopoly-paradox/episode.json"
+  },
+  {
+    "id": 20,
+    "slug": "toyota-supermarket",
+    "title": "THE SUPERMARKET FACTORY",
+    "category": "Operations & business",
+    "hook": "Toyota adapted the supermarket restocking idea to manufacturing",
+    "script": "videos/toyota-supermarket/script.md",
+    "input": "videos/toyota-supermarket/episode.json"
+  },
+  {
+    "id": 21,
+    "slug": "post-it-glue",
+    "title": "THE GLUE THAT WOULDN'T STICK",
+    "category": "Invention & business",
+    "hook": "A disappointing adhesive became a useful removable note",
+    "script": "videos/post-it-glue/script.md",
+    "input": "videos/post-it-glue/episode.json"
+  },
+  {
+    "id": 22,
+    "slug": "railroad-time",
+    "title": "THE DAY OF TWO NOONS",
+    "category": "History & society",
+    "hook": "Railroad scheduling changed how towns kept time",
+    "script": "videos/railroad-time/script.md",
+    "input": "videos/railroad-time/episode.json"
+  },
+  {
+    "id": 23,
+    "slug": "tube-map",
+    "title": "THE BETTER WRONG MAP",
+    "category": "Design",
+    "hook": "Harry Beck improved navigation by distorting geography",
+    "script": "videos/tube-map/script.md",
+    "input": "videos/tube-map/episode.json"
+  },
+  {
+    "id": 24,
+    "slug": "impressionism-insult",
+    "title": "THE INSULT THAT STUCK",
+    "category": "Art & culture",
+    "hook": "A sarcastic review helped name Impressionism",
+    "script": "videos/impressionism-insult/script.md",
+    "input": "videos/impressionism-insult/episode.json"
+  },
+  {
+    "id": 25,
+    "slug": "robot-word",
+    "title": "THE FIRST ROBOT",
+    "category": "Language & theater",
+    "hook": "A Czech play gave engineers the word robot",
+    "script": "videos/robot-word/script.md",
+    "input": "videos/robot-word/episode.json"
+  },
+  {
+    "id": 26,
+    "slug": "jogbra-invention",
+    "title": "THE UNLIKELY SPORTS BRA",
+    "category": "Design & society",
+    "hook": "Two jockstraps helped inspire a new form of sportswear",
+    "script": "videos/jogbra-invention/script.md",
+    "input": "videos/jogbra-invention/episode.json"
+  },
+  {
+    "id": 27,
+    "slug": "coffee-pot-webcam",
+    "title": "THE INTERNET'S COFFEE POT",
+    "category": "Computing",
+    "hook": "Scientists avoiding a wasted walk created an iconic webcam",
+    "script": "videos/coffee-pot-webcam/script.md",
+    "input": "videos/coffee-pot-webcam/episode.json"
+  },
+  {
+    "id": 28,
+    "slug": "recaptcha-books",
+    "title": "THE INTERNET'S FREE OCR",
+    "category": "Computing & culture",
+    "hook": "CAPTCHA typing became a way to digitize books",
+    "script": "videos/recaptcha-books/script.md",
+    "input": "videos/recaptcha-books/episode.json"
+  },
+  {
+    "id": 29,
+    "slug": "paper-tape-code",
+    "title": "WHEN CODE WAS PAPER",
+    "category": "Computing & language",
+    "hook": "Patches, loops and reusable routines once had physical forms",
+    "script": "videos/paper-tape-code/script.md",
+    "input": "videos/paper-tape-code/episode.json"
+  }
+]

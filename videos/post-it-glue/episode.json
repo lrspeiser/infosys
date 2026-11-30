@@ -1,0 +1,98 @@
+{
+  "id": 21,
+  "slug": "post-it-glue",
+  "title": "THE GLUE THAT WOULDN'T STICK",
+  "category": "Invention & business",
+  "hook": "A disappointing adhesive became a useful removable note",
+  "twist": "A weakness in one use is the ideal property in another.",
+  "sources": [
+    "https://www.3m.com/3M/en_US/consumer-us/stories/full-story/?storyid=e9f444d3-a5c5-46f1-a34b-082ff275aa7d"
+  ],
+  "fact_notes": "Silver developed microsphere adhesive in 1968; Fry found a use for removable bookmarks; nationwide Post-it launch 1980. Not a failed experiment in every sense.",
+  "music_prompt": "Light chamber pizzicato, soft paper percussion, sunny resolution.",
+  "scenes": [
+    {
+      "label": "Wrong kind of glue",
+      "props": [
+        "glue",
+        "note"
+      ],
+      "motion": "flip",
+      "vo": "A scientist trying to create a strong adhesive invented one that could be pulled apart again. That apparent weakness eventually became a product people use everywhere.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "Wrong kind of glue. Engraved paper cutouts: glue and note. A hinged paper panel pivots on a brass pin to reveal the second piece. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "A curious invention",
+      "props": [
+        "person",
+        "glue"
+      ],
+      "motion": "pulse",
+      "vo": "At 3M in nineteen sixty-eight, Spencer Silver developed tiny adhesive microspheres that would stick to a surface but could be removed and reused.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "A curious invention. Engraved paper cutouts: person and glue. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "No obvious use",
+      "props": [
+        "note",
+        "book"
+      ],
+      "motion": "slide",
+      "vo": "For years, Silver shared the idea with colleagues, looking for an application. Another 3M scientist, Art Fry, had a very different problem.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "No obvious use. Engraved paper cutouts: note and book. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The choir bookmark",
+      "props": [
+        "book",
+        "note"
+      ],
+      "motion": "flip",
+      "vo": "Fry sang in a choir and was frustrated when bookmarks slipped out of his hymnal. Silver's weak adhesive could keep a bookmark in place without damaging the pages.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "The choir bookmark. Engraved paper cutouts: book and note. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The perfect weakness",
+      "props": [
+        "note",
+        "glue"
+      ],
+      "motion": "scan",
+      "vo": "The team developed removable notes. They would stick reliably enough to stay put, but could be lifted off and moved without the permanence of ordinary glue.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "The perfect weakness. Engraved paper cutouts: note and glue. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A failure reframed",
+      "props": [
+        "note",
+        "book"
+      ],
+      "motion": "rise",
+      "vo": "Post-it Notes became a success because of the very property that made the glue unsuitable for stronger bonds. The question changed from what's wrong with it to what's it good for?",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "A failure reframed. Engraved paper cutouts: note and book. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

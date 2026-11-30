@@ -1,0 +1,99 @@
+{
+  "id": 23,
+  "slug": "tube-map",
+  "title": "THE BETTER WRONG MAP",
+  "category": "Design",
+  "hook": "Harry Beck improved navigation by distorting geography",
+  "twist": "Optimize information for the user's question, not literal geographic fidelity.",
+  "sources": [
+    "https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/",
+    "https://shop.ltmuseum.co.uk/products/harry-beck-underground-map-1933"
+  ],
+  "fact_notes": "Beck devised diagram 1931, issued 1933. Electrical-diagram analogy; schematic not actual historic copyrighted map reproduction.",
+  "music_prompt": "Urban chamber jazz, soft station rhythm, clean resolving motif.",
+  "scenes": [
+    {
+      "label": "A deliberately wrong map",
+      "props": [
+        "map",
+        "train"
+      ],
+      "motion": "slide",
+      "vo": "One of the world's most influential maps is deliberately inaccurate. In the early nineteen thirties, London's Underground map was getting harder and harder to read.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "A deliberately wrong map. Engraved paper cutouts: map and train. A visible brass track and pull-tab carry the second piece toward the first. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Too much information",
+      "props": [
+        "map",
+        "person"
+      ],
+      "motion": "scan",
+      "vo": "A geographically accurate map showed where every station really was. But passengers mostly needed to know which stations connected, and where to change trains.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Too much information. Engraved paper cutouts: map and person. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The engineer's insight",
+      "props": [
+        "circuit",
+        "map"
+      ],
+      "motion": "flip",
+      "vo": "Engineering draftsman Harry Beck realized an electrical diagram offered a better model. He straightened routes, spaced stations more evenly, and emphasized how lines connected.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "The engineer's insight. Engraved paper cutouts: circuit and map. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Straighten the city",
+      "props": [
+        "map",
+        "circuit"
+      ],
+      "motion": "slide",
+      "vo": "His new diagram distorted distance and direction. The Underground initially doubted the idea, but the public took to the map when it appeared in nineteen thirty-three.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Straighten the city. Engraved paper cutouts: map and circuit. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A global design",
+      "props": [
+        "train",
+        "circuit"
+      ],
+      "motion": "rise",
+      "vo": "The approach inspired transit maps around the world. Geography still matters when you're walking, but for choosing a route underground, connections are often what matter most.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "A global design. Engraved paper cutouts: train and circuit. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The useful distortion",
+      "props": [
+        "map",
+        "check"
+      ],
+      "motion": "rise",
+      "vo": "Beck showed that removing some accurate information can make an explanation more useful. The best map isn't always the one that looks most like the world.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "The useful distortion. Engraved paper cutouts: map and check. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

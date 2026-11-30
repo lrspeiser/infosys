@@ -1,0 +1,99 @@
+{
+  "id": 8,
+  "slug": "pyramid-muons",
+  "title": "THE INVISIBLE ROOM",
+  "category": "Archaeology & physics",
+  "hook": "How cosmic rays revealed an unknown void inside a pyramid",
+  "twist": "Use naturally occurring penetrating particles to map missing stone.",
+  "sources": [
+    "https://doi.org/10.1038/nature24647",
+    "https://irfu.cea.fr/dphn/en/Phocea/Vie_des_labos/Ast/ast.php?id_ast=4525&t=fait_marquant"
+  ],
+  "fact_notes": "2017 Big Void at least 30 m long; purpose and exact shape not established. Diagram is schematic, not an architectural reconstruction.",
+  "music_prompt": "Desert-inspired strings, soft ticking, restrained wonder.",
+  "scenes": [
+    {
+      "label": "A sealed mystery",
+      "props": [
+        "pyramid",
+        "stars"
+      ],
+      "motion": "rise",
+      "vo": "How do you look inside the Great Pyramid without removing a single stone? You borrow a particle beam from outer space.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "A sealed mystery. Engraved paper cutouts: pyramid and stars. Parallel-fold struts raise the second paper piece from the stage. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Rain from space",
+      "props": [
+        "stars",
+        "muons"
+      ],
+      "motion": "scan",
+      "vo": "Cosmic rays strike Earth's atmosphere and produce particles called muons. Many reach the ground and can pass through thick stone.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Rain from space. Engraved paper cutouts: stars and muons. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Count the survivors",
+      "props": [
+        "pyramid",
+        "detector"
+      ],
+      "motion": "scan",
+      "vo": "Stone absorbs or scatters some muons. If more particles reach a detector from one direction than expected, there may be less stone along that path.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Count the survivors. Engraved paper cutouts: pyramid and detector. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "An ancient X-ray",
+      "props": [
+        "muons",
+        "pyramid"
+      ],
+      "motion": "slide",
+      "vo": "Researchers placed detectors inside and outside the pyramid. By counting particles over months, the ScanPyramids team looked for hidden gaps in the rock.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "An ancient X-ray. Engraved paper cutouts: muons and pyramid. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A big void",
+      "props": [
+        "pyramid",
+        "void"
+      ],
+      "motion": "flip",
+      "vo": "In twenty seventeen, three independent detection methods confirmed a previously unknown void at least thirty meters long above the Grand Gallery. Its purpose remains unknown.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "A big void. Engraved paper cutouts: pyramid and void. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Let the sky do the work",
+      "props": [
+        "pyramid",
+        "stars"
+      ],
+      "motion": "rise",
+      "vo": "The scientists didn't drill into the pyramid or build an enormous X-ray machine. The universe had supplied the particles, and an ancient monument supplied the mystery.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "Let the sky do the work. Engraved paper cutouts: pyramid and stars. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": 14,
+  "slug": "bluetooth-viking",
+  "title": "THE VIKING IN YOUR PHONE",
+  "category": "Language & technology",
+  "hook": "Bluetooth's name and logo come from a medieval king",
+  "twist": "A historical unifier becomes a metaphor for technical interoperability.",
+  "sources": [
+    "https://www.bluetooth.com/about-us/Bluetooth-origin/"
+  ],
+  "fact_notes": "Harald's unification is a historical analogy; the proposed dead-tooth origin is traditional. Logo is Hagall and Bjarkan bind rune.",
+  "music_prompt": "Nordic plucked strings, subtle hand drum, modern synth sparkle.",
+  "scenes": [
+    {
+      "label": "An ancient signature",
+      "props": [
+        "phone",
+        "rune"
+      ],
+      "motion": "pulse",
+      "vo": "There's a Viking king's signature hiding in the Bluetooth symbol on your phone. And the connection has nothing to do with wireless technology existing a thousand years ago.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "An ancient signature. Engraved paper cutouts: phone and rune. A mechanical crank makes the second paper piece expand and contract gently. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Harald Bluetooth",
+      "props": [
+        "crown",
+        "map"
+      ],
+      "motion": "rise",
+      "vo": "In the tenth century, King Harald Bluetooth united territories in Scandinavia. In the nineteen nineties, technology companies faced a different sort of unification problem.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Harald Bluetooth. Engraved paper cutouts: crown and map. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Devices won't talk",
+      "props": [
+        "phone",
+        "computer"
+      ],
+      "motion": "scan",
+      "vo": "Computers and mobile phones needed a common short-range wireless standard. Intel engineer Jim Kardach suggested Bluetooth as a temporary code name for the collaboration.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Devices won't talk. Engraved paper cutouts: phone and computer. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A name that stuck",
+      "props": [
+        "crown",
+        "phone"
+      ],
+      "motion": "flip",
+      "vo": "Harald had united people; the new technology would unite devices. Other proposed names ran into practical naming problems, and Bluetooth stuck.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "A name that stuck. Engraved paper cutouts: crown and phone. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The initials",
+      "props": [
+        "rune",
+        "crown"
+      ],
+      "motion": "slide",
+      "vo": "The logo goes even further. It combines two ancient runic letters, Hagall and Bjarkan, representing Harald's initials. Two separate shapes become one symbol.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "The initials. Engraved paper cutouts: rune and crown. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Modern connections",
+      "props": [
+        "phone",
+        "headphones"
+      ],
+      "motion": "pulse",
+      "vo": "Every time you connect wireless headphones, you see a little piece of medieval history. A Viking king became the unlikely mascot of interoperability.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "Modern connections. Engraved paper cutouts: phone and headphones. A mechanical crank makes the second paper piece expand and contract gently. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

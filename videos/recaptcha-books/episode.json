@@ -1,0 +1,99 @@
+{
+  "id": 28,
+  "slug": "recaptcha-books",
+  "title": "THE INTERNET'S FREE OCR",
+  "category": "Computing & culture",
+  "hook": "CAPTCHA typing became a way to digitize books",
+  "twist": "Convert an unavoidable verification task into distributed useful work.",
+  "sources": [
+    "https://doi.org/10.1126/science.1160379",
+    "https://www.cs.cmu.edu/~biglou/"
+  ],
+  "fact_notes": "Original 2007-era reCAPTCHA used known and unknown scanned words, with multiple human answers; modern challenges often work differently.",
+  "music_prompt": "Quick typewriter rhythm, paper textures, optimistic orchestral build.",
+  "scenes": [
+    {
+      "label": "A familiar annoyance",
+      "props": [
+        "computer",
+        "letters"
+      ],
+      "motion": "scan",
+      "vo": "Remember typing distorted words just to prove you weren't a robot? One team realized that this tiny internet annoyance could also solve a much bigger problem.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "A familiar annoyance. Engraved paper cutouts: computer and letters. A slotted brass rail sweeps a red index mark across the illustration. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Machines can't read everything",
+      "props": [
+        "book",
+        "letters"
+      ],
+      "motion": "flip",
+      "vo": "Libraries were scanning old books, but optical character recognition software struggled with smudged, faded or unusual print. Many words remained unreadable to computers.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Machines can't read everything. Engraved paper cutouts: book and letters. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Two problems, one solution",
+      "props": [
+        "computer",
+        "book"
+      ],
+      "motion": "slide",
+      "vo": "Luis von Ahn and his colleagues realized that people already spent time solving CAPTCHAs. Why not let those people identify words that book-scanning software couldn't read?",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Two problems, one solution. Engraved paper cutouts: computer and book. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "One known, one unknown",
+      "props": [
+        "letters",
+        "check"
+      ],
+      "motion": "scan",
+      "vo": "The early reCAPTCHA system could show a known word to verify the user and an unknown scanned word to collect an answer. Multiple people helped establish consensus.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "One known, one unknown. Engraved paper cutouts: letters and check. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Thousands of tiny contributions",
+      "props": [
+        "book",
+        "globe"
+      ],
+      "motion": "rise",
+      "vo": "Together, the small answers helped transcribe text from historical books and newspapers. No individual had to volunteer hours of their time.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "Thousands of tiny contributions. Engraved paper cutouts: book and globe. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Use the effort twice",
+      "props": [
+        "computer",
+        "book"
+      ],
+      "motion": "rise",
+      "vo": "Instead of making verification purely wasted effort, reCAPTCHA put human intelligence to work. It connected millions of tiny tasks to the larger job of preserving written history.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "Use the effort twice. Engraved paper cutouts: computer and book. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

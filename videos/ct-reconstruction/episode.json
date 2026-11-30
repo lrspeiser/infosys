@@ -1,0 +1,99 @@
+{
+  "id": 9,
+  "slug": "ct-reconstruction",
+  "title": "THE INVISIBLE SLICE",
+  "category": "Medicine & mathematics",
+  "hook": "How adding up shadows gave doctors a picture inside the body",
+  "twist": "Reconstruct hidden structure using measurements from many angles.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10644676/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK546157/"
+  ],
+  "fact_notes": "Cormack independently worked on transmission reconstruction; Hounsfield and James Ambrose made the first clinical head scan in 1971. Number grid is a teaching analogy, not a documented exact scene.",
+  "music_prompt": "Precise mechanical pulse, warm piano, quiet human resolution.",
+  "scenes": [
+    {
+      "label": "An impossible photograph",
+      "props": [
+        "grid",
+        "body"
+      ],
+      "motion": "scan",
+      "vo": "How can you photograph the inside of a human body without opening it? Start with a puzzle: can you recover hidden numbers from their sums?",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "An impossible photograph. Engraved paper cutouts: grid and body. A slotted brass rail sweeps a red index mark across the illustration. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Rows and columns",
+      "props": [
+        "grid",
+        "detector"
+      ],
+      "motion": "scan",
+      "vo": "Imagine a grid of unknown numbers. Add each row, each column and many angled lines. With enough measurements, mathematics can reconstruct the hidden pattern.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Rows and columns. Engraved paper cutouts: grid and detector. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "From numbers to tissue",
+      "props": [
+        "body",
+        "grid"
+      ],
+      "motion": "flip",
+      "vo": "X-rays passing through tissue behave similarly. Physicist Allan Cormack developed the mathematics of reconstructing an object's interior from measurements made outside it.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "From numbers to tissue. Engraved paper cutouts: body and grid. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A rotating scanner",
+      "props": [
+        "scanner",
+        "body"
+      ],
+      "motion": "orbit",
+      "vo": "Independently, engineer Godfrey Hounsfield built a scanner at EMI. X-ray measurements from different angles went into a computer, which reconstructed a cross-sectional image.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "A rotating scanner. Engraved paper cutouts: scanner and body. A brass circular track and a paper clip guide the second piece around the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The first patient",
+      "props": [
+        "scanner",
+        "brain"
+      ],
+      "motion": "scan",
+      "vo": "In nineteen seventy-one, Hounsfield and radiologist James Ambrose used the system to image a patient's brain. Doctors could see structures ordinary X-rays couldn't separate.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "The first patient. Engraved paper cutouts: scanner and brain. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A new way to see",
+      "props": [
+        "brain",
+        "medal"
+      ],
+      "motion": "rise",
+      "vo": "Hounsfield and Cormack shared the nineteen seventy-nine Nobel Prize. The CT scanner turns a collection of shadows into a view inside the body.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "A new way to see. Engraved paper cutouts: brain and medal. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

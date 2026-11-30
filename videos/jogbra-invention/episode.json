@@ -1,0 +1,99 @@
+{
+  "id": 26,
+  "slug": "jogbra-invention",
+  "title": "THE UNLIKELY SPORTS BRA",
+  "category": "Design & society",
+  "hook": "Two jockstraps helped inspire a new form of sportswear",
+  "twist": "Recognize an unmet need and repurpose an existing design for it.",
+  "sources": [
+    "https://apnews.com/article/1ce46b856480a31de611cbde93984aec",
+    "https://sirismm.si.edu/EADpdfs/NMAH.AC.1315.pdf"
+  ],
+  "fact_notes": "Lisa Lindahl, Polly Smith and Hinda Miller developed Jogbra in 1977. Use flat garment diagrams on paper and runners, no body-focused imagery.",
+  "music_prompt": "Upbeat running rhythm, sewing-machine-like percussion, uplifting finish.",
+  "scenes": [
+    {
+      "label": "An everyday obstacle",
+      "props": [
+        "runner",
+        "garment"
+      ],
+      "motion": "slide",
+      "vo": "In nineteen seventy-seven, Lisa Lindahl loved running. But ordinary bras could be painful and uncomfortable during exercise, and there wasn't a good alternative in stores.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "An everyday obstacle. Engraved paper cutouts: runner and garment. A visible brass track and pull-tab carry the second piece toward the first. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "The joke",
+      "props": [
+        "garment",
+        "runner"
+      ],
+      "motion": "flip",
+      "vo": "A joking suggestion that women needed the equivalent of a jockstrap sparked an idea. Existing athletic equipment already solved a different problem of support during movement.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "The joke. Engraved paper cutouts: garment and runner. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Try it with fabric",
+      "props": [
+        "garment",
+        "scissors"
+      ],
+      "motion": "slide",
+      "vo": "Costume designer Polly Smith experimented by sewing two jockstraps together. Lindahl tested prototypes while running, looking for support without uncomfortable hardware or seams.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Try it with fabric. Engraved paper cutouts: garment and scissors. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Make it practical",
+      "props": [
+        "garment",
+        "check"
+      ],
+      "motion": "scan",
+      "vo": "Hinda Miller joined the effort, and the three developed a supportive garment designed specifically for exercise. Their product became known as the Jogbra.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Make it practical. Engraved paper cutouts: garment and check. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A growing opportunity",
+      "props": [
+        "runner",
+        "garment"
+      ],
+      "motion": "rise",
+      "vo": "As more women participated in sports, specialized athletic clothing became increasingly important. The sports bra helped make exercise more comfortable and accessible for many people.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "A growing opportunity. Engraved paper cutouts: runner and garment. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "An overlooked problem",
+      "props": [
+        "runner",
+        "medal"
+      ],
+      "motion": "rise",
+      "vo": "The breakthrough began with an overlooked need, a ridiculous-sounding idea and practical sewing. They didn't simply redesign a bra. They designed for what athletes actually did.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "An overlooked problem. Engraved paper cutouts: runner and medal. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

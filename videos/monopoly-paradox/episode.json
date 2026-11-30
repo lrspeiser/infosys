@@ -1,0 +1,99 @@
+{
+  "id": 19,
+  "slug": "monopoly-paradox",
+  "title": "THE GAME THAT BACKFIRED",
+  "category": "History & business",
+  "hook": "The game intended to expose landlord advantages evolved into Monopoly",
+  "twist": "The competitive game mechanics outlived the original reform message.",
+  "sources": [
+    "https://invention.si.edu/invention-stories/woman-inventor-behind-monopoly",
+    "https://patents.google.com/patent/US748626A/en"
+  ],
+  "fact_notes": "Elizabeth Magie's game was patented in 1904; later versions and rules varied. Darrow popularized a commercial version; no claim the only inventor was Darrow.",
+  "music_prompt": "Witty chamber music, dice and coin percussion, ironic ending.",
+  "scenes": [
+    {
+      "label": "An unexpected lesson",
+      "props": [
+        "board",
+        "coins"
+      ],
+      "motion": "spin",
+      "vo": "Monopoly was originally designed to teach players what was wrong with monopolies. In nineteen oh four, Elizabeth Magie patented a board game called the Landlord's Game.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "An unexpected lesson. Engraved paper cutouts: board and coins. A visible axle and crank slowly rotate the second paper piece. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Make the economics visible",
+      "props": [
+        "board",
+        "house"
+      ],
+      "motion": "slide",
+      "vo": "Magie wanted to demonstrate how land ownership and rent could give landlords an advantage over everyone else. Players traveled around a square board, buying property and paying rent.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Make the economics visible. Engraved paper cutouts: board and house. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Two ways to play",
+      "props": [
+        "board",
+        "coins"
+      ],
+      "motion": "flip",
+      "vo": "In versions of her game, players could explore contrasting economic rules: wealth accumulating with property owners, or rules designed to spread the benefits more widely.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Two ways to play. Engraved paper cutouts: board and coins. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The competitive version",
+      "props": [
+        "house",
+        "coins"
+      ],
+      "motion": "rise",
+      "vo": "Players passed the game around, modifying it over the years. Charles Darrow later sold a version to Parker Brothers, which commercialized Monopoly in the nineteen thirties.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "The competitive version. Engraved paper cutouts: house and coins. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The reversal",
+      "props": [
+        "board",
+        "house"
+      ],
+      "motion": "spin",
+      "vo": "The version that became famous rewards buying properties, charging rent and bankrupting competitors. The warning had become a competitive objective.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "The reversal. Engraved paper cutouts: board and house. A visible axle and crank slowly rotate the second paper piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The original message",
+      "props": [
+        "board",
+        "book"
+      ],
+      "motion": "rise",
+      "vo": "Magie's invention survived, but her message was largely lost in the commercial game's popularity. A game criticizing concentrated ownership became famous for letting you concentrate it.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "The original message. Engraved paper cutouts: board and book. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": 27,
+  "slug": "coffee-pot-webcam",
+  "title": "THE INTERNET'S COFFEE POT",
+  "category": "Computing",
+  "hook": "Scientists avoiding a wasted walk created an iconic webcam",
+  "twist": "A simple local monitoring tool becomes a global internet attraction.",
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/114885-first-webcam",
+    "https://www.cl.cam.ac.uk/coffee/coffee.html"
+  ],
+  "fact_notes": "Internal camera feed 1991, public web 1993. Quentin Stafford-Fraser and Paul Jardetzky made the original system; Daniel Gordon and Martyn Johnson made web connection.",
+  "music_prompt": "Light collegiate pizzicato, coffee-pot rhythm, playful internet-era synth.",
+  "scenes": [
+    {
+      "label": "An empty pot",
+      "props": [
+        "coffee",
+        "person"
+      ],
+      "motion": "rise",
+      "vo": "The world's first widely recognized webcam wasn't created for security or video calls. It was created because scientists didn't want to walk down a hallway for nothing.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "An empty pot. Engraved paper cutouts: coffee and person. Parallel-fold struts raise the second paper piece from the stage. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "The Trojan Room",
+      "props": [
+        "person",
+        "coffee"
+      ],
+      "motion": "slide",
+      "vo": "At Cambridge University in nineteen ninety-one, researchers shared a coffee pot in the Trojan Room. Finding it empty after a long walk was frustrating.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "The Trojan Room. Engraved paper cutouts: person and coffee. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Point a camera",
+      "props": [
+        "camera",
+        "coffee"
+      ],
+      "motion": "scan",
+      "vo": "Quentin Stafford-Fraser and Paul Jardetzky set up a camera and software to send pictures of the pot over the lab's computer network.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Point a camera. Engraved paper cutouts: camera and coffee. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Put it on the web",
+      "props": [
+        "camera",
+        "computer"
+      ],
+      "motion": "flip",
+      "vo": "In nineteen ninety-three, Daniel Gordon and Martyn Johnson helped make the images available on the World Wide Web. Suddenly anyone could watch the coffee pot.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Put it on the web. Engraved paper cutouts: camera and computer. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "An unexpected audience",
+      "props": [
+        "computer",
+        "globe"
+      ],
+      "motion": "pulse",
+      "vo": "People around the world checked whether strangers in Cambridge had coffee. The little camera became an early symbol of live images on the internet.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "An unexpected audience. Engraved paper cutouts: computer and globe. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The original motivation",
+      "props": [
+        "coffee",
+        "camera"
+      ],
+      "motion": "rise",
+      "vo": "It all started with a practical question: is there any coffee left? A convenience for a few researchers became a preview of how the internet would let us see faraway places.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "The original motivation. Engraved paper cutouts: coffee and camera. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

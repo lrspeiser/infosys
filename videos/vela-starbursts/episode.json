@@ -1,0 +1,99 @@
+{
+  "id": 3,
+  "slug": "vela-starbursts",
+  "title": "THE WRONG FLASH",
+  "category": "Astronomy",
+  "hook": "How treaty-monitoring satellites discovered cosmic explosions",
+  "twist": "A detector built to watch Earth discovered a new universe of high-energy events.",
+  "sources": [
+    "https://science.nasa.gov/apod/a-brief-history-of-the-discovery-of-cosmic-gamma-ray-bursts/",
+    "https://imagine.gsfc.nasa.gov/observatories/learning/swift/mission/grbs.html"
+  ],
+  "fact_notes": "First event July 1967; published 1973. Some gamma-ray bursts come from massive stellar collapse, others from compact-object mergers. No attack reconstruction.",
+  "music_prompt": "Restrained investigative percussion, celestial swell, no military effects.",
+  "scenes": [
+    {
+      "label": "Watching Earth",
+      "props": [
+        "satellite",
+        "globe"
+      ],
+      "motion": "orbit",
+      "vo": "In the nineteen sixties, American satellites were watching for secret nuclear tests. Instead, their instruments began revealing explosions in the distant universe.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "Watching Earth. Engraved paper cutouts: satellite and globe. A brass circular track and a paper clip guide the second piece around the first. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Something odd",
+      "props": [
+        "satellite",
+        "burst"
+      ],
+      "motion": "pulse",
+      "vo": "The Vela satellites recorded an unusual flash of gamma rays in nineteen sixty-seven. It didn't have the pattern researchers expected from a nuclear test.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Something odd. Engraved paper cutouts: satellite and burst. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Compare clocks",
+      "props": [
+        "clock",
+        "satellite"
+      ],
+      "motion": "scan",
+      "vo": "Researchers compared the times signals reached different satellites. Those differences helped narrow down the direction the radiation had come from.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Compare clocks. Engraved paper cutouts: clock and satellite. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Not from here",
+      "props": [
+        "globe",
+        "stars"
+      ],
+      "motion": "flip",
+      "vo": "The flashes were coming from beyond Earth. Ray Klebesadel, Ian Strong and Roy Olson published the discovery of cosmic gamma-ray bursts in nineteen seventy-three.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Not from here. Engraved paper cutouts: globe and stars. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Cosmic catastrophe",
+      "props": [
+        "stars",
+        "burst"
+      ],
+      "motion": "pulse",
+      "vo": "Decades of research connected many bursts with collapsing giant stars and mergers of compact stars. These events release extraordinary amounts of energy in seconds.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "Cosmic catastrophe. Engraved paper cutouts: stars and burst. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A new telescope",
+      "props": [
+        "satellite",
+        "burst"
+      ],
+      "motion": "rise",
+      "vo": "An instrument built to monitor a treaty had opened an unexpected window into astronomy. Scientists had found something far more distant than they ever intended to watch.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "A new telescope. Engraved paper cutouts: satellite and burst. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}
