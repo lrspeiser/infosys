@@ -1,12 +1,12 @@
 # Living Pop-Up Encyclopedia: 29 stories
 
-All 29 ideas from the original conversation, numbered in the original order. Episode 1 is a new 60-second edition, not a replacement for the original GPS film. Each story is a complete draft narration and six-spread storyboard.
+The original 29 numbered ideas, with 174 storyboard spreads. The original GPS film remains the reference. [Bonus GPS 60-second edition](../videos/sputnik-flip-60/script.md) is separate from the numbered series.
 
 | # | Title | Hook | Script |
 |---|---|---|---|
-| 1 | THE FLIP | How a satellite's beep became a way to find yourself | [Script](../videos/sputnik-flip-60/script.md) |
-| 2 | THE NOISE | Why two pigeons helped reveal the early universe | [Script](../videos/cosmic-pigeons/script.md) |
-| 3 | THE WRONG FLASH | How treaty-monitoring satellites discovered cosmic explosions | [Script](../videos/vela-starbursts/script.md) |
+| 1 | THE NOISE | Why two pigeons helped reveal the early universe | [Script](../videos/cosmic-pigeons/script.md) |
+| 2 | THE WRONG FLASH | How treaty-monitoring satellites discovered cosmic explosions | [Script](../videos/vela-starbursts/script.md) |
+| 3 | THE ECHO PROBLEM | The search for tiny black holes helped engineers develop high-speed Wi-Fi | [Script](../videos/wifi-from-space/script.md) |
 | 4 | THE COMPUTER THAT FIXED ITSELF | A ruined weekend inspired error-correcting codes | [Script](../videos/hamming-code/script.md) |
 | 5 | THE OCEAN'S TAPE RECORDER | The seafloor recorded the movement of continents | [Script](../videos/magnetic-seafloor/script.md) |
 | 6 | THE BACTERIAL LIBRARY | Bacteria kept a record of their attackers, inspiring gene editing | [Script](../videos/crispr-bacterial-memory/script.md) |

@@ -3,11 +3,11 @@
 
 **Surprising turn:** A known receiver locates a satellite; reverse the equation to locate the receiver.
 
-**Style:** Living Pop-Up Encyclopedia, tooled leather cover, hand-coloured engraving, top-bound vertical paper theatre. Motion uses visible paper tabs, wires, struts, tracks and cranks. First narration begins at about 0.3 s. End on the first cover shot.
+**Style:** Living Pop-Up Encyclopedia, tooled leather cover, hand-coloured engraving, top-bound vertical paper theatre. Visible tabs, wires and struts. First narration begins about 0.3 s; end on the first cover shot.
 
-**Format:** vertical 1080 × 1920, 30 fps, 60 s; landscape: no. **Voice:** ElevenLabs `rPZcDAY6w7P5W4oOXZYc`, one uninterrupted read per spread, captions from actual word alignment. **Music direction:** Curious orchestral pizzicato, ticking percussion, warm strings, resolved ending.
+**Format:** vertical 1080 × 1920, 30 fps, 60 s. **Voice:** ElevenLabs `rPZcDAY6w7P5W4oOXZYc`, one unbroken read per spread. **Music direction:** Curious orchestral pizzicato, ticking percussion, warm strings, resolved ending.
 
-**Narration:** 136 words. Timing is a storyboard target; actual scene durations follow recorded speech and are fitted to 60 seconds without clipping words.
+**Narration:** 136 words. Target storyboard timing; actual scene durations follow the measured voice.
 
 | # | Target time | Narration (VO) | Picture |
 |---|---|---|---|
@@ -21,9 +21,9 @@
 ### Fact notes
 Transit used Doppler navigation; modern GPS uses signal travel times and clock measurements. Preserve the original GPS film untouched.
 
-### Sources and editorial references
+### Sources
 - https://www.jhuapl.edu/about/history/innovations-and-breakthroughs
 - https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system
 
 ### Review gates
-1. Approve script and topic-specific still; 2. approve animated scene one with sound; 3. approve whole film. See the series production guide. No audio or finished video is committed here.
+1. Approve script and still; 2. approve scene one with sound; 3. approve whole film. See [series production guide](../../SERIES_PRODUCTION.md).

@@ -1,0 +1,99 @@
+{
+  "id": 3,
+  "slug": "wifi-from-space",
+  "title": "THE ECHO PROBLEM",
+  "category": "Computing & astronomy",
+  "hook": "The search for tiny black holes helped engineers develop high-speed Wi-Fi",
+  "twist": "Signal-processing techniques developed for astronomy helped untangle indoor radio echoes.",
+  "sources": [
+    "https://www.nma.gov.au/defining-moments/resources/wi-fi",
+    "https://australian.museum/publications/200-treasures/100-people/csiro-wlan-team/"
+  ],
+  "fact_notes": "John O'Sullivan and colleagues applied related signal-processing ideas to multipath wireless networking at CSIRO. Their team patented a key WLAN technique in 1996; Wi-Fi standards and technologies were developed by many organizations.",
+  "music_prompt": "Space-age plucked strings, overlapping echo textures, crisp modern resolution.",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  },
+  "scenes": [
+    {
+      "label": "A search in space",
+      "props": [
+        "dish",
+        "stars"
+      ],
+      "motion": "scan",
+      "vo": "What does the search for exploding black holes have to do with the Wi-Fi in your house? The connection is a problem of distorted radio signals.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "A search in space. Hand-coloured paper cutouts of dish and stars. A red index marker travels along a visible rail. The tooled cover tips open."
+    },
+    {
+      "label": "Untangle faint signals",
+      "props": [
+        "dish",
+        "wave"
+      ],
+      "motion": "pulse",
+      "vo": "In the nineteen seventies, radio astronomer John O'Sullivan worked on techniques for finding faint, brief signals that might come from tiny exploding black holes.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Untangle faint signals. Hand-coloured paper cutouts of dish and wave. A visible crank moves a paper signal. A calendar leaf turns to reveal the next spread."
+    },
+    {
+      "label": "Echoes in a room",
+      "props": [
+        "house",
+        "wave"
+      ],
+      "motion": "slide",
+      "vo": "Years later, O'Sullivan's team at Australia's CSIRO tackled high-speed wireless networking. Radio signals bounce off walls and objects, reaching the receiver by different paths.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Echoes in a room. Hand-coloured paper cutouts of house and wave. A brass track and pull-tab move the second paper piece. A calendar leaf turns to reveal the next spread."
+    },
+    {
+      "label": "Many paths, one message",
+      "props": [
+        "wave",
+        "bits"
+      ],
+      "motion": "flip",
+      "vo": "Those delayed copies interfere with each other, like overlapping echoes. The team applied related signal-processing mathematics to split and recover the transmitted data.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Many paths, one message. Hand-coloured paper cutouts of wave and bits. A hinged paper panel turns to reveal the second piece. A calendar leaf turns to reveal the next spread."
+    },
+    {
+      "label": "A wireless breakthrough",
+      "props": [
+        "chip",
+        "computer"
+      ],
+      "motion": "scan",
+      "vo": "The researchers demonstrated high-speed wireless networking in the nineteen nineties. Their key technique was patented, becoming part of the technology behind modern Wi-Fi standards.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "A wireless breakthrough. Hand-coloured paper cutouts of chip and computer. A red index marker travels along a visible rail. A calendar leaf turns to reveal the next spread."
+    },
+    {
+      "label": "Space meets your living room",
+      "props": [
+        "dish",
+        "phone"
+      ],
+      "motion": "rise",
+      "vo": "Many engineers helped create Wi-Fi. But one crucial advance grew from a surprising connection: the mathematics of distant cosmic signals could also help computers communicate across a room.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "Space meets your living room. Hand-coloured paper cutouts of dish and phone. Parallel-fold struts raise a second paper piece from the stage. Fold the stage and return to the opening cover."
+    }
+  ]
+}

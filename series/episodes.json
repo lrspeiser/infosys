@@ -1,15 +1,6 @@
 [
   {
     "id": 1,
-    "slug": "sputnik-flip-60",
-    "title": "THE FLIP",
-    "category": "Space & navigation",
-    "hook": "How a satellite's beep became a way to find yourself",
-    "script": "videos/sputnik-flip-60/script.md",
-    "input": "videos/sputnik-flip-60/episode.json"
-  },
-  {
-    "id": 2,
     "slug": "cosmic-pigeons",
     "title": "THE NOISE",
     "category": "Astronomy",
@@ -18,13 +9,22 @@
     "input": "videos/cosmic-pigeons/episode.json"
   },
   {
-    "id": 3,
+    "id": 2,
     "slug": "vela-starbursts",
     "title": "THE WRONG FLASH",
     "category": "Astronomy",
     "hook": "How treaty-monitoring satellites discovered cosmic explosions",
     "script": "videos/vela-starbursts/script.md",
     "input": "videos/vela-starbursts/episode.json"
+  },
+  {
+    "id": 3,
+    "slug": "wifi-from-space",
+    "title": "THE ECHO PROBLEM",
+    "category": "Computing & astronomy",
+    "hook": "The search for tiny black holes helped engineers develop high-speed Wi-Fi",
+    "script": "videos/wifi-from-space/script.md",
+    "input": "videos/wifi-from-space/episode.json"
   },
   {
     "id": 4,

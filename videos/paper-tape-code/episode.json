@@ -6,10 +6,11 @@
   "hook": "Patches, loops and reusable routines once had physical forms",
   "twist": "Software vocabulary still evokes the tangible materials early programmers manipulated.",
   "sources": [
-    "https://www.computerhistory.org/revolution/input-output/14/348",
-    "https://www.computerhistory.org/revolution/early-computer-companies/5/110"
+    "https://chsi.harvard.edu/harvard-ibm-mark-1-language",
+    "https://www.cc.columbia.edu/cu/computinghistory/index.html",
+    "https://collection.sciencemuseumgroup.org.uk/objects/co9015989/manual-paper-tape-editing-equipment-for-programming-the-ferranti-mark-1-and-mark-1-computers"
   ],
-  "fact_notes": "Physical paper tape loops and corrections existed; patch has hardware-era usage, but precise word origins of loop and library are not established by these examples. Verify specific etymologies before asserting them.",
+  "fact_notes": "Harvard's Mark I collection explicitly documents physical tape loops, patches and libraries. That demonstrates early usage, not proof of the first ever linguistic use of each word. The moth story belongs to Mark II.",
   "music_prompt": "Vintage machine rhythm, paper rustle, gentle modern electronic finish.",
   "scenes": [
     {

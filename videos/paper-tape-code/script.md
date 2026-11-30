@@ -3,11 +3,11 @@
 
 **Surprising turn:** Software vocabulary still evokes the tangible materials early programmers manipulated.
 
-**Style:** Living Pop-Up Encyclopedia, tooled leather cover, hand-coloured engraving, top-bound vertical paper theatre. Motion uses visible paper tabs, wires, struts, tracks and cranks. First narration begins at about 0.3 s. End on the first cover shot.
+**Style:** Living Pop-Up Encyclopedia, tooled leather cover, hand-coloured engraving, top-bound vertical paper theatre. Visible tabs, wires and struts. First narration begins about 0.3 s; end on the first cover shot.
 
-**Format:** vertical 1080 × 1920, 30 fps, 60 s; landscape: no. **Voice:** ElevenLabs `rPZcDAY6w7P5W4oOXZYc`, one uninterrupted read per spread, captions from actual word alignment. **Music direction:** Vintage machine rhythm, paper rustle, gentle modern electronic finish.
+**Format:** vertical 1080 × 1920, 30 fps, 60 s. **Voice:** ElevenLabs `rPZcDAY6w7P5W4oOXZYc`, one unbroken read per spread. **Music direction:** Vintage machine rhythm, paper rustle, gentle modern electronic finish.
 
-**Narration:** 154 words. Timing is a storyboard target; actual scene durations follow recorded speech and are fitted to 60 seconds without clipping words.
+**Narration:** 154 words. Target storyboard timing; actual scene durations follow the measured voice.
 
 | # | Target time | Narration (VO) | Picture |
 |---|---|---|---|
@@ -19,11 +19,12 @@
 | 6 | 0:50–1:00 | These physical practices illustrate why software language can sound so tangible. We still work with loops, patches and libraries, long after most programs stopped being pieces of paper. | Old materials, new ideas. Engraved paper cutouts: computer and tape. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop. |
 
 ### Fact notes
-Physical paper tape loops and corrections existed; patch has hardware-era usage, but precise word origins of loop and library are not established by these examples. Verify specific etymologies before asserting them.
+Harvard's Mark I collection explicitly documents physical tape loops, patches and libraries. That demonstrates early usage, not proof of the first ever linguistic use of each word. The moth story belongs to Mark II.
 
-### Sources and editorial references
-- https://www.computerhistory.org/revolution/input-output/14/348
-- https://www.computerhistory.org/revolution/early-computer-companies/5/110
+### Sources
+- https://chsi.harvard.edu/harvard-ibm-mark-1-language
+- https://www.cc.columbia.edu/cu/computinghistory/index.html
+- https://collection.sciencemuseumgroup.org.uk/objects/co9015989/manual-paper-tape-editing-equipment-for-programming-the-ferranti-mark-1-and-mark-1-computers
 
 ### Review gates
-1. Approve script and topic-specific still; 2. approve animated scene one with sound; 3. approve whole film. See the series production guide. No audio or finished video is committed here.
+1. Approve script and still; 2. approve scene one with sound; 3. approve whole film. See [series production guide](../../SERIES_PRODUCTION.md).
