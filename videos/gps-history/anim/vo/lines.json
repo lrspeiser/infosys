@@ -1,0 +1,842 @@
+[
+ {
+  "scene": 1,
+  "file": "s1_1.wav",
+  "text": "October 1957.",
+  "spoken": "October 1957.",
+  "dur": 1.747,
+  "speech_end": 1.556,
+  "words": [
+   [
+    "October",
+    0.0
+   ],
+   [
+    "1957.",
+    0.58
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene1.wav"
+ },
+ {
+  "scene": 1,
+  "file": "s1_2.wav",
+  "text": "The Soviets launch Sputnik.",
+  "spoken": "The Soviets launch Sputnik.",
+  "dur": 1.718,
+  "speech_end": 1.353,
+  "words": [
+   [
+    "The",
+    -0.04
+   ],
+   [
+    "Soviets",
+    0.122
+   ],
+   [
+    "launch",
+    0.575
+   ],
+   [
+    "Sputnik.",
+    0.819
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene1.wav"
+ },
+ {
+  "scene": 1,
+  "file": "s1_3.wav",
+  "text": "It does one thing.",
+  "spoken": "It does one thing.",
+  "dur": 1.022,
+  "speech_end": 0.795,
+  "words": [
+   [
+    "It",
+    -0.029
+   ],
+   [
+    "does",
+    0.121
+   ],
+   [
+    "one",
+    0.307
+   ],
+   [
+    "thing.",
+    0.47
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene1.wav"
+ },
+ {
+  "scene": 1,
+  "file": "s1_4.wav",
+  "text": "It beeps.",
+  "spoken": "It beeps.",
+  "dur": 1.181,
+  "speech_end": 1.132,
+  "words": [
+   [
+    "It",
+    -0.017
+   ],
+   [
+    "beeps.",
+    0.169
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene1.wav"
+ },
+ {
+  "scene": 2,
+  "file": "s2_1.wav",
+  "text": "At Johns Hopkins, two young physicists,",
+  "spoken": "At Johns Hopkins, two young physicists,",
+  "dur": 1.834,
+  "speech_end": 1.8,
+  "words": [
+   [
+    "At",
+    0.0
+   ],
+   [
+    "Johns",
+    0.255
+   ],
+   [
+    "Hopkins,",
+    0.488
+   ],
+   [
+    "two",
+    0.882
+   ],
+   [
+    "young",
+    1.08
+   ],
+   [
+    "physicists,",
+    1.277
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene2.wav"
+ },
+ {
+  "scene": 2,
+  "file": "s2_2.wav",
+  "text": "William Guier and George Weiffenbach,",
+  "spoken": "William Guier and George Weiffenbach,",
+  "dur": 1.449,
+  "speech_end": 1.417,
+  "words": [
+   [
+    "William",
+    -0.0
+   ],
+   [
+    "Guier",
+    0.314
+   ],
+   [
+    "and",
+    0.558
+   ],
+   [
+    "George",
+    0.662
+   ],
+   [
+    "Weiffenbach,",
+    0.883
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene2.wav"
+ },
+ {
+  "scene": 2,
+  "file": "s2_3.wav",
+  "text": "tune in, just out of curiosity.",
+  "spoken": "tune in, just out of curiosity.",
+  "dur": 2.333,
+  "speech_end": 2.29,
+  "words": [
+   [
+    "tune",
+    0.037
+   ],
+   [
+    "in,",
+    0.363
+   ],
+   [
+    "just",
+    0.815
+   ],
+   [
+    "out",
+    1.013
+   ],
+   [
+    "of",
+    1.152
+   ],
+   [
+    "curiosity.",
+    1.233
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene2.wav"
+ },
+ {
+  "scene": 3,
+  "file": "s3_1.wav",
+  "text": "The beep\u2019s pitch slides as Sputnik passes over.",
+  "spoken": "The beep's pitch slides as Sputnik passes over.",
+  "dur": 3.066,
+  "speech_end": 2.531,
+  "words": [
+   [
+    "The",
+    0.0
+   ],
+   [
+    "beep\u2019s",
+    0.174
+   ],
+   [
+    "pitch",
+    0.453
+   ],
+   [
+    "slides",
+    0.708
+   ],
+   [
+    "as",
+    1.242
+   ],
+   [
+    "Sputnik",
+    1.382
+   ],
+   [
+    "passes",
+    1.834
+   ],
+   [
+    "over.",
+    2.206
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene3.wav"
+ },
+ {
+  "scene": 3,
+  "file": "s3_2.wav",
+  "text": "The Doppler effect.",
+  "spoken": "The Doppler effect.",
+  "dur": 1.426,
+  "speech_end": 0.963,
+  "words": [
+   [
+    "The",
+    -0.013
+   ],
+   [
+    "Doppler",
+    0.127
+   ],
+   [
+    "effect.",
+    0.51
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene3.wav"
+ },
+ {
+  "scene": 3,
+  "file": "s3_3.wav",
+  "text": "And from that slide alone,",
+  "spoken": "And from that slide alone,",
+  "dur": 1.861,
+  "speech_end": 1.406,
+  "words": [
+   [
+    "And",
+    -0.022
+   ],
+   [
+    "from",
+    0.164
+   ],
+   [
+    "that",
+    0.349
+   ],
+   [
+    "slide",
+    0.547
+   ],
+   [
+    "alone,",
+    0.907
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene3.wav"
+ },
+ {
+  "scene": 3,
+  "file": "s3_4.wav",
+  "text": "they work out exactly where Sputnik is.",
+  "spoken": "they work out exactly where Sputnik is.",
+  "dur": 2.424,
+  "speech_end": 2.378,
+  "words": [
+   [
+    "they",
+    -0.014
+   ],
+   [
+    "work",
+    0.183
+   ],
+   [
+    "out",
+    0.416
+   ],
+   [
+    "exactly",
+    0.59
+   ],
+   [
+    "where",
+    1.101
+   ],
+   [
+    "Sputnik",
+    1.321
+   ],
+   [
+    "is.",
+    1.867
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene3.wav"
+ },
+ {
+  "scene": 4,
+  "file": "s4_1.wav",
+  "text": "Then their boss, Frank McClure, asks:",
+  "spoken": "Then their boss, Frank McClure, asks:",
+  "dur": 2.047,
+  "speech_end": 1.974,
+  "words": [
+   [
+    "Then",
+    0.0
+   ],
+   [
+    "their",
+    0.302
+   ],
+   [
+    "boss,",
+    0.464
+   ],
+   [
+    "Frank",
+    0.801
+   ],
+   [
+    "McClure,",
+    1.022
+   ],
+   [
+    "asks:",
+    1.486
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene4.wav"
+ },
+ {
+  "scene": 4,
+  "file": "s4_2.wav",
+  "text": "what if we flip it?",
+  "spoken": "what if we flip it?",
+  "dur": 1.102,
+  "speech_end": 0.879,
+  "words": [
+   [
+    "what",
+    0.054
+   ],
+   [
+    "if",
+    0.229
+   ],
+   [
+    "we",
+    0.333
+   ],
+   [
+    "flip",
+    0.426
+   ],
+   [
+    "it?",
+    0.658
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene4.wav"
+ },
+ {
+  "scene": 4,
+  "file": "s4_3.wav",
+  "text": "If you know where the satellite is,",
+  "spoken": "If you know where the satellite is,",
+  "dur": 1.706,
+  "speech_end": 1.726,
+  "words": [
+   [
+    "If",
+    0.217
+   ],
+   [
+    "you",
+    0.356
+   ],
+   [
+    "know",
+    0.484
+   ],
+   [
+    "where",
+    0.646
+   ],
+   [
+    "the",
+    0.821
+   ],
+   [
+    "satellite",
+    0.925
+   ],
+   [
+    "is,",
+    1.378
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene4.wav"
+ },
+ {
+  "scene": 4,
+  "file": "s4_4.wav",
+  "text": "can its beep tell you where you are?",
+  "spoken": "can its beep tell you where you are?",
+  "dur": 2.485,
+  "speech_end": 2.435,
+  "words": [
+   [
+    "can",
+    0.125
+   ],
+   [
+    "its",
+    0.287
+   ],
+   [
+    "beep",
+    0.438
+   ],
+   [
+    "tell",
+    0.694
+   ],
+   [
+    "you",
+    0.891
+   ],
+   [
+    "where",
+    0.995
+   ],
+   [
+    "you",
+    1.204
+   ],
+   [
+    "are?",
+    1.367
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene4.wav"
+ },
+ {
+  "scene": 5,
+  "file": "s5_1.wav",
+  "text": "The Navy needs exactly that:",
+  "spoken": "The Navy needs exactly that:",
+  "dur": 1.484,
+  "speech_end": 1.463,
+  "words": [
+   [
+    "The",
+    0.0
+   ],
+   [
+    "Navy",
+    0.29
+   ],
+   [
+    "needs",
+    0.592
+   ],
+   [
+    "exactly",
+    0.813
+   ],
+   [
+    "that:",
+    1.219
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene5.wav"
+ },
+ {
+  "scene": 5,
+  "file": "s5_2.wav",
+  "text": "submarines, hidden at sea,",
+  "spoken": "submarines, hidden at sea,",
+  "dur": 1.377,
+  "speech_end": 1.337,
+  "words": [
+   [
+    "submarines,",
+    0.049
+   ],
+   [
+    "hidden",
+    0.652
+   ],
+   [
+    "at",
+    0.896
+   ],
+   [
+    "sea,",
+    1.035
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene5.wav"
+ },
+ {
+  "scene": 5,
+  "file": "s5_3.wav",
+  "text": "that must know where they are.",
+  "spoken": "that must know where they are.",
+  "dur": 1.867,
+  "speech_end": 1.829,
+  "words": [
+   [
+    "that",
+    -0.005
+   ],
+   [
+    "must",
+    0.181
+   ],
+   [
+    "know",
+    0.39
+   ],
+   [
+    "where",
+    0.564
+   ],
+   [
+    "they",
+    0.761
+   ],
+   [
+    "are.",
+    0.935
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene5.wav"
+ },
+ {
+  "scene": 6,
+  "file": "s6_1.wav",
+  "text": "So the lab builds Transit,",
+  "spoken": "So the lab builds Transit,",
+  "dur": 1.533,
+  "speech_end": 1.428,
+  "words": [
+   [
+    "So",
+    0.0
+   ],
+   [
+    "the",
+    0.279
+   ],
+   [
+    "lab",
+    0.395
+   ],
+   [
+    "builds",
+    0.639
+   ],
+   [
+    "Transit,",
+    0.964
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene6.wav"
+ },
+ {
+  "scene": 6,
+  "file": "s6_2.wav",
+  "text": "the first satellite navigation system.",
+  "spoken": "the first satellite navigation system.",
+  "dur": 1.695,
+  "speech_end": 1.671,
+  "words": [
+   [
+    "the",
+    -0.0
+   ],
+   [
+    "first",
+    0.127
+   ],
+   [
+    "satellite",
+    0.348
+   ],
+   [
+    "navigation",
+    0.777
+   ],
+   [
+    "system.",
+    1.277
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene6.wav"
+ },
+ {
+  "scene": 6,
+  "file": "s6_3.wav",
+  "text": "By 1964, it\u2019s guiding the fleet.",
+  "spoken": "By 1964, it's guiding the fleet.",
+  "dur": 3.172,
+  "speech_end": 3.134,
+  "words": [
+   [
+    "By",
+    0.359
+   ],
+   [
+    "1964,",
+    0.51
+   ],
+   [
+    "it\u2019s",
+    1.428
+   ],
+   [
+    "guiding",
+    1.602
+   ],
+   [
+    "the",
+    1.927
+   ],
+   [
+    "fleet.",
+    2.031
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene6.wav"
+ },
+ {
+  "scene": 7,
+  "file": "s7_1.wav",
+  "text": "Transit is the grandfather of GPS.",
+  "spoken": "Transit is the grandfather of GPS.",
+  "dur": 2.452,
+  "speech_end": 2.229,
+  "words": [
+   [
+    "Transit",
+    0.0
+   ],
+   [
+    "is",
+    0.58
+   ],
+   [
+    "the",
+    0.685
+   ],
+   [
+    "grandfather",
+    0.801
+   ],
+   [
+    "of",
+    1.416
+   ],
+   [
+    "GPS.",
+    1.521
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene7.wav"
+ },
+ {
+  "scene": 7,
+  "file": "s7_2.wav",
+  "text": "Today, thirty-one satellites do the same trick",
+  "spoken": "Today, thirty-one satellites do the same trick",
+  "dur": 2.654,
+  "speech_end": 2.668,
+  "words": [
+   [
+    "Today,",
+    0.021
+   ],
+   [
+    "thirty-one",
+    0.845
+   ],
+   [
+    "satellites",
+    1.344
+   ],
+   [
+    "do",
+    1.902
+   ],
+   [
+    "the",
+    2.041
+   ],
+   [
+    "same",
+    2.157
+   ],
+   [
+    "trick",
+    2.447
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene7.wav"
+ },
+ {
+  "scene": 7,
+  "file": "s7_3.wav",
+  "text": "for every phone on Earth.",
+  "spoken": "for every phone on Earth.",
+  "dur": 1.529,
+  "speech_end": 1.488,
+  "words": [
+   [
+    "for",
+    0.06
+   ],
+   [
+    "every",
+    0.211
+   ],
+   [
+    "phone",
+    0.42
+   ],
+   [
+    "on",
+    0.687
+   ],
+   [
+    "Earth.",
+    0.803
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene7.wav"
+ },
+ {
+  "scene": 8,
+  "file": "s8_1.wav",
+  "text": "All because two people wondered where Sputnik was.",
+  "spoken": "All because two people wondered where Sputnik was.",
+  "dur": 2.743,
+  "speech_end": 2.694,
+  "words": [
+   [
+    "All",
+    0.0
+   ],
+   [
+    "because",
+    0.29
+   ],
+   [
+    "two",
+    0.557
+   ],
+   [
+    "people",
+    0.72
+   ],
+   [
+    "wondered",
+    0.964
+   ],
+   [
+    "where",
+    1.242
+   ],
+   [
+    "Sputnik",
+    1.405
+   ],
+   [
+    "was.",
+    1.753
+   ]
+  ],
+  "source": "elevenlabs",
+  "scene_file": "scene8.wav"
+ }
+]

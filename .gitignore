@@ -1,0 +1,12 @@
+# Rendered frames and test renders: each video's build.sh makes them again
+videos/*/anim/svg*/
+videos/*/anim/png*/
+videos/*/anim/vsvg*/
+videos/*/anim/vpng*/
+videos/*/anim/*test*/
+videos/*/anim/vredo*/
+# Mixed soundtracks (rebuilt by the *_sfx.py scripts); the narration in anim/vo/ is kept
+videos/*/anim/*.wav
+__pycache__/
+*.pyc
+.DS_Store
