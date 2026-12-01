@@ -62,6 +62,10 @@ def validate():
         for i, scene in enumerate(ep["scenes"], 1):
             assert scene["scene"] == i
             assert scene["vo"].strip() and scene["picture"].strip()
+            breaks = scene.get("caption_breaks", [])
+            assert breaks == sorted(set(breaks)) and all(
+                isinstance(index, int) and 0 < index < len(scene["vo"].split()) for index in breaks
+            ), (ep["slug"], i, "invalid caption breaks")
         wc = sum(len(s["vo"].split()) for s in ep["scenes"])
         assert 90 <= wc <= 190, (ep["slug"], wc)
     print(f"Validated 29 numbered episodes + 1 bonus, {len(props)} cover emblems")

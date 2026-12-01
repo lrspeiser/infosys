@@ -207,7 +207,8 @@ class PopupFilm:
         v.camera(p[0], p[1], p[2], vs.REF, p[3])
         F = v.new_frame()
         shake = (0.0, 0.0)
-        cap = house.caption(self.tl[k]["words"], t - self.tl[k]["start"])
+        cap = house.caption(self.tl[k]["words"], t - self.tl[k]["start"],
+                            self.ep["scenes"][k].get("caption_breaks", ()))
         if t >= self.c0:
             cap = ""
             if t < self.s0:

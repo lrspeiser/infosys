@@ -7,52 +7,62 @@
   "twist": "A detector built to watch Earth discovered a new universe of high-energy events.",
   "sources": [
     "https://science.nasa.gov/apod/a-brief-history-of-the-discovery-of-cosmic-gamma-ray-bursts/",
-    "https://imagine.gsfc.nasa.gov/observatories/learning/swift/mission/grbs.html"
+    "https://heasarc.gsfc.nasa.gov/grbcat/about.html",
+    "https://doi.org/10.1086/181225",
+    "https://www.nasa.gov/universe/nasa-looks-back-at-50-years-of-gamma-ray-burst-science/",
+    "https://www.nasa.gov/universe/nasas-swift-spots-its-thousandth-gamma-ray-burst/",
+    "https://imagine.gsfc.nasa.gov/observatories/learning/swift/mission/"
   ],
-  "fact_notes": "First event July 1967; published 1973. Some gamma-ray bursts come from massive stellar collapse, others from compact-object mergers. No attack reconstruction.",
-  "music_prompt": "Restrained investigative percussion, celestial swell, no military effects.",
+  "fact_notes": "Vela 4A and 4B recorded the July 2, 1967 burst. The 1973 publication analyzed sixteen later bursts observed from July 1969 through July 1972 with improved Vela spacecraft. The clock comparison shows the principle of deducing direction from arrival order, with illustrative timings and geometry. The original study ruled out Earth and the Sun as sources. The evidence for cosmological distances came later. The waveform and the journal artwork are schematic. Massive-star collapse and neutron-star mergers are two established sources. The jet mechanism is illustrated schematically. NASA launched the Swift observatory in 2004 to detect and follow up on bursts.",
+  "music_prompt": "Intimate chamber score with muted pizzicato strings, brushed percussion, bass clarinet and celesta. A dry ticking pulse under the staggered detections gives way to warmer bowed strings at the cosmic reveal. Let harp and soft horns open into a sustained chord as the cover closes.",
   "scenes": [
     {
       "label": "Watching Earth",
-      "vo": "In the nineteen sixties, American satellites were watching for secret nuclear tests. Instead, their instruments began revealing explosions in the distant universe.",
+      "vo": "In the nineteen sixties, the United States sent Vela satellites into orbit to watch for secret nuclear tests. The satellites picked up something that they'd never seen.",
+      "caption_breaks": [4, 12, 16, 18, 25],
       "scene": 1,
       "target_seconds": 10,
-      "picture": "Watching Earth. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "A copper Vela peeks from the tooled cover on a pull-strip. The book tips on its spine and opens onto an engraved star field. A paper Earth on a broad folded base rises at the back, with layered cloud banks and brass rail braces in front. On “orbit,” two faceted Vela satellites travel along opposite ends of an oval brass rail. On “picked up,” an ivory flash unfolds beside the lead Vela, suspended by a wire."
     },
     {
-      "label": "Something odd",
-      "vo": "The Vela satellites recorded an unusual flash of gamma rays in nineteen sixty-seven. It didn't have the pattern researchers expected from a nuclear test.",
+      "label": "The first flash",
+      "vo": "On July second, nineteen sixty-seven, two Velas recorded the same flash of gamma rays. It was a strange signal, and more flashes turned up in later data.",
+      "caption_breaks": [3, 5, 11, 14, 19],
       "scene": 2,
       "target_seconds": 10,
-      "picture": "Something odd. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A July 1967 banner hangs over two Velas, each clipped to a support wire. At middle depth, the flash folds out at “flash” to trigger the indicator lamps. A period chart recorder rises on paper legs at the front. On “gamma,” its brass rollers pull a schematic trace through the housing. The strip travels farther on “later,” exposing more pulses."
     },
     {
       "label": "Compare clocks",
-      "vo": "Researchers compared the times signals reached different satellites. Those differences helped narrow down the direction the radiation had come from.",
+      "vo": "The flash reached one satellite before another. By comparing those tiny delays across several spacecraft, researchers worked out which direction the flashes came from.",
+      "caption_breaks": [7, 9, 15, 18],
       "scene": 3,
       "target_seconds": 10,
-      "picture": "Compare clocks. Calendar leaf folds the previous spread and raises the next."
+      "picture": "An engraved night sky backs a pair of wire-hung Velas. A folded, translucent paper wavefront slides along inclined brass tracks to reach each detector in turn. Front-layer brass clocks linked to the satellites by wires stop at separate catches labeled FIRST and LATER. On “direction,” a hinged paper arrow points back along the rail toward the source."
     },
     {
-      "label": "Not from here",
-      "vo": "The flashes were coming from beyond Earth. Ray Klebesadel, Ian Strong and Roy Olson published the discovery of cosmic gamma-ray bursts in nineteen seventy-three.",
+      "label": "A cosmic origin",
+      "vo": "The trail led away from both Earth and the Sun. In nineteen seventy-three, Ray Klebesadel, Ian Strong and Roy Olson reported sixteen bursts of cosmic origin.",
+      "caption_breaks": [10, 13, 20],
       "scene": 4,
       "target_seconds": 10,
-      "picture": "Not from here. Calendar leaf folds the previous spread and raises the next."
+      "picture": "An inked New Mexico mesa and laboratory rise on struts. A small Earth and Sun hang beneath the Los Alamos banner, while a distant burst swings out from a wire between them on “Sun.” Three shaped researchers rise in front on their names. After “reported,” a journal leaf swings on its hinge, revealing sixteen punched stars."
     },
     {
-      "label": "Cosmic catastrophe",
-      "vo": "Decades of research connected many bursts with collapsing giant stars and mergers of compact stars. These events release extraordinary amounts of energy in seconds.",
+      "label": "Two kinds of source",
+      "vo": "We now know some bursts come from giant stars collapsing. Others happen when two neutron stars spiral together. Both can send narrow jets racing into space.",
+      "caption_breaks": [4, 7, 10, 16, 18],
       "scene": 5,
       "target_seconds": 10,
-      "picture": "Cosmic catastrophe. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A mottled space plate backs a giant amber paper star and a pair of indigo stellar remnants, mounted in separate brass frames at different depths. The upper star contracts inward along its wire spokes on “collapsing.” A pinned crank brings the lower pair together on “spiral.” Paper jets telescope out from both mechanisms on “jets.”"
     },
     {
       "label": "A new telescope",
-      "vo": "An instrument built to monitor a treaty had opened an unexpected window into astronomy. Scientists had found something far more distant than they ever intended to watch.",
+      "vo": "Vela went up to check a treaty. Decades later, NASA launched Swift to chase the very flashes Vela had stumbled across.",
+      "caption_breaks": [3, 7, 12, 17],
       "scene": 6,
       "target_seconds": 10,
-      "picture": "A new telescope. Fold the stage and return to the opening cover for the loop."
+      "picture": "A small Vela hangs above Earth’s folded limb; a deep star field fills the backdrop. Swift rises on paper legs at the middle depth at “Swift,” its hinged blue solar wings opening. A small dish stands in the foreground on a tripod. On “chase,” Swift slews on a brass pivot and a guide wire leads its telescope toward the hanging burst. The stage folds back to the first cover shot."
     }
   ],
   "format": {

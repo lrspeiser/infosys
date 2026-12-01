@@ -45,14 +45,17 @@ def spine(ep,w,h):
     return v.spine_top(w,h,title=COVERS[str(ep["id"])]["title"].replace("\n"," "))
 
 
-def caption(words,elapsed):
+def caption(words,elapsed,break_before=()):
     """Original torn paper strip and Baskerville type; actual voice timestamps."""
     if not words or elapsed < words[0][1]:
         return ""
     # Determine each entire two-row phrase before revealing individual words;
     # this keeps the strip stationary while words appear.
     chunks,chunk,line,lines = [],[],"",1
-    for item in words:
+    for index,item in enumerate(words):
+        if index in break_before and chunk:
+            chunks.append(chunk)
+            chunk,line,lines = [],"",1
         word = item[0]
         trial = (line+" "+word).strip()
         if line and v.CAP_FONT.getlength(trial)>v.CAP_MAXW:

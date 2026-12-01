@@ -1,6 +1,6 @@
 # Living Pop-Up Encyclopedia: 29 stories
 
-The original 29 numbered ideas, six spreads each. Episode 1 is drawn; the others name each spread's beat and are designed as pop-up worlds when produced. The original GPS film remains the reference. [Bonus GPS 60-second edition](../videos/sputnik-flip-60/script.md) is separate from the numbered series.
+The original 29 numbered stories, six spreads each. [The Noise](../videos/cosmic-pigeons) and [The Wrong Flash](../videos/vela-starbursts) are complete. Episode 3, *The Echo Problem*, is next in the production order. The original GPS film remains the reference, and the [bonus 60-second GPS edition](../videos/sputnik-flip-60/script.md) sits outside the numbered series.
 
 | # | Title | Hook | Script |
 |---|---|---|---|

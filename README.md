@@ -4,12 +4,13 @@ Educational short films about the unexpected connections, accidents and insights
 
 **Target format:** vertical 9:16, 1080 × 1920, 30 fps, up to 60 seconds (length follows the narration), plus a phone-friendly copy under 30 MB.
 
-## Watch the original film
+## Finished films
 
-| Film | Story | Watch |
+| Film | Story | Availability |
 |---|---|---|
 | [The Flip](videos/gps-history) | How tracking Sputnik's beep led to satellite navigation and GPS | [Vertical, 55.6 s](videos/gps-history/output/gps-history-vertical.mp4) · [Vertical phone copy](videos/gps-history/output/gps-history-vertical-share.mp4) · [Landscape, 59.9 s](videos/gps-history/output/gps-history.mp4) |
 | [The Noise](videos/cosmic-pigeons) (series episode 1) | Why two pigeons helped reveal the early universe | Built locally (53.2 s); [frames from the finished film](style/reference/episode-01-the-noise.png) |
+| [The Wrong Flash](videos/vela-starbursts) (series episode 2) | How treaty-monitoring satellites discovered cosmic explosions | Built locally (57.4 s, 11.85 MB phone copy). [Production notes](videos/vela-starbursts/script.md) |
 
 The original GPS film is complete and remains the visual reference for the series. Its finished files and default rebuild behavior are preserved.
 
@@ -27,7 +28,7 @@ This creates 11 full-resolution sampled stills and a contact sheet under `style/
 
 ## 29-story series
 
-All 29 episodes are scripted, with six spreads each, editorial notes, source links, narration and music direction. **Status:** episode 1 is finished (pop-up spreads, narration, generated score); the other 28 have narration and beat titles, and need each spread designed as a pop-up world and drawn in `anim/scenes.py`, then narration and music.
+All 29 episodes are scripted, with six spreads each, editorial notes, source links, narration and music direction. Episodes 1 and 2 are finished, with animated spreads, narration, synchronized captions and original scores. Episodes 3–29 are scripted and in line for production.
 
 | # | Episode | Story | Production input |
 |---:|---|---|---|
@@ -81,15 +82,16 @@ python3 tools/series_video.py list
 Follow [SERIES_PRODUCTION.md, "Make the next episode, step by step"](SERIES_PRODUCTION.md#make-the-next-episode-step-by-step): check the story, design the six spreads as pop-up worlds, draw them in `anim/scenes.py` (copying episode 1), preview, record the narration, generate music timed to the spreads, build and check. The short version:
 
 ```bash
-python3 tools/series_video.py preview 2                                  # eight stills to review
-python3 tools/series_video.py build 2 --silent                           # silent draft
-SSL_CERT_FILE=/etc/ssl/cert.pem python3 tools/series_video.py voice 2    # narration (credits)
-python3 tools/series_video.py timing 2                                   # film length and spread times
-python3 tools/music_check.py 2 take1.mp3 take2.mp3 take3.mp3 take4.mp3   # pick the music take
-python3 tools/series_video.py build 2                                    # the finished film
+python3 tools/series_video.py preview 3                                  # eight stills to review
+python3 tools/series_video.py build 3 --silent                           # silent draft
+SSL_CERT_FILE=/etc/ssl/cert.pem python3 tools/series_video.py voice 3      # narration (credits)
+python3 tools/series_video.py timing 3                                   # film length and spread times
+python3 tools/music_check.py 3 take1.mp3 take2.mp3 take3.mp3 take4.mp3    # pick the music take
+python3 tools/series_video.py sample 3                                   # voiced opening for review
+python3 tools/series_video.py build 3                                    # the finished film
 ```
 
-The film and its phone copy are written to the episode's `output/` folder. Episode 1 was made this way end to end.
+The film and its phone copy are written to the episode's `output/` folder.
 
 ## Repository layout
 
