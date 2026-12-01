@@ -225,13 +225,8 @@ def prepare(ep, silent=False, music=None, no_music=False):
         gain[:fade] *= np.linspace(0,1,fade)
         gain[-fade:] *= np.linspace(1,0,fade)
         data += bed*gain[:,None]
-    rng = np.random.default_rng(ep["id"]+700)
-    for s in timeline[1:]:
-        n = int(.32*SR)
-        noise = rng.normal(0,1,n).astype("float32")
-        noise = np.convolve(noise,np.ones(8)/8,mode="same")
-        k = round(s["t0"]*SR)
-        data[k:k+n] += (noise*np.sin(np.linspace(0,np.pi,n))*.075)[:,None]
+    from series.sound import mix_effects
+    mix_effects(data,timeline,ep["id"],ep["scenes"])
     data *= min(1., .97/max(.001,float(np.max(np.abs(data)))))
     return timeline,data
 

@@ -1,6 +1,6 @@
 # How to make a new video
 
-Every video in this repo is a one-minute "Living Pop-Up Encyclopedia" short: an illustrated book whose pages unfold into paper worlds that move on visible tabs, wires and struts, with a narrator, word-by-word captions and a music bed. Each one lives in its own folder under `videos/`. The finished GPS film, [videos/gps-history](videos/gps-history), is the working example to build from.
+Every video in this repo is a one-minute "Living Pop-Up Encyclopedia" short: an illustrated book whose pages unfold into paper worlds that move on visible tabs, wires and struts, with a narrator, word-by-word captions and a music bed. Each one lives in its own folder under `videos/`. The finished GPS film, [videos/gps-history](videos/gps-history), is the working example to build from. Read [CLAUDE.md](CLAUDE.md) and the [house style guide](style/STYLE_GUIDE.md), inspect the [reference and rejected images](style/reference/README.md), and extract the finished-film frames with `python3 tools/extract_style_frames.py` before producing a new episode. For the 29-episode data-driven draft workflow, use [SERIES_PRODUCTION.md](SERIES_PRODUCTION.md).
 
 ## 1. Start the folder
 

@@ -11,6 +11,7 @@ the Earth and clouds at the bottom.
 import math
 import random
 import sys
+from html import escape
 from pathlib import Path
 
 from PIL import ImageFont
@@ -143,11 +144,13 @@ def edges_v(w, h):
     return "".join(s)
 
 
-def spine_top(w, h):
+def spine_top(w, h, *, title="GPS"):
     s = [f'<rect width="{w}" height="{h}" fill="#4a1410"/>', f'<rect width="{w}" height="{h}" filter="url(#mottle)"/>']
     for xb in (70, 150, w - 166, w - 86):
         s.append(f'<rect x="{xb}" width="16" height="{h}" fill="#6a2219"/><rect x="{xb}" width="4" height="{h}" fill="#8a3a2c"/>')
-    s.append(f'<text x="{w / 2}" y="{h / 2 + 12}" text-anchor="middle" font-family="{HEAD}" font-weight="bold" font-size="34" letter-spacing="6" fill="url(#gold)">GPS</text>')
+    size = 34 if title == "GPS" else min(34, (w - 190) / max(1, len(title)) / .78)
+    spacing = 6 if title == "GPS" else min(6, size * .15)
+    s.append(f'<text x="{w / 2}" y="{h / 2 + 12}" text-anchor="middle" font-family="{HEAD}" font-weight="bold" font-size="{size:g}" letter-spacing="{spacing:g}" fill="url(#gold)">{escape(title)}</text>')
     return "".join(s)
 
 
@@ -366,7 +369,7 @@ def caption(text_, shown=1.0):
         y = -sh / 2 + 23 + lh * i + CAP_SIZE * 0.86
         for w_ in l_:
             if k < n:
-                out.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="Baskerville, serif" font-size="{CAP_SIZE}" fill="{INK}">{w_}</text>')
+                out.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="Baskerville, serif" font-size="{CAP_SIZE}" fill="{INK}">{escape(w_)}</text>')
             x += CAP_FONT.getlength(w_) + space
             k += 1
     out.append("</g>")

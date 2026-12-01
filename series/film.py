@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT / "videos/gps-history/anim"))
 import scene1 as s1
 import vertical as v
 import vscene1 as vs
+from series import house_style as house
 
 PROPS = json.loads((ROOT / "series/props.json").read_text())
 INK = "#37261c"
@@ -51,32 +52,21 @@ class BookFilm:
         self.ep = ep
         self.timeline = timeline
         self.scene = ep["scenes"][0]
-        s1.cover_art = self.cover
-        v.spine_top = self.spine
-        v.backdrop_art = self.backdrop
-        v.floor_page_art = self.floor
 
-    def cover(self, w, h):
-        title = self.ep["title"]
-        return (f'<rect width="{w}" height="{h}" fill="#54231e"/>'
-                f'<rect x="17" y="17" width="{w-34}" height="{h-34}" rx="10" fill="none" stroke="#c8a76a" stroke-width="3"/>'
-                f'<rect x="28" y="28" width="{w-56}" height="{h-56}" fill="none" stroke="#967445"/>'
-                + label("THE LIVING POP-UP", w/2, 103, 30, "#e5cc97")
-                + label("ENCYCLOPEDIA", w/2, 143, 38, "#e5cc97")
-                + f'<circle cx="{w/2}" cy="{h*.43}" r="149" fill="#d8c6a0" stroke="#c8a76a" stroke-width="6"/>'
-                + emblem(self.ep["scenes"][0]["props"][0], w/2, h*.43, 1.05)
-                + wrapped(title, 21, w/2, h*.69, 37, "#ead6a8")
-                + label(f'VOLUME {self.ep["id"]:02d}', w/2, h-57, 25, "#e5cc97"))
+    def cover(self,w,h):
+        return house.cover(self.ep,PROPS,w,h)
 
-    def spine(self, w, h):
-        return (f'<rect width="{w}" height="{h}" fill="#54231e"/>'
-                + rule(12, h/2, w-12, h/2)
-                + label("THE LIVING ENCYCLOPEDIA", w/2, h*.68, min(22, h*.45), "#e5cc97"))
+    def cover_scaled(self,w,h):
+        return f'<g transform="scale({v.K})">{self.cover(652,864)}</g>'
 
-    def backdrop(self, w, h):
+    def spine(self,w,h):
+        return house.spine(self.ep,w,h)
+
+    def backdrop(self, w, h, scene=None):
+        scene = scene or self.scene
         return (f'<rect width="{w}" height="{h}" fill="url(#pageR)"/>'
                 f'<rect x="25" y="25" width="{w-50}" height="{h-50}" fill="none" stroke="#b79f75" stroke-width="2"/>'
-                + wrapped(self.scene["label"].upper(), 28, w/2, 145, 38)
+                + wrapped(scene["label"].upper(), 28, w/2, 145, 38)
                 + rule(70, 210, w-70, 210)
                 + "".join(rule(60, y, w-60, y, "#d1c3a6", 1)
                           for y in range(270, int(h)-60, 70)))
@@ -127,96 +117,54 @@ class BookFilm:
         svg += label(prop.replace("-", " ").upper(), w/2, h-15, 22)
         return svg, outline
 
-    def stage(self, f, alpha, phase):
-        for i, prop in enumerate(self.scene["props"]):
+    def stage(self, f, alpha, phase, scene=None):
+        scene = scene or self.scene
+        for i, prop in enumerate(scene["props"]):
             w, h = 330, 420 if i == 0 else 385
             x, depth = (-355, 155) if i == 0 else (12, 435)
-            art, sil = self.mechanism(prop, self.scene["motion"] if i == 1 else "rise",
+            art, sil = self.mechanism(prop, scene["motion"] if i == 1 else "rise",
                                       phase, w, h)
             v.layer(f, depth, x, w, h, art, sil, alpha,
                     struts=((x+w*.24, h-48), (x+w*.76, h-48)))
 
-    @staticmethod
-    def caption(words, elapsed):
-        # Fixed strip, 1-2 lines. Only reveal words at measured start times.
-        if not words or elapsed < words[0][1]:
-            return ""
-        chunks, chunk, line, lines = [], [], "", 1
-        font = v.CAP_FONT
-        for word, start, end in words:
-            trial = (line+" "+word).strip()
-            if font.getlength(trial) > 760 and line:
-                lines += 1
-                line = word
-            else:
-                line = trial
-            if lines > 2:
-                chunks.append(chunk)
-                chunk, line, lines = [], word, 1
-            chunk.append((word, start, end))
-        if chunk:
-            chunks.append(chunk)
-        chosen = chunks[0]
-        for ch in chunks:
-            if elapsed >= ch[0][1]:
-                chosen = ch
-        shown = [w for w, st, _ in chosen if st <= elapsed]
-        out, line = [], ""
-        for word in shown:
-            trial = (line+" "+word).strip()
-            if font.getlength(trial) > 760 and line:
-                out.append(line)
-                line = word
-            else:
-                line = trial
-        if line:
-            out.append(line)
-        return ('<rect x="63" y="1308" width="850" height="176" rx="17" fill="#e9dabc" '
-                'stroke="#a88d62" stroke-width="2"/>'
-                + "".join(label(line, 488, 1376+i*68, 62) for i, line in enumerate(out)))
-
     def frame(self, t):
-        scene_i = max(i for i, s in enumerate(self.timeline) if s["t0"] <= t+1e-7)
+        """The common opening, calendar turn and return-to-cover choreography."""
+        scene_i = max(i for i,s in enumerate(self.timeline) if s["t0"]<=t+1e-7)
         timing = self.timeline[scene_i]
         self.scene = self.ep["scenes"][scene_i]
-        cap = self.caption(timing["words"], t-timing["start"])
-        cover_look, open_look = (0, vs.NEAR-45, 494), (0, -280, 400)
-        cover_at, open_at = (470, 820), (485, 760)
-        alpha, g, p = v.OPEN, None, 1.
-        if t < 1.65:
-            if t < .28:
-                g, p = 90., 0.
-            elif t < .98:
-                p = ease((t-.28)/.70)
-                g = 90*(1-p)
+        cap = house.caption(timing["words"],t-timing["start"])
+        alpha,g,p = v.OPEN,None,1.
+        if t < vs.T_OPEN1:
+            p = ease((t-vs.T_TIP)/(vs.T_OPEN1-vs.T_TIP))
+            if t < vs.T_OPEN0:
+                g = vs.fall_angle(t)
             else:
-                alpha = v.OPEN*ease((t-.98)/.67)
-        elif scene_i > 0 and t-timing["t0"] < .62:
-            q = (t-timing["t0"])/.62
-            if q < .5:
-                self.scene = self.ep["scenes"][scene_i-1]
-                alpha = v.OPEN*(1-ease(q*2))
-            else:
-                alpha = v.OPEN*ease(q*2-1)
+                alpha = vs.lid_angle(t)
         if t >= 58.35:
             cap = ""
             if t < 59.03:
                 alpha = v.OPEN*(1-ease((t-58.35)/.68))
             else:
                 q = ease((t-59.03)/.77)
-                g, p = 90*q, 1-q
+                g,p = 90*q,1-q
         if t >= 59.80:
-            g, p, cap = 90., 0., ""
-        look = tuple(mix(a,b,p) for a,b in zip(cover_look,open_look))
-        at = tuple(mix(a,b,p) for a,b in zip(cover_at,open_at))
-        v.camera(mix(14,0,p), mix(6,16,p), mix(1,.98,p), look, at)
+            g,p,cap = 90.,0.,""
+        house.camera(p)
         f = v.new_frame()
         if g is not None:
-            vs.closed_book_at(f, g)
-            return v.compose(f, cap)
-        alpha = max(.01, alpha)
-        v.open_book(f, alpha)
-        phase = min(1., max(0., (t-timing["t0"]-.62)/max(1., timing["end"]-timing["t0"]-.62)))
-        if alpha > .05:
-            self.stage(f, alpha, phase)
-        return v.compose(f, cap, alpha)
+            vs.closed_book_at(f,g,cover_fn=self.cover_scaled,spine_fn=self.spine)
+            return v.compose(f,cap)
+        alpha = max(.01,alpha)
+        floor = self.floor(v.PWV,v.PHV)
+        back = self.backdrop(v.PWV,v.PHV)
+        phase = min(1.,max(0.,(t-timing["t0"]-house.FLIP)/max(1.,timing["end"]-timing["t0"]-house.FLIP)))
+        if scene_i>0 and t-timing["t0"]<house.FLIP:
+            old_scene = self.ep["scenes"][scene_i-1]
+            house.turn_spread(f,(t-timing["t0"])/house.FLIP,floor,
+                self.backdrop(v.PWV,v.PHV,old_scene),floor,back,
+                lambda stage,a:self.stage(stage,a,1.,old_scene),
+                lambda stage,a:self.stage(stage,a,phase),self.cover_scaled)
+        else:
+            house.open_spread(f,alpha,floor,back,
+                lambda stage,a:self.stage(stage,a,phase),self.cover_scaled)
+        return v.compose(f,cap)

@@ -13,6 +13,7 @@ Writes one SVG per frame into svg1/ (or test frames into svg1test/ for times giv
 import math
 import random
 import sys
+from html import escape
 from pathlib import Path
 
 from PIL import ImageFont
@@ -123,7 +124,12 @@ def wire3d(F, pts, depth_bias=0.0, width=3.2):
 
 
 # ---------------------------------------------------------------- book surfaces
-def cover_art(w, h):
+def cover_art(w, h, *, title="GPS", subtitle="THE GLOBAL POSITIONING SYSTEM", volume="G", emblem=None):
+    """Canonical tooled leather cover. No arguments beyond w/h reproduce the GPS artwork exactly.
+
+    New volumes supply only title, subtitle, volume mark and a centered gold SVG engraving.
+    The title area, border, mottle, gold gradient and decorative rules stay fixed.
+    """
     cv = [f'<rect width="{w}" height="{h}" fill="#5c1a15"/>', f'<rect width="{w}" height="{h}" filter="url(#mottle)"/>',
           f'<rect x="0" y="0" width="14" height="{h}" fill="#3e110d" opacity="0.6"/>',
           f'<rect x="34" y="34" width="{w - 68}" height="{h - 68}" fill="none" stroke="url(#gold)" stroke-width="4"/>',
@@ -131,24 +137,44 @@ def cover_art(w, h):
     for cx, cy, sx, sy in [(46, 46, 1, 1), (w - 46, 46, -1, 1), (46, h - 46, 1, -1), (w - 46, h - 46, -1, -1)]:
         cv.append(f'<g transform="translate({cx},{cy}) scale({sx},{sy})"><path d="M0,0 L46,0 C30,8 18,18 12,30 C8,18 6,10 0,0 Z M0,0 L0,46 C8,30 18,18 30,12 C18,8 10,6 0,0 Z" fill="url(#gold)"/>'
                   f'<circle cx="22" cy="22" r="5" fill="url(#gold)"/></g>')
-    gx, gy, gr = w / 2, 268, 104
-    cv.append(f'<g fill="none" stroke="url(#gold)">'
-              f'<circle cx="{gx}" cy="{gy}" r="{gr}" stroke-width="4"/>'
-              f'<ellipse cx="{gx}" cy="{gy}" rx="{gr * 0.45}" ry="{gr}" stroke-width="2"/><ellipse cx="{gx}" cy="{gy}" rx="{gr * 0.8}" ry="{gr}" stroke-width="2"/>'
-              f'<line x1="{gx}" y1="{gy - gr}" x2="{gx}" y2="{gy + gr}" stroke-width="2"/><line x1="{gx - gr}" y1="{gy}" x2="{gx + gr}" y2="{gy}" stroke-width="2"/>'
-              f'<path d="M{gx - gr * 0.92},{gy - 40} H{gx + gr * 0.92} M{gx - gr * 0.92},{gy + 40} H{gx + gr * 0.92}" stroke-width="1.6"/>'
-              f'<ellipse cx="{gx}" cy="{gy}" rx="{gr * 1.55}" ry="{gr * 0.42}" stroke-width="3" transform="rotate(-16 {gx} {gy})"/></g>')
-    sx, sy = gx + gr * 1.45, gy - 52
-    cv.append(f'<g transform="translate({sx:.0f},{sy:.0f}) rotate(-16)" fill="url(#gold)">'
-              f'<rect x="-9" y="-9" width="18" height="18"/><rect x="-44" y="-6" width="30" height="12"/><rect x="14" y="-6" width="30" height="12"/>'
-              f'<rect x="-16" y="-1.5" width="32" height="3"/></g>')
+    if emblem is None:
+        gx, gy, gr = w / 2, 268, 104
+        cv.append(f'<g fill="none" stroke="url(#gold)">'
+                  f'<circle cx="{gx}" cy="{gy}" r="{gr}" stroke-width="4"/>'
+                  f'<ellipse cx="{gx}" cy="{gy}" rx="{gr * 0.45}" ry="{gr}" stroke-width="2"/><ellipse cx="{gx}" cy="{gy}" rx="{gr * 0.8}" ry="{gr}" stroke-width="2"/>'
+                  f'<line x1="{gx}" y1="{gy - gr}" x2="{gx}" y2="{gy + gr}" stroke-width="2"/><line x1="{gx - gr}" y1="{gy}" x2="{gx + gr}" y2="{gy}" stroke-width="2"/>'
+                  f'<path d="M{gx - gr * 0.92},{gy - 40} H{gx + gr * 0.92} M{gx - gr * 0.92},{gy + 40} H{gx + gr * 0.92}" stroke-width="1.6"/>'
+                  f'<ellipse cx="{gx}" cy="{gy}" rx="{gr * 1.55}" ry="{gr * 0.42}" stroke-width="3" transform="rotate(-16 {gx} {gy})"/></g>')
+        sx, sy = gx + gr * 1.45, gy - 52
+        cv.append(f'<g transform="translate({sx:.0f},{sy:.0f}) rotate(-16)" fill="url(#gold)">'
+                  f'<rect x="-9" y="-9" width="18" height="18"/><rect x="-44" y="-6" width="30" height="12"/><rect x="14" y="-6" width="30" height="12"/>'
+                  f'<rect x="-16" y="-1.5" width="32" height="3"/></g>')
+    else:
+        cv.append(f'<g transform="translate({w / 2} 268)">{emblem}</g>')
     cv.append(f'<line x1="110" y1="418" x2="{w - 110}" y2="418" stroke="url(#gold)" stroke-width="2"/>')
-    for dy, col in ((3, "#260705"), (0, "url(#gold)")):
-        cv.append(f'<text x="{w / 2}" y="{580 + dy}" text-anchor="middle" font-family="{HEAD}" font-weight="bold" font-size="178" letter-spacing="22" fill="{col}">GPS</text>')
+    if title == "GPS":
+        # Exact original type treatment, retained for the original film and GPS remake.
+        for dy, col in ((3, "#260705"), (0, "url(#gold)")):
+            cv.append(f'<text x="{w / 2}" y="{580 + dy}" text-anchor="middle" font-family="{HEAD}" font-weight="bold" font-size="178" letter-spacing="22" fill="{col}">GPS</text>')
+    else:
+        # One or two short subject lines fit between the unchanged decorative rules.
+        rows = title.splitlines()
+        if not 1 <= len(rows) <= 2 or any(not row.strip() for row in rows):
+            raise ValueError("Cover title must have one or two nonempty lines")
+        longest = max(map(len, rows))
+        size = min(150, 432 / max(1, longest) / .78, 155 / len(rows))
+        spacing = min(22, size * .08)
+        line_height = size * 1.08
+        baseline = 515 + size * .32 - (len(rows) - 1) * line_height / 2
+        for i, row in enumerate(rows):
+            for dy, col in ((3, "#260705"), (0, "url(#gold)")):
+                cv.append(f'<text x="{w / 2}" y="{baseline + i * line_height + dy:.2f}" text-anchor="middle" font-family="{HEAD}" font-weight="bold" font-size="{size:.2f}" letter-spacing="{spacing:.2f}" fill="{col}">{escape(row)}</text>')
     cv.append(f'<line x1="110" y1="612" x2="{w - 110}" y2="612" stroke="url(#gold)" stroke-width="2"/>')
-    cv.append(f'<text x="{w / 2}" y="660" text-anchor="middle" font-family="{HEAD}" font-weight="bold" font-size="21" letter-spacing="3" fill="url(#gold)">THE GLOBAL POSITIONING SYSTEM</text>')
+    subsize = 21 if subtitle == "THE GLOBAL POSITIONING SYSTEM" else min(21, 420 / max(1, len(subtitle)) / .75)
+    subspace = 3 if subtitle == "THE GLOBAL POSITIONING SYSTEM" else min(3, subsize * .14)
+    cv.append(f'<text x="{w / 2}" y="660" text-anchor="middle" font-family="{HEAD}" font-weight="bold" font-size="{subsize:g}" letter-spacing="{subspace:g}" fill="url(#gold)">{escape(subtitle)}</text>')
     cv.append(f'<text x="{w / 2}" y="712" text-anchor="middle" font-family="{FONT}" font-style="italic" font-size="31" fill="url(#gold)">An Illustrated Encyclopedia</text>')
-    cv.append(f'<text x="{w / 2}" y="790" text-anchor="middle" font-family="{HEAD}" font-size="21" letter-spacing="8" fill="url(#gold)">VOLUME G</text>')
+    cv.append(f'<text x="{w / 2}" y="790" text-anchor="middle" font-family="{HEAD}" font-size="21" letter-spacing="8" fill="url(#gold)">VOLUME {escape(str(volume))}</text>')
     cv.append(f'<rect width="{w}" height="{h}" fill="none" stroke="#2a0806" stroke-width="3"/>')
     return "".join(cv)
 

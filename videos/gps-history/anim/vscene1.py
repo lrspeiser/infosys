@@ -114,11 +114,12 @@ def closed_book(F, t):
     closed_book_at(F, fall_angle(t), t)
 
 
-def closed_book_at(F, g, t=None):
+def closed_book_at(F, g, t=None, *, cover_fn=None, spine_fn=None):
+    # Optional art callbacks preserve the canonical geometry and original GPS defaults.
     P, Vv = fall_xf(g)
     x0, x1, y0, y1, z0, z1 = -CWV / 2, CWV / 2, NEAR, 12.0, DZ, 45.0
     contact_shadow(F, [P(c) for c in s1.corners(x0, x1, y0, y1, z0, z1)])
-    box(F, x0, x1, y0, y1, z0, z1, {"top": cover, "head": v.spine_top, "tail": edges(10, 10), "left": edges(10, 10),
+    box(F, x0, x1, y0, y1, z0, z1, {"top": cover_fn or cover, "head": spine_fn or v.spine_top, "tail": edges(10, 10), "left": edges(10, 10),
                                      "right": edges(10, 10), "bottom": solid("#3a110d")}, P, Vv)
     if t is not None and t < 0.7:  # the little paper Sputnik peeking out of the side of the pages
         out = 150 * back(prog(t, 0.0, 0.16), 1.4) * (1 - smooth(prog(t, 0.5, 0.66)))
@@ -137,22 +138,22 @@ def closed_book_at(F, g, t=None):
         F.add(place((0, NEAR - 45, 0), (1, 0, 0), (0, 0, -1), "".join(sk)))
 
 
-def floor_half(F):
+def floor_half(F, art=None):
     I = lambda p: p  # noqa: E731
     F.add(f'<polygon points="{mp.poly([(-CWV / 2 - 10, NEAR - 14, DZ), (CWV / 2 + 10, NEAR - 14, DZ), (CWV / 2 + 40, 60, DZ), (-CWV / 2 + 30, 60, DZ)])}" '
           f'fill="#0c0604" opacity="0.55" filter="url(#sblur)"/>')
     box(F, -CWV / 2, CWV / 2, NEAR, 12, DZ, -35, {"top": solid("#5c1d17"), "tail": solid("#3a110d"), "left": solid("#46150f"), "right": solid("#46150f")}, I, I)
     box(F, -PWV / 2, PWV / 2, -PHV, 0, -35, 0, {"tail": edges(), "left": edges(), "right": edges()}, I, I)
-    F.add(place((-PWV / 2, 0, 0), (1, 0, 0), (0, -1, 0), v.floor_page_art(PWV, PHV)))
+    F.add(place((-PWV / 2, 0, 0), (1, 0, 0), (0, -1, 0), v.floor_page_art(PWV, PHV) if art is None else art))
 
 
-def lid(F, alpha):
+def lid(F, alpha, art=None, *, cover_fn=None):
     P, Vv = v.hinge(alpha)
-    box(F, -CWV / 2, CWV / 2, NEAR, 12, 35, 45, {"top": cover, "tail": solid("#3a110d"), "left": solid("#46150f"), "right": solid("#46150f")}, P, Vv)
+    box(F, -CWV / 2, CWV / 2, NEAR, 12, 35, 45, {"top": cover_fn or cover, "tail": solid("#3a110d"), "left": solid("#46150f"), "right": solid("#46150f")}, P, Vv)
     box(F, -PWV / 2, PWV / 2, -PHV, 0, 0, 35, {"tail": edges(), "left": edges(), "right": edges()}, P, Vv)
     inside = facing(Vv((0, 0, -1)))
     if inside:
-        F.add(place(P((-PWV / 2, -PHV, 0)), Vv((1, 0, 0)), Vv((0, 1, 0)), v.backdrop_art(PWV, PHV)))
+        F.add(place(P((-PWV / 2, -PHV, 0)), Vv((1, 0, 0)), Vv((0, 1, 0)), v.backdrop_art(PWV, PHV) if art is None else art))
     return inside
 
 

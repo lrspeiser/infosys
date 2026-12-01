@@ -10,7 +10,19 @@ Educational short films about the unexpected connections, accidents and insights
 |---|---|---|
 | [The Flip](videos/gps-history) | How tracking Sputnik's beep led to satellite navigation and GPS | [Vertical, 55.6 s](videos/gps-history/output/gps-history-vertical.mp4) · [Vertical phone copy](videos/gps-history/output/gps-history-vertical-share.mp4) · [Landscape, 59.9 s](videos/gps-history/output/gps-history.mp4) |
 
-The original GPS film is complete and remains the visual reference for the series. Its code and rebuild workflow are unchanged.
+The original GPS film is complete and remains the visual reference for the series. Its finished files and default rebuild behavior are preserved.
+
+## House style and Claude Code
+
+Start with [CLAUDE.md](CLAUDE.md) (automatic project instructions), the [house style guide](style/STYLE_GUIDE.md), [original reference images](style/reference/README.md), [rejected examples](style/rejected/README.md) and [review checklist](style/REVIEW_CHECKLIST.md). The common renderer now uses the original gold-tooled cover design, book geometry, calendar page turns, caption strips and paper/mechanical sound palette. Only the title, subtitle, volume mark and central engraving change per volume. The generic stage motifs remain storyboard placeholders; Claude must create bespoke scene art and mechanisms before release.
+
+Generate an exact-frame reference pack from the completed vertical film on the production Mac:
+
+```bash
+python3 tools/extract_style_frames.py
+```
+
+This creates 11 full-resolution sampled stills and a contact sheet under `style/reference/film-frames/`. The existing cover and vertical reference PNGs are already committed.
 
 ## 29-story series
 
@@ -59,7 +71,7 @@ Use the production Mac configured for the original film (Python 3.11+, numpy, Pi
 git pull --ff-only
 python3 -m pip install -r requirements.txt
 python3 tools/series_video.py validate
-python3 -m unittest series.test_series
+python3 -m unittest series.test_series series.test_style
 python3 tools/series_video.py list
 ```
 
@@ -104,17 +116,22 @@ Batch commands run sequentially and stop on errors. Omit `--ids` for the 29 numb
 
 ```text
 README.md
+CLAUDE.md                Permanent Claude Code instructions
+style/                   House style, reference PNGs, rejected examples, cover titles
 HOW_TO_MAKE_A_VIDEO.md     Original film guide and house style
 SERIES_PRODUCTION.md      Shared series production guide
 tools/
   new_video.py            Scaffold for bespoke films from the GPS code
   series_video.py         Validate, preview, voice, sample, build, batch
+  extract_style_frames.py Extract exact master frames locally
 series/
   README.md               Episode catalog
   episodes.json           Numbered episode index
   bonus.json              Optional GPS remake
   props.json              Reusable SVG artwork
-  film.py                 Shared vertical pop-up renderer
+  film.py                 Shared vertical pop-up renderer (draft scenes)
+  house_style.py          Canonical cover, page turn, camera and captions
+  sound.py                Shared paper/mechanical effects
   test_series.py          Static validation tests
 videos/
   _template/              Original new-film template

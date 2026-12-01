@@ -15,3 +15,6 @@ __pycache__/
 /videos/*/anim/series-work/
 /videos/*/anim/music/score.mp3
 /videos/*/output/*-vertical*.mp4
+
+# Exact reference stills are extracted locally from the committed GPS master.
+/style/reference/film-frames/

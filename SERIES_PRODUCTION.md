@@ -1,13 +1,17 @@
 # The Living Pop-Up Encyclopedia — production guide
 
-This is the 29-story series developed from the original discovery-story list. The original Sputnik/GPS film stays intact; episode 0 is a separate optional 60-second remake. See [series catalog](series/README.md).
+This is the 29-story series developed from the original discovery-story list. The original Sputnik/GPS film stays intact; episode 0 is a separate optional 60-second remake. See [series catalog](series/README.md). The [project instructions](CLAUDE.md), [house style](style/STYLE_GUIDE.md), [reference PNGs](style/reference/README.md) and [review checklist](style/REVIEW_CHECKLIST.md) are mandatory for production.
 
 ## Repository layout
 
 - videos/<slug>/script.md: editorial script, fact notes, sources, six timed visual beats and score direction.
 - videos/<slug>/episode.json: machine-readable narration, visuals, mechanics and voice settings; this is the renderer's source of truth. Keep script.md synchronized when editing narration.
 - series/props.json: reusable 80 original vector illustrations.
-- series/film.py: shared renderer importing the original GPS 3D book, camera, paper layers, shadows and grain. This is a reusable storyboard-grade treatment, not 29 individually hand-animated GPS-quality films.
+- series/film.py: shared renderer using the original GPS book. The generic scene cards are storyboard placeholders, not release animation.
+- series/house_style.py: parameterized original cover/spine, calendar leaf, original caption strip and shared camera.
+- series/sound.py: common paper and mechanical effects derived from the GPS sound design.
+- style/covers.json: short cover subjects and individual central emblems; the exact original GPS cover is retained for episode 0.
+- style/reference/: original reference PNGs; run `python3 tools/extract_style_frames.py` for the finished-film reference pack.
 - tools/series_video.py: validation, stills, narration, sample, full and batch commands.
 - videos/<slug>/anim/series-work/: local cached audio, timings, SVG/PNG render intermediates.
 - videos/<slug>/anim/music/score.mp3: supply a per-episode instrumental score.
@@ -18,7 +22,8 @@ This is the 29-story series developed from the original discovery-story list. Th
 Python 3, numpy, Pillow, ffmpeg/ffprobe, Chrome at the path in the existing render.py, Mac Baskerville fonts, and the original GPS assets. Follow HOW_TO_MAKE_A_VIDEO.md for the Keychain service elevenlabs. The key never goes in the repo; a paid speech call happens only on an explicit voice command. Music is supplied separately; there is no automatic paid music generation.
 
     python3 tools/series_video.py validate
-    python3 -m unittest series.test_series
+    python3 -m unittest series.test_series series.test_style
+    python3 tools/extract_style_frames.py
     python3 tools/series_video.py list
 
 ## Approve a single story
@@ -28,7 +33,7 @@ First read its script and inspect the cover and all six spreads. For example, ep
     python3 tools/series_video.py preview 10
     python3 tools/series_video.py preview 10 --svg-only
 
-The seven stills are in videos/computer-moth/anim/series-work/preview/. If the folder slug differs, use the slug shown by list. Inspect legibility, subject framing, paper hinges, and historical imagery. The generic illustrations are symbolic; they are not archival reconstructions.
+The seven stills are in videos/computer-moth/anim/series-work/preview/. If the folder slug differs, use the slug shown by list. Inspect legibility, subject framing, paper hinges, and historical imagery. The generic illustrations are symbolic storyboard placeholders; they are not archival reconstructions or release-quality scene art. Replace them with detailed topic-specific paper scenery, including custom mechanisms that demonstrate the twist, before approval. Compare the new cover and key spread side by side with the finished GPS master.
 
 Approve the script and images before recording. Then, when ready to spend speech credits:
 
