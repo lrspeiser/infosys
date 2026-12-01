@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "A real bug",
-      "props": [
-        "moth",
-        "computer"
-      ],
-      "motion": "slide",
       "vo": "The most famous computer bug had wings. In September nineteen forty-seven, engineers working on Harvard's room-sized Mark Two computer discovered an unusual problem.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "A real bug. Engraved paper cutouts: moth and computer. A visible brass track and pull-tab carry the second piece toward the first. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "A real bug. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "Inside the relay",
-      "props": [
-        "relay",
-        "moth"
-      ],
-      "motion": "flip",
       "vo": "A moth had become trapped in a relay, one of the machine's electrical switching components. The team removed the insect and taped it into the logbook.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "Inside the relay. Engraved paper cutouts: relay and moth. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Inside the relay. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The joke",
-      "props": [
-        "book",
-        "moth"
-      ],
-      "motion": "rise",
       "vo": "Someone wrote that this was the first actual case of a bug being found. The joke only worked because engineers already used the word bug.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "The joke. Engraved paper cutouts: book and moth. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The joke. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Before computers",
-      "props": [
-        "person",
-        "relay"
-      ],
-      "motion": "scan",
       "vo": "Thomas Edison had described technical flaws as bugs in the eighteen seventies, long before electronic computers. The term migrated naturally into computing.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "Before computers. Engraved paper cutouts: person and relay. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Before computers. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Grace Hopper",
-      "props": [
-        "person",
-        "computer"
-      ],
-      "motion": "slide",
       "vo": "Mathematician and computer pioneer Grace Hopper, who worked with the Mark Two team, helped make the moth story famous. Debugging entered programmers' everyday vocabulary.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "Grace Hopper. Engraved paper cutouts: person and computer. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Grace Hopper. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The museum specimen",
-      "props": [
-        "book",
-        "moth"
-      ],
-      "motion": "rise",
       "vo": "The actual logbook and insect are now in the Smithsonian. That tiny moth didn't invent the word. It made an old engineering joke immortal.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "The museum specimen. Engraved paper cutouts: book and moth. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "The museum specimen. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

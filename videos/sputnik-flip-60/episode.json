@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "Sputnik's beep",
-      "props": [
-        "satellite",
-        "globe"
-      ],
-      "motion": "orbit",
       "vo": "Your phone knows where you are because two curious physicists listened to a Soviet satellite. In October nineteen fifty-seven, Sputnik began beeping above Earth.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "Sputnik's beep. Engraved paper cutouts: satellite and globe. A brass circular track and a paper clip guide the second piece around the first. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "Sputnik's beep. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "The listeners",
-      "props": [
-        "radio",
-        "person"
-      ],
-      "motion": "pulse",
       "vo": "At Johns Hopkins, William Guier and George Weiffenbach tuned in. As Sputnik approached and receded, the frequency of its radio signal changed.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "The listeners. Engraved paper cutouts: radio and person. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The listeners. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Find the satellite",
-      "props": [
-        "wave",
-        "satellite"
-      ],
-      "motion": "scan",
       "vo": "That shift, called the Doppler effect, let them calculate the satellite's orbit from a receiver whose location they already knew.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "Find the satellite. Engraved paper cutouts: wave and satellite. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Find the satellite. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Reverse the question",
-      "props": [
-        "satellite",
-        "pin"
-      ],
-      "motion": "flip",
       "vo": "Their boss, Frank McClure, proposed reversing the mathematics. If you knew the satellite's orbit, could those same signals tell you where the receiver was?",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "Reverse the question. Engraved paper cutouts: satellite and pin. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Reverse the question. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The Navy's answer",
-      "props": [
-        "ship",
-        "globe"
-      ],
-      "motion": "slide",
       "vo": "The Navy needed to navigate at sea. The resulting Transit system entered service in nineteen sixty-four, using satellites to calculate position.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "The Navy's answer. Engraved paper cutouts: ship and globe. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The Navy's answer. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "From beep to blue dot",
-      "props": [
-        "phone",
-        "pin"
-      ],
-      "motion": "rise",
       "vo": "Transit helped pave the way for GPS. Today's system uses precise timing, not exactly the same method. But the idea began with one brilliant reversal.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "From beep to blue dot. Engraved paper cutouts: phone and pin. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "From beep to blue dot. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

@@ -13,75 +13,45 @@
   "scenes": [
     {
       "label": "A supermarket problem",
-      "props": [
-        "basket",
-        "clock"
-      ],
-      "motion": "slide",
       "vo": "The barcode began with a frustrated supermarket manager and a man drawing in the sand. Stores needed a faster way to identify products at the checkout.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "A supermarket problem. Engraved paper cutouts: basket and clock. A visible brass track and pull-tab carry the second piece toward the first. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "A supermarket problem. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "Morse code",
-      "props": [
-        "dots",
-        "person"
-      ],
-      "motion": "scan",
       "vo": "Bernard Silver told his colleague Joseph Woodland about the problem. Woodland knew Morse code, where dots and dashes could represent letters and numbers.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "Morse code. Engraved paper cutouts: dots and person. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Morse code. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Stretch the dots",
-      "props": [
-        "dots",
-        "barcode"
-      ],
-      "motion": "flip",
       "vo": "According to Woodland, inspiration struck on a Florida beach. He dragged his fingers through the sand, stretching dots and dashes into long, parallel lines.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "Stretch the dots. Engraved paper cutouts: dots and barcode. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Stretch the dots. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Read with light",
-      "props": [
-        "barcode",
-        "detector"
-      ],
-      "motion": "scan",
       "vo": "A machine could distinguish the light and dark regions and decode the pattern. Woodland and Silver patented a design, but practical scanning technology took decades.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "Read with light. Engraved paper cutouts: barcode and detector. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Read with light. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A pack of gum",
-      "props": [
-        "barcode",
-        "candy"
-      ],
-      "motion": "slide",
       "vo": "In nineteen seventy-four, a cashier in Ohio scanned a pack of Juicy Fruit gum using the standardized Universal Product Code. The checkout beep was born.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "A pack of gum. Engraved paper cutouts: barcode and candy. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A pack of gum. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A beach to billions",
-      "props": [
-        "barcode",
-        "basket"
-      ],
-      "motion": "rise",
       "vo": "Now barcodes identify products all over the world. A shopping problem, an old communications code and a few lines in sand changed the way stores operate.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "A beach to billions. Engraved paper cutouts: barcode and basket. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "A beach to billions. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

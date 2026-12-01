@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "Too many parts",
-      "props": [
-        "factory",
-        "crate"
-      ],
-      "motion": "slide",
       "vo": "How did the idea of a supermarket help Toyota revolutionize car production? Factories used to push parts downstream even when the next station didn't need them.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "Too many parts. Engraved paper cutouts: factory and crate. A visible brass track and pull-tab carry the second piece toward the first. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "Too many parts. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "The wrong inventory",
-      "props": [
-        "crate",
-        "car"
-      ],
-      "motion": "rise",
       "vo": "That created piles of unused components and took up space. Toyota's engineers were looking for a way to match the supply of parts to actual demand.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "The wrong inventory. Engraved paper cutouts: crate and car. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The wrong inventory. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Think like a shopper",
-      "props": [
-        "shelf",
-        "basket"
-      ],
-      "motion": "slide",
       "vo": "In nineteen fifty-four, Toyota adapted an idea described in a report about a supermarket-style method. Customers take only what they need; the shelf is replenished.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "Think like a shopper. Engraved paper cutouts: shelf and basket. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Think like a shopper. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Reverse the flow",
-      "props": [
-        "factory",
-        "card"
-      ],
-      "motion": "flip",
       "vo": "In the factory, the next workstation became the customer. It took the parts it needed from the previous station. A card called kanban signaled what to replenish.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "Reverse the flow. Engraved paper cutouts: factory and card. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Reverse the flow. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Only what's needed",
-      "props": [
-        "card",
-        "crate"
-      ],
-      "motion": "scan",
       "vo": "Rather than making everything as early as possible, workers aimed to make the required amount when needed. This helped develop Toyota's just-in-time production system.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "Only what's needed. Engraved paper cutouts: card and crate. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Only what's needed. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A universal pattern",
-      "props": [
-        "shelf",
-        "computer"
-      ],
-      "motion": "rise",
       "vo": "The supermarket had provided a model for controlling work through demand. Today kanban also helps software teams see and manage the flow of tasks.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "A universal pattern. Engraved paper cutouts: shelf and computer. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "A universal pattern. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

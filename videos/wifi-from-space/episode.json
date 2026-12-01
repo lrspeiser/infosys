@@ -25,11 +25,6 @@
   "scenes": [
     {
       "label": "A search in space",
-      "props": [
-        "dish",
-        "stars"
-      ],
-      "motion": "scan",
       "vo": "What does the search for exploding black holes have to do with the Wi-Fi in your house? The connection is a problem of distorted radio signals.",
       "scene": 1,
       "target_seconds": 10,
@@ -37,11 +32,6 @@
     },
     {
       "label": "Untangle faint signals",
-      "props": [
-        "dish",
-        "wave"
-      ],
-      "motion": "pulse",
       "vo": "In the nineteen seventies, radio astronomer John O'Sullivan worked on techniques for finding faint, brief signals that might come from tiny exploding black holes.",
       "scene": 2,
       "target_seconds": 10,
@@ -49,11 +39,6 @@
     },
     {
       "label": "Echoes in a room",
-      "props": [
-        "house",
-        "wave"
-      ],
-      "motion": "slide",
       "vo": "Years later, O'Sullivan's team at Australia's CSIRO tackled high-speed wireless networking. Radio signals bounce off walls and objects, reaching the receiver by different paths.",
       "scene": 3,
       "target_seconds": 10,
@@ -61,11 +46,6 @@
     },
     {
       "label": "Many paths, one message",
-      "props": [
-        "wave",
-        "bits"
-      ],
-      "motion": "flip",
       "vo": "Those delayed copies interfere with each other, like overlapping echoes. The team applied related signal-processing mathematics to split and recover the transmitted data.",
       "scene": 4,
       "target_seconds": 10,
@@ -73,11 +53,6 @@
     },
     {
       "label": "A wireless breakthrough",
-      "props": [
-        "chip",
-        "computer"
-      ],
-      "motion": "scan",
       "vo": "The researchers demonstrated high-speed wireless networking in the nineteen nineties. Their key technique was patented, becoming part of the technology behind modern Wi-Fi standards.",
       "scene": 5,
       "target_seconds": 10,
@@ -85,11 +60,6 @@
     },
     {
       "label": "Space meets your living room",
-      "props": [
-        "dish",
-        "phone"
-      ],
-      "motion": "rise",
       "vo": "Many engineers helped create Wi-Fi. But one crucial advance grew from a surprising connection: the mathematics of distant cosmic signals could also help computers communicate across a room.",
       "scene": 6,
       "target_seconds": 10,

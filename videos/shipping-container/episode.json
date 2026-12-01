@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "Waiting on the dock",
-      "props": [
-        "truck",
-        "ship"
-      ],
-      "motion": "slide",
       "vo": "One of the most important inventions in global trade is just a box. Trucking entrepreneur Malcom McLean saw how inefficient it was to load ships item by item.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "Waiting on the dock. Engraved paper cutouts: truck and ship. A visible brass track and pull-tab carry the second piece toward the first. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "Waiting on the dock. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "Move the whole load",
-      "props": [
-        "crate",
-        "truck"
-      ],
-      "motion": "flip",
       "vo": "Instead of unloading the truck, carrying boxes to the ship and stacking them again, why not lift the entire detachable cargo container aboard?",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "Move the whole load. Engraved paper cutouts: crate and truck. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Move the whole load. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The first voyage",
-      "props": [
-        "crane",
-        "ship"
-      ],
-      "motion": "slide",
       "vo": "In April nineteen fifty-six, a converted tanker called Ideal X sailed from Newark to Houston carrying fifty-eight containers. Cranes could transfer the sealed loads between vehicles.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "The first voyage. Engraved paper cutouts: crane and ship. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The first voyage. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Design the system",
-      "props": [
-        "container",
-        "crane"
-      ],
-      "motion": "rise",
       "vo": "The box alone wasn't enough. Ships, trucks, cranes, ports and eventually international standards had to fit together so containers could travel between them efficiently.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "Design the system. Engraved paper cutouts: container and crane. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Design the system. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The world gets smaller",
-      "props": [
-        "container",
-        "globe"
-      ],
-      "motion": "slide",
       "vo": "Loading became faster and cheaper, and fewer goods had to be handled individually. Global supply chains expanded as more ports adopted the system.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "The world gets smaller. Engraved paper cutouts: container and globe. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The world gets smaller. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The real innovation",
-      "props": [
-        "truck",
-        "container"
-      ],
-      "motion": "rise",
       "vo": "McLean's genius wasn't inventing a magical ship. It was changing the unit of work: move the container, not the things inside it.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "The real innovation. Engraved paper cutouts: truck and container. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "The real innovation. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

@@ -1,6 +1,6 @@
 # Living Pop-Up Encyclopedia: 29 stories
 
-The original 29 numbered ideas, with 174 storyboard spreads. The original GPS film remains the reference. [Bonus GPS 60-second edition](../videos/sputnik-flip-60/script.md) is separate from the numbered series.
+The original 29 numbered ideas, six spreads each. Episode 1 is drawn; the others name each spread's beat and are designed as pop-up worlds when produced. The original GPS film remains the reference. [Bonus GPS 60-second edition](../videos/sputnik-flip-60/script.md) is separate from the numbered series.
 
 | # | Title | Hook | Script |
 |---|---|---|---|

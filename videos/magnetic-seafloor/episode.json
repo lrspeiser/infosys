@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "Zebra stripes",
-      "props": [
-        "ship",
-        "stripes"
-      ],
-      "motion": "scan",
       "vo": "The ocean floor is covered in magnetic stripes that look like a secret recording. Scientists discovered them while mapping the seabed with magnetic instruments.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "Zebra stripes. Engraved paper cutouts: ship and stripes. A slotted brass rail sweeps a red index mark across the illustration. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "Zebra stripes. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "A puzzling pattern",
-      "props": [
-        "stripes",
-        "mountain"
-      ],
-      "motion": "slide",
       "vo": "The stripes ran alongside great underwater ridges. More mysteriously, the pattern on one side often mirrored the pattern on the other.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "A puzzling pattern. Engraved paper cutouts: stripes and mountain. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A puzzling pattern. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Lava becomes a compass",
-      "props": [
-        "mountain",
-        "compass"
-      ],
-      "motion": "rise",
       "vo": "Frederick Vine and Drummond Matthews explained the pattern in nineteen sixty-three. As molten rock cools at the ridge, magnetic minerals record Earth's magnetic field.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "Lava becomes a compass. Engraved paper cutouts: mountain and compass. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Lava becomes a compass. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The field reverses",
-      "props": [
-        "compass",
-        "stripes"
-      ],
-      "motion": "flip",
       "vo": "Earth's magnetic poles have reversed many times. New rock records the new direction, while older bands move outward as more seafloor is created.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "The field reverses. Engraved paper cutouts: compass and stripes. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The field reverses. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Read the tape",
-      "props": [
-        "stripes",
-        "globe"
-      ],
-      "motion": "slide",
       "vo": "Those matching stripes are a history of magnetic reversals preserved in stone. Their spacing revealed how the seafloor spreads and helped confirm moving tectonic plates.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "Read the tape. Engraved paper cutouts: stripes and globe. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Read the tape. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The planet remembers",
-      "props": [
-        "globe",
-        "stripes"
-      ],
-      "motion": "rise",
       "vo": "The continents weren't fixed after all. The planet had been writing a record of its own motion, patiently, on the bottom of the sea.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "The planet remembers. Engraved paper cutouts: globe and stripes. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "The planet remembers. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

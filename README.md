@@ -14,7 +14,7 @@ The original GPS film is complete and remains the visual reference for the serie
 
 ## House style and Claude Code
 
-Start with [CLAUDE.md](CLAUDE.md) (automatic project instructions), the [house style guide](style/STYLE_GUIDE.md), [original reference images](style/reference/README.md), [rejected examples](style/rejected/README.md) and [review checklist](style/REVIEW_CHECKLIST.md). The common renderer now uses the original gold-tooled cover design, book geometry, calendar page turns, caption strips and paper/mechanical sound palette. Only the title, subtitle, volume mark and central engraving change per volume. The generic stage motifs remain storyboard placeholders; Claude must create bespoke scene art and mechanisms before release.
+Start with [CLAUDE.md](CLAUDE.md) (automatic project instructions), the [house style guide](style/STYLE_GUIDE.md), [original reference images](style/reference/README.md), [rejected examples](style/rejected/README.md) and [review checklist](style/REVIEW_CHECKLIST.md). The series engine (`series/popup.py`) uses the original gold-tooled cover design, book geometry, camera, calendar page turns, caption strips and paper/mechanical sound palette. Only the title, subtitle, volume mark and central engraving change per volume. Each episode draws its own pop-up spreads in `anim/scenes.py`: shaped objects at several depths on a painted backdrop, never cards ([how a spread is made](HOW_TO_MAKE_A_VIDEO.md#3-what-a-spread-is-made-of)).
 
 Generate an exact-frame reference pack from the completed vertical film on the production Mac:
 
@@ -26,7 +26,7 @@ This creates 11 full-resolution sampled stills and a contact sheet under `style/
 
 ## 29-story series
 
-All 29 episodes are scripted, with six storyboard spreads each (174 total), editorial notes, source links, narration and music direction. The shared renderer has 80 reusable original SVG illustrations. **Status: scripts and scene data prepared; preview, narration, music, full rendering and final editorial review remain pending.** The shared animation treatment is storyboard-grade until each episode's look is approved.
+All 29 episodes are scripted, with six spreads each, editorial notes, source links, narration and music direction. **Status:** episode 1 has its pop-up spreads drawn (silent draft, awaiting review); the other 28 have narration and beat titles, and need each spread designed as a pop-up world and drawn in `anim/scenes.py`. Narration, music and final review are pending for all.
 
 | # | Episode | Story | Production input |
 |---:|---|---|---|
@@ -128,9 +128,9 @@ series/
   README.md               Episode catalog
   episodes.json           Numbered episode index
   bonus.json              Optional GPS remake
-  props.json              Reusable SVG artwork
-  film.py                 Shared vertical pop-up renderer (draft scenes)
-  house_style.py          Canonical cover, page turn, camera and captions
+  props.json              Gold cover emblems
+  popup.py                Film engine: book, camera, page turn, ending, captions
+  house_style.py          Canonical cover, spine and captions
   sound.py                Shared paper/mechanical effects
   test_series.py          Static validation tests
 videos/
@@ -140,6 +140,7 @@ videos/
     README.md             Episode overview
     script.md             Narration, storyboard and sources
     episode.json          Machine-readable scene and voice specification
+    anim/scenes.py        The six pop-up spreads (required to preview or build)
     anim/music/score.mp3  Supply locally before scored render
     anim/series-work/     Generated audio, timing and frame intermediates
     output/               Generated video files

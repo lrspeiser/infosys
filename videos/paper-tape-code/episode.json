@@ -15,75 +15,45 @@
   "scenes": [
     {
       "label": "Before the screen",
-      "props": [
-        "tape",
-        "computer"
-      ],
-      "motion": "slide",
       "vo": "Today a software patch is a download, a loop is a line of code, and a library is digital. Early programmers often worked with actual paper.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "Before the screen. Engraved paper cutouts: tape and computer. A visible brass track and pull-tab carry the second piece toward the first. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "Before the screen. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "Instructions with holes",
-      "props": [
-        "tape",
-        "detector"
-      ],
-      "motion": "scan",
       "vo": "Many early machines read instructions encoded in punched cards or paper tape. Holes in different positions represented information that a machine could interpret.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "Instructions with holes. Engraved paper cutouts: tape and detector. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Instructions with holes. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A physical loop",
-      "props": [
-        "tape",
-        "clock"
-      ],
-      "motion": "orbit",
       "vo": "Tape could be joined end to end so a reader repeated the same sequence. It was a literal loop, although repeated instructions also existed in other forms.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "A physical loop. Engraved paper cutouts: tape and clock. A brass circular track and a paper clip guide the second piece around the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A physical loop. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A physical correction",
-      "props": [
-        "tape",
-        "scissors"
-      ],
-      "motion": "flip",
       "vo": "A damaged or incorrect section of paper tape could be repaired, replaced or spliced. Correcting a program could involve handling the material carrying its instructions.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "A physical correction. Engraved paper cutouts: tape and scissors. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A physical correction. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Keep useful routines",
-      "props": [
-        "tape",
-        "book"
-      ],
-      "motion": "slide",
       "vo": "Programmers also accumulated reusable subroutines rather than starting every calculation from scratch. The idea of a program library grew as computers and programming practices evolved.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "Keep useful routines. Engraved paper cutouts: tape and book. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Keep useful routines. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Old materials, new ideas",
-      "props": [
-        "computer",
-        "tape"
-      ],
-      "motion": "rise",
       "vo": "These physical practices illustrate why software language can sound so tangible. We still work with loops, patches and libraries, long after most programs stopped being pieces of paper.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "Old materials, new ideas. Engraved paper cutouts: computer and tape. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "Old materials, new ideas. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

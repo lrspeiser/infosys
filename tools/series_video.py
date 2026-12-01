@@ -21,7 +21,6 @@ SERIES = ROOT / "series"
 GPS = ROOT / "videos/gps-history/anim"
 FPS, SECONDS, SR = 30, 60, 48000
 LEAD, GAP, CLOSE = .30, .15, 58.35
-MOTIONS = {"rise", "slide", "flip", "pulse", "orbit", "scan", "spin"}
 
 
 def read(path):
@@ -61,12 +60,10 @@ def validate():
         assert (ROOT / row["script"]).is_file()
         for i, scene in enumerate(ep["scenes"], 1):
             assert scene["scene"] == i
-            assert scene["motion"] in MOTIONS
-            assert len(scene["props"]) == 2 and all(p in props for p in scene["props"])
             assert scene["vo"].strip() and scene["picture"].strip()
         wc = sum(len(s["vo"].split()) for s in ep["scenes"])
         assert 90 <= wc <= 190, (ep["slug"], wc)
-    print(f"Validated 29 numbered episodes + 1 bonus, {len(props)} SVG props")
+    print(f"Validated 29 numbered episodes + 1 bonus, {len(props)} cover emblems")
 
 
 def run(args):
@@ -243,26 +240,27 @@ def render_frames(svg, png, workers):
 
 
 def preview(ep,args):
-    from series.film import BookFilm
+    from series.popup import PopupFilm
     d = work(ep)/"preview"
     svg = clean(d/"svg")
-    film = BookFilm(ep,draft_timeline(ep))
-    for i,t in enumerate((0.,4.,13.,23.,33.,43.,53.)):
+    film = PopupFilm(ep,draft_timeline(ep))
+    # the cover, the book opening, then each spread late in its read (pull-tab pieces up)
+    for i,t in enumerate((0.,2.3,7.6,17.3,27.0,36.7,46.4,56.4)):
         s = film.frame(t)
         ET.fromstring(s)
         (svg/f"f{i:04d}.svg").write_text(s)
     if not args.svg_only:
         render_frames(svg,clean(d/"png"),args.workers)
-    print(f"Review seven frames in {d}")
+    print(f"Review eight frames in {d}")
 
 
 def build(ep,args,sample=False):
-    from series.film import BookFilm
+    from series.popup import PopupFilm
     timeline, data = prepare(ep,args.silent,args.music,args.no_music)
     d = work(ep)/("sample" if sample else "full")
     svg,png = clean(d/"svg"),clean(d/"png")
     count = math.ceil((timeline[0]["end"]+.12)*FPS) if sample else SECONDS*FPS
-    film = BookFilm(ep,timeline)
+    film = PopupFilm(ep,timeline)
     for i in range(count):
         frame = film.frame(i/FPS)
         ET.fromstring(frame)

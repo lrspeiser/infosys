@@ -7,7 +7,8 @@ Episode: ________    Reviewer/date: ________    Commit: ________
 - [ ] Read script and factual references; distinguish uncertain anecdotes. JSON matches narration.
 - [ ] View original cover and finished vertical movie or extracted frames, and negative references.
 - [ ] Render actual new cover and representative spread. Compare side-by-side with GPS: leather, gold, title fit, paper, desk, camera, physical construction and safe zones.
-- [ ] Every key story beat has a custom visual demonstration and visible mechanism. No generic cards or stock icon slideshow in production.
+- [ ] Every spread has a painted backdrop, a floor-page entry, and shaped object pieces at back, middle and front plus hanging pieces. No piece is a picture on a card, frame or tile.
+- [ ] Every key story beat has a custom visual demonstration and visible mechanism, fired on the word that names it.
 - [ ] User approves script and stills before paid generation.
 
 ## Gate B — first scene with sound

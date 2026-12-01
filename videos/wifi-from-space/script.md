@@ -3,11 +3,13 @@
 
 **Surprising turn:** Signal-processing techniques developed for astronomy helped untangle indoor radio echoes.
 
-**Style:** Living Pop-Up Encyclopedia, tooled leather cover, hand-coloured engraving, top-bound vertical paper theatre. Visible tabs, wires and struts. First narration begins about 0.3 s; end on the first cover shot.
+**Style:** Living Pop-Up Encyclopedia, tooled leather cover, hand-coloured engraving, top-bound vertical paper theatre. Each spread is a paper world: a painted backdrop, an encyclopedia entry on the floor page, and the story's objects themselves cut to shape at several depths, moved by visible tabs, wires, struts, pivots and cranks (never cards). First narration begins about 0.3 s; end on the first cover shot.
 
 **Format:** vertical 1080 × 1920, 30 fps, 60 s. **Voice:** ElevenLabs `rPZcDAY6w7P5W4oOXZYc`, one unbroken read per spread. **Music direction:** Space-age plucked strings, overlapping echo textures, crisp modern resolution.
 
 **Narration:** 149 words. Target storyboard timing; actual scene durations follow the measured voice.
+
+**Pictures:** not designed yet. Each row names the beat only. Before drawing, rewrite every row as a pop-up world (backdrop, floor entry, the objects cut to shape at back, middle and front, hanging pieces, and a mechanism for each beat fired on its word), as in [episode 1](../cosmic-pigeons/script.md) and [HOW_TO_MAKE_A_VIDEO.md](../../HOW_TO_MAKE_A_VIDEO.md) section 3.
 
 | # | Target time | Narration (VO) | Picture |
 |---|---|---|---|

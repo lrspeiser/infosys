@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "Every town had a clock",
-      "props": [
-        "clock",
-        "sun"
-      ],
-      "motion": "spin",
       "vo": "Before railroads, two towns could disagree about the time of day and both be right. Noon was when the sun was highest at your location.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "Every town had a clock. Engraved paper cutouts: clock and sun. A visible axle and crank slowly rotate the second paper piece. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "Every town had a clock. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "Trains make it hard",
-      "props": [
-        "train",
-        "clock"
-      ],
-      "motion": "slide",
       "vo": "That worked reasonably well when people traveled slowly. But trains moved between towns quickly, and coordinating schedules across dozens of local and railroad times became difficult.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "Trains make it hard. Engraved paper cutouts: train and clock. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Trains make it hard. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A common standard",
-      "props": [
-        "map",
-        "clock"
-      ],
-      "motion": "flip",
       "vo": "Railroad official William Frederick Allen helped develop a plan for standardized railway time. Huge regions would share the same clock time instead of each keeping local solar time.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "A common standard. Engraved paper cutouts: map and clock. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A common standard. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Two noons",
-      "props": [
-        "clock",
-        "clock"
-      ],
-      "motion": "spin",
       "vo": "On November eighteenth, eighteen eighty-three, North American railroads adopted the new system. In some cities, clocks were adjusted after local noon to match the new standard.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "Two noons. Engraved paper cutouts: clock and clock. A visible axle and crank slowly rotate the second paper piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Two noons. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "From trains to people",
-      "props": [
-        "train",
-        "map"
-      ],
-      "motion": "slide",
       "vo": "Businesses and towns gradually followed the railroad clocks. The United States later established standard time in federal law in nineteen eighteen.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "From trains to people. Engraved paper cutouts: train and map. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "From trains to people. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A shared clock",
-      "props": [
-        "clock",
-        "globe"
-      ],
-      "motion": "rise",
       "vo": "Modern time zones aren't simply a consequence of astronomy. They're also a solution to a giant scheduling problem: how to run a connected transportation network.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "A shared clock. Engraved paper cutouts: clock and globe. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "A shared clock. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

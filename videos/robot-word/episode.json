@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "Not a machine",
-      "props": [
-        "robot",
-        "theater"
-      ],
-      "motion": "flip",
       "vo": "The word robot wasn't invented by an engineer. It came from a play, and the original robots were not quite the metal machines we imagine today.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "Not a machine. Engraved paper cutouts: robot and theater. A hinged paper panel pivots on a brass pin to reveal the second piece. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "Not a machine. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "The playwright",
-      "props": [
-        "book",
-        "theater"
-      ],
-      "motion": "rise",
       "vo": "In nineteen twenty, Czech writer Karel Čapek wrote Rossum's Universal Robots, about a factory producing artificial workers. He needed a name for these manufactured beings.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "The playwright. Engraved paper cutouts: book and theater. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The playwright. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Ask his brother",
-      "props": [
-        "person",
-        "book"
-      ],
-      "motion": "slide",
       "vo": "His brother Josef, an artist and writer, suggested robot, from the Czech word robota, associated with compulsory labor. It fit the play's unsettling premise.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "Ask his brother. Engraved paper cutouts: person and book. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Ask his brother. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Artificial workers",
-      "props": [
-        "theater",
-        "person"
-      ],
-      "motion": "rise",
       "vo": "The play's robots were more like manufactured humans than mechanical devices. They were created to work, and the story explored the consequences of exploiting them.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "Artificial workers. Engraved paper cutouts: theater and person. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Artificial workers. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A word escapes",
-      "props": [
-        "book",
-        "robot"
-      ],
-      "motion": "flip",
       "vo": "The play spread internationally after its nineteen twenty-one premieres. The new word entered other languages and was eventually applied to machines that perform tasks automatically.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "A word escapes. Engraved paper cutouts: book and robot. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A word escapes. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "From stage to workshop",
-      "props": [
-        "robot",
-        "chip"
-      ],
-      "motion": "rise",
       "vo": "Now roboticists use a word that came from a playwright's imagination. The art of imagining artificial workers gave a future engineering discipline its vocabulary.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "From stage to workshop. Engraved paper cutouts: robot and chip. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "From stage to workshop. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

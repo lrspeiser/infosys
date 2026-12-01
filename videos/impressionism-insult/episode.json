@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "An unfinished sunrise",
-      "props": [
-        "painting",
-        "sun"
-      ],
-      "motion": "rise",
       "vo": "A critic tried to ridicule a painting of a sunrise. Instead, his insult helped give one of the world's most celebrated art movements its name.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "An unfinished sunrise. Engraved paper cutouts: painting and sun. Parallel-fold struts raise the second paper piece from the stage. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "An unfinished sunrise. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "The exhibition",
-      "props": [
-        "painting",
-        "person"
-      ],
-      "motion": "slide",
       "vo": "In eighteen seventy-four, artists including Claude Monet held an independent exhibition in Paris. Monet's Impression, Sunrise showed a misty harbor using loose brushstrokes and vivid color.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "The exhibition. Engraved paper cutouts: painting and person. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The exhibition. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A scathing review",
-      "props": [
-        "newspaper",
-        "painting"
-      ],
-      "motion": "flip",
       "vo": "Critic Louis Leroy mocked the work as barely finished, comparing it unfavorably to wallpaper. He seized on the painting's title to describe the artists.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "A scathing review. Engraved paper cutouts: newspaper and painting. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A scathing review. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A different way to see",
-      "props": [
-        "painting",
-        "sun"
-      ],
-      "motion": "pulse",
       "vo": "But the artists were exploring something traditional painting often missed: the fleeting sensation of light, color and atmosphere rather than meticulously finished detail.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "A different way to see. Engraved paper cutouts: painting and sun. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A different way to see. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "From insult to identity",
-      "props": [
-        "newspaper",
-        "painting"
-      ],
-      "motion": "slide",
       "vo": "The label Impressionists caught on. Some of the artists embraced it, and what had been a criticism became a name for a new way of painting.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "From insult to identity. Engraved paper cutouts: newspaper and painting. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "From insult to identity. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A lasting impression",
-      "props": [
-        "painting",
-        "medal"
-      ],
-      "motion": "rise",
       "vo": "Today the movement is admired for the very qualities its critics dismissed. Sometimes an insult is an accidental description of what makes an innovation extraordinary.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "A lasting impression. Engraved paper cutouts: painting and medal. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "A lasting impression. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

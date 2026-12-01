@@ -14,75 +14,45 @@
   "scenes": [
     {
       "label": "A strange judge",
-      "props": [
-        "tire",
-        "plate"
-      ],
-      "motion": "flip",
       "vo": "Why is a tire company deciding which restaurants deserve three stars? The answer begins in France, when very few people even owned a car.",
       "scene": 1,
       "target_seconds": 10,
-      "picture": "A strange judge. Engraved paper cutouts: tire and plate. A hinged paper panel pivots on a brass pin to reveal the second piece. Start with the tooled cover and a visible specimen, then tip open."
+      "picture": "A strange judge. Start with the tooled cover and a visible specimen, then tip open."
     },
     {
       "label": "Get people driving",
-      "props": [
-        "car",
-        "tire"
-      ],
-      "motion": "slide",
       "vo": "André and Édouard Michelin wanted more motorists on the road. More road trips meant more reason to buy cars and, eventually, replacement tires.",
       "scene": 2,
       "target_seconds": 10,
-      "picture": "Get people driving. Engraved paper cutouts: car and tire. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Get people driving. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "Give away a guide",
-      "props": [
-        "book",
-        "map"
-      ],
-      "motion": "rise",
       "vo": "In nineteen hundred, the brothers published a free guide with maps, repair information, fuel stops, hotels and restaurants. They were making driving more useful.",
       "scene": 3,
       "target_seconds": 10,
-      "picture": "Give away a guide. Engraved paper cutouts: book and map. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+      "picture": "Give away a guide. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "The restaurants take over",
-      "props": [
-        "book",
-        "plate"
-      ],
-      "motion": "flip",
       "vo": "The restaurant section grew so influential that Michelin hired anonymous inspectors. In nineteen twenty-six, the guide began awarding stars to restaurants.",
       "scene": 4,
       "target_seconds": 10,
-      "picture": "The restaurants take over. Engraved paper cutouts: book and plate. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+      "picture": "The restaurants take over. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A destination worth driving to",
-      "props": [
-        "plate",
-        "stars"
-      ],
-      "motion": "pulse",
       "vo": "Three stars eventually meant exceptional cooking worth a special journey. Even the restaurant rating retained the language of taking a road trip.",
       "scene": 5,
       "target_seconds": 10,
-      "picture": "A destination worth driving to. Engraved paper cutouts: plate and stars. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+      "picture": "A destination worth driving to. Calendar leaf folds the previous spread and raises the next."
     },
     {
       "label": "A clever detour",
-      "props": [
-        "tire",
-        "plate"
-      ],
-      "motion": "rise",
       "vo": "A guide designed to sell more tires became a famous symbol of culinary excellence. Michelin had learned to create demand by giving people somewhere wonderful to go.",
       "scene": 6,
       "target_seconds": 10,
-      "picture": "A clever detour. Engraved paper cutouts: tire and plate. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+      "picture": "A clever detour. Fold the stage and return to the opening cover for the loop."
     }
   ],
   "format": {

@@ -6,9 +6,10 @@ This is the 29-story series developed from the original discovery-story list. Th
 
 - videos/<slug>/script.md: editorial script, fact notes, sources, six timed visual beats and score direction.
 - videos/<slug>/episode.json: machine-readable narration, visuals, mechanics and voice settings; this is the renderer's source of truth. Keep script.md synchronized when editing narration.
-- series/props.json: reusable 80 original vector illustrations.
-- series/film.py: shared renderer using the original GPS book. The generic scene cards are storyboard placeholders, not release animation.
-- series/house_style.py: parameterized original cover/spine, calendar leaf, original caption strip and shared camera.
+- videos/<slug>/anim/scenes.py: the episode's six pop-up spreads (backdrop, floor entry, shaped pieces and mechanisms). Required; see HOW_TO_MAKE_A_VIDEO.md section 3 and the episode 1 example.
+- series/popup.py: the film engine: the GPS book, opening, camera, calendar-leaf page turn, ending and captions, driving each episode's scenes.py.
+- series/props.json: the gold cover emblems.
+- series/house_style.py: parameterized original cover, spine and caption strip.
 - series/sound.py: common paper and mechanical effects derived from the GPS sound design.
 - style/covers.json: short cover subjects and individual central emblems; the exact original GPS cover is retained for episode 0.
 - style/reference/: original reference PNGs; run `python3 tools/extract_style_frames.py` for the finished-film reference pack.
@@ -33,7 +34,7 @@ First read its script and inspect the cover and all six spreads. For example, ep
     python3 tools/series_video.py preview 10
     python3 tools/series_video.py preview 10 --svg-only
 
-The seven stills are in videos/computer-moth/anim/series-work/preview/. If the folder slug differs, use the slug shown by list. Inspect legibility, subject framing, paper hinges, and historical imagery. The generic illustrations are symbolic storyboard placeholders; they are not archival reconstructions or release-quality scene art. Replace them with detailed topic-specific paper scenery, including custom mechanisms that demonstrate the twist, before approval. Compare the new cover and key spread side by side with the finished GPS master.
+Preview and build need the episode's `anim/scenes.py`; until it exists they stop and say so. The eight stills (cover, opening, one per spread) are in videos/<slug>/anim/series-work/preview/. Inspect legibility, subject framing, paper hinges, and historical imagery, and compare the cover and a spread side by side with the finished GPS master.
 
 Approve the script and images before recording. Then, when ready to spend speech credits:
 
@@ -74,4 +75,4 @@ Omit --ids to select all 29 numbered episodes. Use --workers 4 or another approp
 - The inherited flicker checker reports suspect frames. Review its output, listen for speech clipping and caption drift, and inspect safe areas and the final loop. Its report is not a certification of visual quality.
 - The source notes identify simplified or disputed anecdotes. Review references before publication, particularly biographies and modern corporate claims.
 
-The catalog and assets can be checked without calling a paid API. End-to-end rendering and speech/music generation require the production Mac and its configured services. No rendered movies are committed by this series change.
+Episode 1 (THE NOISE) is the first episode drawn this way and the example to copy. The catalog and assets can be checked without calling a paid API. End-to-end rendering and speech/music generation require the production Mac and its configured services. No rendered movies are committed by this series change.

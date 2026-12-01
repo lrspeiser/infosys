@@ -5,7 +5,7 @@
 1. [Completed vertical GPS master](../videos/gps-history/output/gps-history-vertical.mp4) and its audio: primary authority. Generate the exact-frame pack locally with `python3 tools/extract_style_frames.py` and inspect it.
 2. [Reference images and rejected examples](reference/README.md): original artwork, preserved byte-for-byte.
 3. Original implementation: [cover and drawing primitives](../videos/gps-history/anim/scene1.py), [vertical theatre](../videos/gps-history/anim/vertical.py), [book opening](../videos/gps-history/anim/vscene1.py), [full choreography and captions](../videos/gps-history/anim/vfilm.py), [sound design](../videos/gps-history/anim/vfilm_sfx.py), [desk/camera/paper SVG definitions](../videos/gps-history/frame/make_popup_frame.py).
-4. Shared series code: [house style](../series/house_style.py), [renderer](../series/film.py), [sound library](../series/sound.py), [cover subject titles](covers.json). If a draft diverges from the master, fix the draft, not the master.
+4. Shared series code: [house style](../series/house_style.py), [film engine](../series/popup.py), [episode 1 spreads](../videos/cosmic-pigeons/anim/scenes.py), [sound library](../series/sound.py), [cover subject titles](covers.json). If a draft diverges from the master, fix the draft, not the master.
 
 ## Identity and physical world
 
@@ -26,9 +26,11 @@ The vertical safe area is approximately x=0–950, y=250–1500, allowing space 
 
 ## Art direction: actual paper engineering, not slides
 
+**Anatomy of a spread** (details in [HOW_TO_MAKE_A_VIDEO.md](../HOW_TO_MAKE_A_VIDEO.md) section 3): a painted backdrop page that is the place; an encyclopedia entry on the floor page; about 5–9 pieces that are the objects themselves, each cut to its own outline, standing at the back (hills, buildings, big machines on struts), middle (the main object) and front (people and props on pull-tabs); and pieces hanging on wires from the top (the place-and-year banner, a moon, a medal, a bird). Never icon cards, framed pictures, or one card shape with different images.
+
 Every spread is an illustration made physical. Draw the historical object, person, room or landscape with crosshatching, ink detail, paper edges, texture and believable depth. Mechanisms remain visible. A laboratory can rise on parallel folds; a dial can turn on a pinned axle; a wire-guided satellite moves along a track; a diagram unfolds on tabs; a hand crank or lever makes a transformation explicit. If a key scene could be replaced by two generic labeled picture cards without losing anything, it is not yet ready for release.
 
-The shared generic scene generator is useful for draft timing and exploring compositions. Refine or replace those placeholder props and choreography with unique detailed art and cause-and-effect actions for every story. Preserve the canonical cover and book rig. Favor one strong visual revelation over visual noise.
+Each episode draws its own spreads in `anim/scenes.py` on the shared engine `series/popup.py`; there is no generic card generator. Preserve the canonical cover and book rig. Favor one strong visual revelation over visual noise.
 
 ## Motion and audio
 

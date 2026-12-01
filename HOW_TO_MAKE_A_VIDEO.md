@@ -10,6 +10,8 @@ python3 tools/new_video.py my-topic "Working title"
 
 This creates `videos/my-topic/` with a script template, an empty `output/` folder, and a copy of the latest film's code and `build.sh` (book, camera, page flips, pop-up pieces, captions, sound mix, renderer, checks). The copied scene code still tells the GPS story: it's the starting point to rewrite, not something to run as it is. Narration, music and finished films are not copied. Add the new video to the table in [README.md](README.md).
 
+For one of the numbered series episodes, the folder already exists. Its spreads go in `videos/<slug>/anim/scenes.py`; start from [videos/cosmic-pigeons/anim/scenes.py](videos/cosmic-pigeons/anim/scenes.py) (episode 1) and read section 3 first.
+
 ## 2. Ask for the video
 
 Paste this into a new Claude Code session opened in this repo, and fill in the brackets:
@@ -20,7 +22,7 @@ Paste this into a new Claude Code session opened in this repo, and fill in the b
 >
 > **Format:** vertical 9:16 (1080×1920, 30 fps) for Instagram Stories/Reels and YouTube Shorts. [Also a 16:9 cut for YouTube: yes/no.]
 >
-> **Style:** a book with **[TITLE]** tooled on the cover falls flat and opens; each scene is one spread whose paper pieces rise, unfold and move. Every moving piece is driven by something you can see: struts, glue tabs, pull-tabs, wires, brass tracks, cranks, levers. Hand-coloured engraving look on aged paper. Low camera, close in, so paper fills the frame; never top-down. Grand movements.
+> **Style:** a book with **[TITLE]** tooled on the cover falls flat and opens; each scene is one spread, a small paper world like a real pop-up book. The upright page is a painted backdrop (sky, landscape, room); the floor page carries an encyclopedia entry; and the story's objects themselves (buildings, machines, people, animals, hills), each cut to its own outline, stand all over the spread at several depths, with more hanging on wires from the top. Never pictures printed on cards or in frames. Every moving piece is driven by something you can see: struts, glue tabs, pull-tabs, wires, brass tracks, pivots, cranks, levers, lazy tongs. Hand-coloured engraving look on aged paper. Low camera, close in, so paper fills the frame; never top-down. Grand movements.
 >
 > **Voice:** ElevenLabs voice `rPZcDAY6w7P5W4oOXZYc` (key in the Keychain, service `elevenlabs`). **Text:** each narration line shown word by word on a paper strip, in time with the voice.
 >
@@ -30,25 +32,54 @@ Paste this into a new Claude Code session opened in this repo, and fill in the b
 >
 > Follow HOW_TO_MAKE_A_VIDEO.md and build on `videos/gps-history`.
 
-## 3. How the pieces are made, and which tool does what
+## 3. What a spread is made of
+
+A spread is a small paper world, not a slide with pictures on it. Look at any GPS spread (`style/reference/film-frames/05-lab.png`) or episode 1 (`videos/cosmic-pigeons/anim/scenes.py`): every spread has all five of these.
+
+1. **A painted backdrop page.** The upright page is the place: a night sky, dusk over a town, deep space, a lab wall. It fills the frame behind everything.
+2. **An encyclopedia entry on the floor page.** A headword ("HORN ANTENNA, *n.*") and three lines of real fact text, like a page of the book.
+3. **The objects themselves, cut out.** Each object in the story is its own piece cut to its own outline: the horn antenna, a hill, a building, two scientists, a pigeon, a chart recorder. A piece is never a rectangle, card, frame or tile with a picture printed on it, and different objects never share one card shape. Spread the pieces over the whole page, about 5 to 9 per spread:
+   - **back** (just in front of the backdrop): hills, skylines, buildings and big machines on parallel folds, held by paper struts;
+   - **middle:** the main object of the beat, often standing on the hills;
+   - **front:** people, instruments and props that stand up on pull-tabs, with name tags on brass posts;
+   - **above:** what hangs on wires from the top of the page: the banner with the place and year, a moon, a medal, a bird in flight. Paper tags pop out on cue.
+4. **A visible mechanism for every movement.** Pieces rise on folds and pull-tabs, swing on pivots, slide along brass tracks, travel down wires, stretch on lazy tongs or turn with a crank. The best mechanism acts out the idea: in episode 1 the light wave stretches because the lazy tongs it is hooked to are pulled open.
+5. **Motion timed to the words.** Each beat fires on the word that names it ("pigeons" opens the door on the nest, "removed" sends them up their wires, "stretched" pulls the tongs).
+
+**The test:** if a spread could be swapped for two pictures on cards without losing anything, it isn't finished. Never use icon cards, clip-art symbols, or the same card shape with a different picture on it.
+
+**How it's built in code.** `series/popup.py` is the shared film engine: the GPS book, camera, opening, calendar page turn, ending and captions. Each episode's `anim/scenes.py` supplies `backdrop(k)`, `floor(k)` and `stage(k, F, tl, al, c)` for its six spreads. Inside `stage`, use the GPS film's own helpers (from `videos/gps-history/anim/vfilm.py` and `film.py`):
+
+| Helper | What it makes |
+|---|---|
+| `piece(F, d, x0, w, h, art, outline, al, theta=..., lift=..., struts=..., stalk=...)` | A shaped paper piece standing `d` in front of the spine; `outline` is its cut shape. Without `theta` it rises with the page on a parallel fold; with `theta=pull(...)` it stands up on its own pull-tab. Returns a function that gives the 3D position of any point on the piece, for attaching wires. |
+| `hills_art`, `plate`, `floor_art` | Rolling paper hills with trees; painted backdrop plates (night, dusk, space); the encyclopedia entry. |
+| `fplace`, `on_back`, `fwire`, `wire3d` | Art hung in front of the backdrop on wires; art printed on the backdrop; wires between 3D points. |
+| `vbanner`, `vtag`, `fh.person`, `fh.paper_tag` | The place-and-year banner that drops on two wires; pop-out paper tags; little engraved people. |
+| `c.at("word")` | When the narrator says that word, from the voice's own timing (estimated in silent drafts). |
+
+The world: x runs across the page (about -390 to 390; keep key art left of 290 for the apps' buttons), `d` from the spine toward the camera (0 to 1050), z up the backdrop (0 to 1040). The main action sits between z = 150 and 870.
+
+## 4. How the pieces are made, and which tool does what
 
 | Step | What happens | Tool |
 |---|---|---|
 | Research | Find the true story, people and dates; write `script.md` with a scene table (time, narration, picture), fact notes and sources. | Claude Code, web search and page fetch |
 | Style frame | One still in the house style, approved before any animation. | Python writes an SVG; headless Chrome turns it into a PNG |
 | Voice | Each scene is read in one go by ElevenLabs with word timestamps (`vo_eleven.py`, model `eleven_multilingual_v2`, speed 1.15). The word timings set the timeline and the on-screen words. | ElevenLabs text-to-speech API (the key in the Keychain is restricted to speech) |
-| Animation | `vfilm.py` (vertical) or `film.py` (landscape) draws every frame as an SVG: a 3D camera, the book, paper pieces hinged on the pages, wires and struts, page flips, the caption strip. Scene lengths follow the voice. | Python (numpy; Pillow to measure caption text) |
+| Animation | `vfilm.py` (vertical) or `film.py` (landscape) draws every frame as an SVG: a 3D camera, the book, paper pieces hinged on the pages, wires and struts, page flips, the caption strip. Scene lengths follow the voice. Series episodes: `series/popup.py` with the episode's `anim/scenes.py` (section 3). | Python (numpy; Pillow to measure caption text) |
 | Render | About 1,700 frames in parallel (`render.py`, 14 workers, about 6 minutes; a hung Chrome is killed and retried). | Headless Google Chrome |
 | Music | An instrumental track the length of the film. The ElevenLabs connector has a **Music** node (`eleven_music_v2_5`, instrumental, set the duration) and a **Video to Music** node that scores a silent cut to its pacing; or make it on the ElevenLabs site and drop the mp3 into `anim/music/`. | ElevenLabs (uses credits) |
 | Sound | `vfilm_sfx.py` / `film_sfx.py`: each scene's read as one unbroken file, effects made in code (beeps, page whooshes, thumps, clicks; the ElevenLabs **Sound Effects** node can make richer ones), the music lined up to end on the last frame and ducked under the voice, stereo, peak-limited. | Python (numpy) and ffmpeg |
 | Check | `flicker_check.py` flags one-frame blinks and missing frames; also tile frames from across the film and measure voice and music levels. | Python (Pillow, numpy) |
 | Encode | Full quality (crf 18) and a phone copy (crf 26, under 30 MB) into `output/`. | ffmpeg (`build.sh` does render → check → encode) |
 
-## 4. Rules learned on the GPS film
+## 5. Rules learned on the GPS film
 
 **Story and look**
 - **Story first, checked.** One twist, real names, sources in `script.md`; dates the sources disagree on stay out of the narration.
 - **Show the mechanism.** Nothing floats: every move has a visible tab, wire, strut or crank behind it.
+- **Objects, not cards.** Every piece is cut to the shape of the thing it is, and the spread is a whole scene with a backdrop, back, middle and front layers and hanging pieces (section 3). Episode 1's first draft used one card shape with a different icon on each; it was rejected.
 - **Camera low and close.** Paper fills the frame; never top-down.
 
 **Vertical (9:16)**
@@ -77,7 +108,7 @@ Paste this into a new Claude Code session opened in this repo, and fill in the b
 **Keys**
 - The ElevenLabs key stays in the macOS Keychain (`security add-generic-password -s elevenlabs -a elevenlabs -w`). Never put it in a file, a URL or a chat. This repo is public.
 
-## 5. What you need on the machine
+## 6. What you need on the machine
 
 - macOS (the scripts use its Baskerville, Big Caslon and Arial fonts and the Keychain).
 - Python 3.11 or newer with `pip install -r requirements.txt` (numpy, Pillow).
