@@ -19,8 +19,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 SERIES = ROOT / "series"
 GPS = ROOT / "videos/gps-history/anim"
-FPS, SECONDS, SR = 30, 60, 48000
+FPS, SECONDS, SR = 30, 60, 48000          # SECONDS: the longest a film may run
 LEAD, GAP, CLOSE = .30, .15, 58.35
+MAX_TEMPO = 1.12                          # the voice may be sped up this much, never slowed
 
 
 def read(path):
@@ -155,9 +156,10 @@ def prepare(ep, silent=False, music=None, no_music=False):
     import numpy as np
     d = work(ep)
     d.mkdir(parents=True, exist_ok=True)
+    from series.sound import closing
     if silent:
         timeline = draft_timeline(ep)
-        data = np.zeros((SR*SECONDS,2), dtype="float32")
+        data = np.zeros((round(closing(timeline)[-1]*SR),2), dtype="float32")
         return timeline, data
     raw, align = [], []
     for i, scene in enumerate(ep["scenes"],1):
@@ -169,20 +171,24 @@ def prepare(ep, silent=False, music=None, no_music=False):
         ffmpeg("-i",mp3,"-ac",1,"-ar",SR,"-c:a","pcm_s16le",p)
         raw.append(p)
         align.append(words(read(meta)["alignment"]))
-    target = CLOSE-6*(LEAD+GAP)-.25
-    tempo = sum(len(loadwav(p))/SR for p in raw)/target
-    if not .80<=tempo<=1.30:
-        raise ValueError(f"Voice requires {tempo:.2f}x tempo; revise narration or record again.")
+    # The film runs as long as the voice at its own pace (like the GPS master), up to SECONDS.
+    # The read is never slowed down; it is sped up only if it would run past SECONDS.
+    after = closing([{"end":0.}])[-1]
+    budget = SECONDS-after-len(raw)*LEAD-(len(raw)-1)*GAP
+    speech = sum(len(loadwav(p))/SR for p in raw)
+    tempo = max(1.,speech/budget)
+    if tempo>MAX_TEMPO:
+        raise ValueError(f"Narration runs {speech:.1f}s, over the {budget:.1f}s that fits; shorten it.")
     timeline = []
     data = np.zeros((SR*SECONDS,2), dtype="float32")
     t0 = 0.
     for i,(p,w) in enumerate(zip(raw,align),1):
         fit = d/f"fit{i}.wav"
-        ffmpeg("-i",p,"-af",f"atempo={tempo:.8f}","-ac",1,"-ar",SR,"-c:a","pcm_s16le",fit)
+        ffmpeg("-i",p,*(["-af",f"atempo={tempo:.8f}"] if tempo>1 else []),"-ac",1,"-ar",SR,"-c:a","pcm_s16le",fit)
         a = loadwav(fit)
         start = t0+LEAD
         end = start+len(a)/SR
-        if end>CLOSE-.08:
+        if end>SECONDS-after+.01:
             raise ValueError("Narration overlaps closing animation; revise or re-record.")
         rms = float(np.sqrt(np.mean(a*a)))
         if rms < .001:
@@ -193,7 +199,9 @@ def prepare(ep, silent=False, music=None, no_music=False):
         timeline.append({"t0":t0,"start":start,"end":end,
                          "words":[(word,st/tempo,en/tempo) for word,st,en in w]})
         t0 = end+GAP
-    print(f"Narration tempo: {tempo:.3f}x; last word audio ends at {timeline[-1]['end']:.2f}s")
+    total = closing(timeline)[-1]
+    data = data[:round(total*SR)]
+    print(f"Narration tempo: {tempo:.3f}x; last word ends at {timeline[-1]['end']:.2f}s; film runs {total:.2f}s")
     if not no_music:
         music = Path(music) if music else folder(ep)/"anim/music/score.mp3"
         if not music.is_file():
@@ -201,9 +209,10 @@ def prepare(ep, silent=False, music=None, no_music=False):
         score = d/"score.wav"
         ffmpeg("-i",music,"-ac",2,"-ar",SR,"-c:a","pcm_s16le",score)
         bed = loadwav(score)
-        if len(bed)<SR*SECONDS:
-            bed = np.pad(bed,((SR*SECONDS-len(bed),0),(0,0)))
-        bed = bed[-SR*SECONDS:]
+        n = len(data)                      # the score ends with the film's last frame
+        if len(bed)<n:
+            bed = np.pad(bed,((n-len(bed),0),(0,0)))
+        bed = bed[-n:]
         rms = float(np.sqrt(np.mean(bed*bed)))
         if rms < .0001:
             raise ValueError("Music is silent")
@@ -226,6 +235,16 @@ def prepare(ep, silent=False, music=None, no_music=False):
     mix_effects(data,timeline,ep["id"],ep["scenes"])
     data *= min(1., .97/max(.001,float(np.max(np.abs(data)))))
     return timeline,data
+
+
+def timing(ep):
+    """After the voice is recorded: the film's length and each spread's start, for the music brief."""
+    from series.sound import closing
+    timeline,_ = prepare(ep,no_music=True)
+    c0,_,_,_,total = closing(timeline)
+    for i,(s,scene) in enumerate(zip(timeline,ep["scenes"]),1):
+        print(f"{s['t0']:5.1f}-{(timeline[i]['t0'] if i<len(timeline) else c0):5.1f} s  spread {i}: {scene['label']}")
+    print(f"{c0:5.1f}-{total:5.1f} s  the book closes and stands up\nFilm length: {total:.2f} s (music duration_seconds)")
 
 
 def clean(p):
@@ -259,7 +278,7 @@ def build(ep,args,sample=False):
     timeline, data = prepare(ep,args.silent,args.music,args.no_music)
     d = work(ep)/("sample" if sample else "full")
     svg,png = clean(d/"svg"),clean(d/"png")
-    count = math.ceil((timeline[0]["end"]+.12)*FPS) if sample else SECONDS*FPS
+    count = math.ceil((timeline[0]["end"]+.12)*FPS) if sample else round(len(data)/SR*FPS)
     film = PopupFilm(ep,timeline)
     for i in range(count):
         frame = film.frame(i/FPS)
@@ -278,8 +297,9 @@ def build(ep,args,sample=False):
     out.mkdir(exist_ok=True)
     name = ep["slug"]+"-vertical"+("-sample" if sample else "")+("-draft" if args.silent else "")
     full,share = out/(name+".mp4"),out/(name+"-share.mp4")
+    # No -frames:v here: with x264's look-ahead it ends the file before the last ~2.8 s of audio.
     ffmpeg("-framerate",FPS,"-i",png/"f%04d.png","-i",wav,
-           "-frames:v",count,"-c:v","libx264","-preset","slow","-crf",18,
+           "-c:v","libx264","-preset","slow","-crf",18,
            "-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart",full)
     ffmpeg("-i",full,"-c:v","libx264","-crf",26,"-preset","medium",
            "-c:a","aac","-b:a","128k","-movflags","+faststart",share)
@@ -290,11 +310,13 @@ def build(ep,args,sample=False):
         raise ValueError("Phone copy still exceeds 30 MB; lower bitrate.")
     info=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(full)]))
     video=next(s for s in info["streams"] if s["codec_type"]=="video")
+    audio=next(s for s in info["streams"] if s["codec_type"]=="audio")
+    assert abs(float(audio["duration"])-count/FPS)<.10, f"audio runs {audio['duration']} s of {count/FPS:.2f} s"
     assert (video["width"],video["height"])==(1080,1920)
     assert int(video["nb_frames"])==count
     assert abs(float(info["format"]["duration"])-count/FPS)<.10
     if not sample:
-        assert abs(float(video["duration"])-60)<.04
+        assert count<=SECONDS*FPS
     print(f"Rendered {full} and {share}; review flicker report and picture/audio before release.")
 
 
@@ -312,7 +334,7 @@ def main():
     sub = p.add_subparsers(dest="command",required=True)
     sub.add_parser("list")
     sub.add_parser("validate")
-    for cmd in ("preview","voice","sample","build"):
+    for cmd in ("preview","voice","sample","build","timing"):
         a = sub.add_parser(cmd)
         a.add_argument("episode")
         options(a)
@@ -339,6 +361,8 @@ def main():
         print(f"\n=== {ep['slug']} ===",flush=True)
         if cmd=="voice":
             voice(ep,args.force)
+        elif cmd=="timing":
+            timing(ep)
         elif cmd=="preview":
             preview(ep,args)
         else:

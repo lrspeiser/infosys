@@ -2,13 +2,14 @@
 
 Educational short films about the unexpected connections, accidents and insights behind discoveries, inventions, business and culture. Each film is an illustrated book whose pages unfold into moving paper worlds, with visible tabs, wires and struts, narration, synchronized word-by-word captions and music.
 
-**Target format:** vertical 9:16, 1080 × 1920, 30 fps, 60 seconds, plus a phone-friendly copy under 30 MB.
+**Target format:** vertical 9:16, 1080 × 1920, 30 fps, up to 60 seconds (length follows the narration), plus a phone-friendly copy under 30 MB.
 
 ## Watch the original film
 
 | Film | Story | Watch |
 |---|---|---|
 | [The Flip](videos/gps-history) | How tracking Sputnik's beep led to satellite navigation and GPS | [Vertical, 55.6 s](videos/gps-history/output/gps-history-vertical.mp4) · [Vertical phone copy](videos/gps-history/output/gps-history-vertical-share.mp4) · [Landscape, 59.9 s](videos/gps-history/output/gps-history.mp4) |
+| [The Noise](videos/cosmic-pigeons) (series episode 1) | Why two pigeons helped reveal the early universe | Built locally (53.2 s); [frames from the finished film](style/reference/episode-01-the-noise.png) |
 
 The original GPS film is complete and remains the visual reference for the series. Its finished files and default rebuild behavior are preserved.
 
@@ -26,7 +27,7 @@ This creates 11 full-resolution sampled stills and a contact sheet under `style/
 
 ## 29-story series
 
-All 29 episodes are scripted, with six spreads each, editorial notes, source links, narration and music direction. **Status:** episode 1 has its pop-up spreads drawn (silent draft, awaiting review); the other 28 have narration and beat titles, and need each spread designed as a pop-up world and drawn in `anim/scenes.py`. Narration, music and final review are pending for all.
+All 29 episodes are scripted, with six spreads each, editorial notes, source links, narration and music direction. **Status:** episode 1 is finished (pop-up spreads, narration, generated score); the other 28 have narration and beat titles, and need each spread designed as a pop-up world and drawn in `anim/scenes.py`, then narration and music.
 
 | # | Episode | Story | Production input |
 |---:|---|---|---|
@@ -75,42 +76,20 @@ python3 -m unittest series.test_series series.test_style
 python3 tools/series_video.py list
 ```
 
-### Produce a single episode
+### Make the next episode
 
-Example: episode 10, the computer moth. Review the script, preview the seven stills, and approve the visual direction before recording.
-
-```bash
-python3 tools/series_video.py preview 10
-python3 tools/series_video.py sample 10 --silent
-SSL_CERT_FILE=/etc/ssl/cert.pem python3 tools/series_video.py voice 10
-python3 tools/series_video.py sample 10 --no-music
-```
-
-Place a licensed instrumental score at `videos/computer-moth/anim/music/score.mp3` using the episode's music prompt. Then:
+Follow [SERIES_PRODUCTION.md, "Make the next episode, step by step"](SERIES_PRODUCTION.md#make-the-next-episode-step-by-step): check the story, design the six spreads as pop-up worlds, draw them in `anim/scenes.py` (copying episode 1), preview, record the narration, generate music timed to the spreads, build and check. The short version:
 
 ```bash
-python3 tools/series_video.py build 10
+python3 tools/series_video.py preview 2                                  # eight stills to review
+python3 tools/series_video.py build 2 --silent                           # silent draft
+SSL_CERT_FILE=/etc/ssl/cert.pem python3 tools/series_video.py voice 2    # narration (credits)
+python3 tools/series_video.py timing 2                                   # film length and spread times
+python3 tools/music_check.py 2 take1.mp3 take2.mp3 take3.mp3 take4.mp3   # pick the music take
+python3 tools/series_video.py build 2                                    # the finished film
 ```
 
-The full movie and phone copy are written to the episode's `output/` folder. Use `--no-music` explicitly to build with narration and effects only; `--silent` creates a draft without narration or music. A voice command uses paid ElevenLabs credits; cached unchanged narration is reused.
-
-### Batch production
-
-Start with a few episodes and approve previews and samples before producing all 29.
-
-```bash
-python3 tools/series_video.py batch preview --ids 1,10,11,12,17
-python3 tools/series_video.py batch build --ids 1,10,11,12,17 --silent
-```
-
-After script, visual and audio review, record the narration, supply each episode's music and render:
-
-```bash
-SSL_CERT_FILE=/etc/ssl/cert.pem python3 tools/series_video.py batch voice
-python3 tools/series_video.py batch build
-```
-
-Batch commands run sequentially and stop on errors. Omit `--ids` for the 29 numbered episodes; use `--ids 0` for the optional GPS remake. Review the flicker report, safe zones, caption alignment, speech pacing, audio mix, loop and factual references before publishing. The new pipeline has not yet been end-to-end tested on the production Mac.
+The film and its phone copy are written to the episode's `output/` folder. Episode 1 was made this way end to end.
 
 ## Repository layout
 
@@ -122,7 +101,8 @@ HOW_TO_MAKE_A_VIDEO.md     Original film guide and house style
 SERIES_PRODUCTION.md      Shared series production guide
 tools/
   new_video.py            Scaffold for bespoke films from the GPS code
-  series_video.py         Validate, preview, voice, sample, build, batch
+  series_video.py         List, validate, preview, voice, timing, sample, build, batch
+  music_check.py          Measure music takes against an episode's spread times
   extract_style_frames.py Extract exact master frames locally
 series/
   README.md               Episode catalog

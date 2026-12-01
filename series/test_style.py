@@ -65,7 +65,7 @@ class StyleTests(unittest.TestCase):
     def test_all_modified_python_parses(self):
         for rel in ["series/house_style.py","series/popup.py","series/sound.py",
                     "videos/cosmic-pigeons/anim/scenes.py",
-                    "tools/extract_style_frames.py","tools/series_video.py",
+                    "tools/extract_style_frames.py","tools/series_video.py","tools/music_check.py",
                     "videos/gps-history/anim/scene1.py","videos/gps-history/anim/vertical.py",
                     "videos/gps-history/anim/vscene1.py"]:
             ast.parse((ROOT/rel).read_text(),filename=rel)

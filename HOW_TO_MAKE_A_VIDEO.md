@@ -26,7 +26,7 @@ Paste this into a new Claude Code session opened in this repo, and fill in the b
 >
 > **Voice:** ElevenLabs voice `rPZcDAY6w7P5W4oOXZYc` (key in the Keychain, service `elevenlabs`). **Text:** each narration line shown word by word on a paper strip, in time with the voice.
 >
-> **Music:** an instrumental track from the ElevenLabs music generator, sized to the film, ending on the last shot, ducked under the voice.
+> **Music:** an instrumental track from the ElevenLabs music generator, made after the narration to the film's exact length from a brief timed to the spreads, ending on the last shot, ducked under the voice (SERIES_PRODUCTION.md, Music).
 >
 > **Work in steps and stop for my OK at each:** (1) the script with sources plus one still frame of the style, (2) scene 1 animated with sound, (3) the whole film. Send me a phone copy under 30 MB each time. No long pauses and no flicker.
 >
@@ -58,7 +58,9 @@ A spread is a small paper world, not a slide with pictures on it. Look at any GP
 | `vbanner`, `vtag`, `fh.person`, `fh.paper_tag` | The place-and-year banner that drops on two wires; pop-out paper tags; little engraved people. |
 | `c.at("word")` | When the narrator says that word, from the voice's own timing (estimated in silent drafts). |
 
-The world: x runs across the page (about -390 to 390; keep key art left of 290 for the apps' buttons), `d` from the spine toward the camera (0 to 1050), z up the backdrop (0 to 1040). The main action sits between z = 150 and 870.
+The world: x runs across the page (about -390 to 390; keep key art left of 290 for the apps' buttons), `d` from the spine toward the camera (0 to 1050), z up the backdrop (0 to 1040). On screen, a point lands at roughly y = 1450 + 0.34·d − 1.38·z.
+
+**Keep every piece's important part above the caption band.** The caption strip covers screen y ≈ 1320–1520 whenever the narrator speaks, and silent drafts don't show it, so check frames from a voiced build. Front pieces (d ≈ 550–650) need `lift` of about 220–260, so their faces, dials and boards sit at y ≈ 1000–1300 with only stalks and legs behind the caption. Raise the hills behind them to match (crest at z ≈ 270–360), so the middle objects stand above the front pieces. In episode 1's first voiced build the chalkboard, checklist and recorder were hidden behind the captions and had to be raised.
 
 ## 4. How the pieces are made, and which tool does what
 
@@ -69,7 +71,7 @@ The world: x runs across the page (about -390 to 390; keep key art left of 290 f
 | Voice | Each scene is read in one go by ElevenLabs with word timestamps (`vo_eleven.py`, model `eleven_multilingual_v2`, speed 1.15). The word timings set the timeline and the on-screen words. | ElevenLabs text-to-speech API (the key in the Keychain is restricted to speech) |
 | Animation | `vfilm.py` (vertical) or `film.py` (landscape) draws every frame as an SVG: a 3D camera, the book, paper pieces hinged on the pages, wires and struts, page flips, the caption strip. Scene lengths follow the voice. Series episodes: `series/popup.py` with the episode's `anim/scenes.py` (section 3). | Python (numpy; Pillow to measure caption text) |
 | Render | About 1,700 frames in parallel (`render.py`, 14 workers, about 6 minutes; a hung Chrome is killed and retried). | Headless Google Chrome |
-| Music | An instrumental track the length of the film. The ElevenLabs connector has a **Music** node (`eleven_music_v2_5`, instrumental, set the duration) and a **Video to Music** node that scores a silent cut to its pacing; or make it on the ElevenLabs site and drop the mp3 into `anim/music/`. | ElevenLabs (uses credits) |
+| Music | Record the voice first, then run `python3 tools/series_video.py timing <episode>` for the film's length and each scene's start. Ask the ElevenLabs **Music** node (`eleven_music_v2_5`, instrumental, `duration_seconds` = the film's length) for a score whose brief describes the sound and how it changes at each scene's time, for example "0-9 s: a curious, tiptoeing woodwind tune over light pizzicato … 33-44 s: slow swelling luminous strings". Describe the music, not the pictures. It returns four takes: keep the one whose changes land on the scene times and whose ending is clean, as `anim/music/score.mp3`. (The **Video to Music** node can instead score an uploaded silent cut.) | ElevenLabs connector (about 800 credits a take) |
 | Sound | `vfilm_sfx.py` / `film_sfx.py`: each scene's read as one unbroken file, effects made in code (beeps, page whooshes, thumps, clicks; the ElevenLabs **Sound Effects** node can make richer ones), the music lined up to end on the last frame and ducked under the voice, stereo, peak-limited. | Python (numpy) and ffmpeg |
 | Check | `flicker_check.py` flags one-frame blinks and missing frames; also tile frames from across the film and measure voice and music levels. | Python (Pillow, numpy) |
 | Encode | Full quality (crf 18) and a phone copy (crf 26, under 30 MB) into `output/`. | ffmpeg (`build.sh` does render → check → encode) |
@@ -86,10 +88,10 @@ The world: x runs across the page (about -390 to 390; keep key art left of 290 f
 - **Build vertical from the start.** Cropping or letterboxing a 16:9 film leaves the picture tiny or cuts half of it away (`videos/gps-history/frame/vertical-problem.png`).
 - **Book layout:** bound at the top like a pop-up theatre. The spine runs across the frame; the lower page lies flat as the stage floor and the upper page stands up as a tall backdrop. Pieces stand on parallel folds tied to the backdrop by paper struts.
 - **Stack the action vertically:** sky and satellites at the top, ground and people at the bottom.
-- **Keep clear of the apps' buttons:** nothing important in the top ~250 px, the bottom ~420 px or the right ~130 px. Captions sit just above the bottom zone, about 68 px type, in one or two even rows.
+- **Keep clear of the apps' buttons:** nothing important in the top ~250 px, the bottom ~420 px or the right ~130 px. Captions sit just above the bottom zone, about 68 px type, in one or two even rows, and cover y ≈ 1320–1520: no key art there either (section 3).
 - **Hook in the first second:** a strong picture and the voice by about 0.3 s.
 - **Loop:** end on the same shot as the first frame (the GPS film closes the book and stands it back up), so a Reel or Short replays without a jump.
-- 60 seconds fits one Story clip, a Reel and a Short.
+- Up to 60 seconds fits one Story clip, a Reel and a Short. Let the narration set the length; never slow the voice to fill a minute.
 
 **Pacing**
 - **No long pauses.** Change scenes with a calendar-style page flip that folds the old pop-up away while the new one rises; start the voice about 0.3 s into the flip; hold about 0.15 s after a scene's last word.

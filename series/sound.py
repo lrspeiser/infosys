@@ -6,6 +6,17 @@ band-limited paper noise, decaying wood thumps and mechanical clicks.
 import numpy as np
 
 SR = 48000
+# After the last word: the book shuts, then stands back up on the opening shot (the loop).
+CLOSE_AFTER, CLOSE_LEN, STAND_GAP, STAND_LEN, END_HOLD = .20, .62, .06, .77, .20
+
+
+def closing(timeline):
+    """(close starts, closed, stand starts, stood, film ends) from the last word's end."""
+    c0 = timeline[-1]["end"] + CLOSE_AFTER
+    c1 = c0 + CLOSE_LEN
+    s0 = c1 + STAND_GAP
+    s1 = s0 + STAND_LEN
+    return c0, c1, s0, s1, s1 + END_HOLD
 
 
 def mix_effects(data, timeline, ep_id, scenes):
@@ -85,16 +96,11 @@ def mix_effects(data, timeline, ep_id, scenes):
             pop(t+.45,.24)
         at = max(s["start"]+.6,t+2.65 if i==0 else t+.8)
         if at+.5<s["end"]:
-            motion=scenes[i]["motion"]
-            if motion in ("scan","spin","slide","flip"):
-                click(at,.12)
-                click(at+.20,.10)
-            elif motion in ("rise","pulse"):
-                pop(at,.20)
-            else:
-                plink(at,.14)
-    whoosh(58.35,.68,.20)
-    thump(59.03,.75,48)
-    click(59.75,.10)
+            pop(at,.18)            # a pull-tab piece standing up
+            click(at+.20,.10)
+    c0, c1, s0, s1, _ = closing(timeline)
+    whoosh(c0,.68,.20)
+    thump(c1+.06,.75,48)
+    click(s1-.05,.10)
     data += (fx*.16)[:,None]
     return data

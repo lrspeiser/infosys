@@ -22,8 +22,9 @@ Episode: ________    Reviewer/date: ________    Commit: ________
 
 - [ ] All spreads have topic-specific stage action and mechanical linkages; no fallback placeholder art.
 - [ ] Calendar page transitions, low camera, stable grain and lighting; no flash or flicker.
-- [ ] Validate data, SVGs, frame count and MP4 with ffprobe; 1080×1920, 30 fps, 1,800 frames, 60 seconds.
-- [ ] Inspect safe areas, caption legibility, alignment, transitions and actual first/last frames.
+- [ ] Validate data, SVGs, frame count and MP4 with ffprobe; 1080×1920, 30 fps, 60 seconds or less, voice not slowed.
+- [ ] Inspect safe areas, caption legibility, alignment, transitions and actual first/last frames. No key art hidden behind the caption strip in voiced frames.
+- [ ] Music generated to the film's length from a brief timed to the spreads; takes measured with `tools/music_check.py`; brief and chosen take recorded in `script.md`.
 - [ ] Listen to entire voice/music/effects; music ducks below voice, ends cleanly with loop.
 - [ ] Full quality and phone copy under 30 MB. Check factual references and music rights.
 - [ ] Record actual checks and user approval before marking released.

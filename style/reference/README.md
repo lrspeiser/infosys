@@ -13,6 +13,10 @@ These original reference PNGs are committed here as byte-for-byte copies of the 
 
 ![Vertical spread](vertical-open-spread.png)
 
+## The approved series look: episode 1
+
+[episode-01-the-noise.png](episode-01-the-noise.png) shows twelve frames from the finished, approved episode 1 (THE NOISE), with captions. It is the model for every series episode: each spread is a paper world with a painted backdrop, a floor-page entry, and shaped pieces at the back, middle and front, with key art kept above the caption strip. Its code is [videos/cosmic-pigeons/anim/scenes.py](../../videos/cosmic-pigeons/anim/scenes.py). The cards in `style/rejected/episode-01-cards.png` are what it replaced.
+
 ## Actual frames from the finished film
 
 The [1080×1920 completed GPS movie](../../videos/gps-history/output/gps-history-vertical.mp4) is already checked into the repo. Extract 11 full-resolution stills and an overview contact sheet on the local production machine:

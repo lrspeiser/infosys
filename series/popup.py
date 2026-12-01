@@ -24,10 +24,10 @@ import vfilm as vf         # noqa: E402  GPS pop-up mechanisms
 from scene1 import mp, INK, box, edges, solid, facing, ease_in, ease_out, ease_io, prog, smooth, lerp, back  # noqa: E402
 from vertical import W, H, CWV, PWV, PHV, OPEN  # noqa: E402
 from series import house_style as house  # noqa: E402
+from series.sound import closing  # noqa: E402
 
 FLIP = vf.FLIP
 NEAR = vs.NEAR
-CLOSE0, CLOSE1, STAND0, STAND1 = 58.35, 58.97, 59.03, 59.80   # the book shuts, then stands back up (loop)
 KEYS = vs.KEYS[:5]                                             # the GPS opening camera, up to the open spread
 
 
@@ -82,7 +82,8 @@ class PopupFilm:
         self.ep = ep
         self.tl = timeline
         self.sc = load_scenes(ep["slug"])
-        nxt = [s["t0"] for s in timeline[1:]] + [CLOSE0]
+        self.c0, self.c1, self.s0, self.s1, self.total = closing(timeline)
+        nxt = [s["t0"] for s in timeline[1:]] + [self.c0]
         self.cues = [Cue(scene, t, n) for scene, t, n in zip(ep["scenes"], timeline, nxt)]
         self.back = [self.sc.backdrop(k) for k in range(6)]
         self.floor = [self.sc.floor(k) for k in range(6)]
@@ -111,8 +112,8 @@ class PopupFilm:
     def cam(self, t, k):
         c = self.cues[k]
         tl = t - c.t0
-        if t >= STAND0:
-            return mix(self.base(STAND0 - c.t0, c.D), self.keys(0.0), smooth(prog(t, STAND0, STAND1)))
+        if t >= self.s0:
+            return mix(self.base(self.s0 - c.t0, c.D), self.keys(0.0), smooth(prog(t, self.s0, self.s1)))
         if k == 0:
             if t < KEYS[-1][0]:
                 return self.keys(t)
@@ -207,15 +208,15 @@ class PopupFilm:
         F = v.new_frame()
         shake = (0.0, 0.0)
         cap = house.caption(self.tl[k]["words"], t - self.tl[k]["start"])
-        if t >= CLOSE0:
+        if t >= self.c0:
             cap = ""
-            if t < STAND0:
-                self.open_state(F, 5, t - self.cues[5].t0, OPEN * (1 - ease_in(prog(t, CLOSE0, CLOSE1))))
+            if t < self.s0:
+                self.open_state(F, 5, t - self.cues[5].t0, OPEN * (1 - ease_in(prog(t, self.c0, self.c1))))
             else:
-                g = 90 * ease_out(prog(t, STAND0, STAND1))
-                g += 2.5 * math.sin(math.pi * prog(t, STAND1 - 0.15, STAND1 + 0.12)) * (g > 89)
+                g = 90 * ease_out(prog(t, self.s0, self.s1))
+                g += 2.5 * math.sin(math.pi * prog(t, self.s1 - 0.15, self.s1 + 0.12)) * (g > 89)
                 self.closed(F, min(g, 92.0))
-            shake = vf.shake_at(t, CLOSE1, 9)
+            shake = vf.shake_at(t, self.c1, 9)
         elif k == 0 and t < vs.T_OPEN0:
             self.closed(F, vs.fall_angle(t))
             if hasattr(self.sc, "peek"):

@@ -18,6 +18,14 @@
 | 5 | 0:40–0:50 | As the universe expanded, that ancient light stretched into microwaves. Penzias and Wilson had discovered the cosmic microwave background, powerful evidence for the Big Bang. | The oldest light. Deep-space backdrop. The early universe is a hot paper ball; at "universe expanded" its rings and galaxies are pushed outward on brass spokes. Below, a light wave is hooked to the joints of folded lazy tongs ("hot light"); at "stretched" a pull-tab opens the tongs and the wave stretches long and turns red ("microwaves"). On the hill below, the horn hears it; a "cosmic microwave background" tag pops at "cosmic". |
 | 6 | 0:50–1:00 | The discovery earned them a Nobel Prize in nineteen seventy-eight. Sometimes the noise isn't hiding the answer. Sometimes the noise is the answer. | Stockholm, 1978. The horn on its hill; the STOCKHOLM · 1978 banner drops. At "Nobel" a gold medal drops on a wire and swings. Penzias and Wilson stand up on a pull-tab. A paper "?" hanging by the horn turns over to "!" on the last "answer". Then the book closes and stands back up on the opening shot, so the film loops. |
 
+### Music
+
+Made after the narration was recorded. `python3 tools/series_video.py timing 1` gave a film of 53.2 s with spreads starting at 0, 9.1, 17.0, 24.1, 33.3 and 43.8 s and the book closing at 51.5 s. ElevenLabs Music v2.5, instrumental, `duration_seconds` 53.2, four takes from this brief:
+
+> Whimsical chamber-orchestral score with a warm storybook feel, around 92 bpm, led by pizzicato strings, clarinet and bassoon, with celesta, harp and soft brushed snare, intimate close-mic production. 0-9 s: a curious, tiptoeing woodwind tune over light pizzicato. 9-17 s: busier and inquisitive, a ticking clockwork pulse with muted plucks. 17-24 s: playful flutter of flute trills and a comic bassoon figure, ending on a puzzled pause. 24-33 s: a hushed, mysterious turn with low strings and harp arpeggios building quiet anticipation. 33-44 s: slow swelling luminous strings and shimmering celesta that open out wide and spacious. 44-51 s: warm, joyful full strings and soft French horns rising to a satisfied resolution. 51-53 s: one gentle sustained final chord that rings out and ends cleanly.
+
+`tools/music_check.py` rejected two takes (one faded out at 46 s, one dropped out at 12 s) and picked the third: it plays through to the book closing and brightens from spread to spread. That take is `anim/music/score.mp3`, and in the mix it sits about 9 dB under the voice.
+
 ### Fact notes
 Measurements began in 1964; publication in 1965. CMB is cooled radiation from the early universe, not the literal sound of the Big Bang.
 

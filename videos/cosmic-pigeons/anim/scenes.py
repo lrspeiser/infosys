@@ -438,13 +438,13 @@ def spin_tag(F, y, x, z, front, backside, spin, al, size=58, col=RED):
 # ================================================================ the spreads
 def sc1(F, tl, al, c):
     crest = (40, 130)
-    art, d = vf.hills_art(800, 320, 11, crest)
-    piece(F, 130, -400, 800, 320, art, d, al, struts=((-382, 150), (382, 150)))
+    art, d = vf.hills_art(800, 400, 11, crest)
+    piece(F, 130, -400, 800, 400, art, d, al, struts=((-382, 190), (382, 190)))
     hiss = smooth(prog(tl, 2.9, 3.8))
-    horn_piece(F, 140, -330, 1.65, on_hill(320, crest, -330, HW * 1.65), al, tl, hiss=hiss, perch=True)
+    horn_piece(F, 140, -330, 1.6, on_hill(400, crest, -330, HW * 1.6), al, tl, hiss=hiss, perch=True)
     vbanner(F, "HOLMDEL · 1964", tl, max(2.6, c.at("nineteen") - 0.6), al)
     piece(F, 620, -360, 250, 200, recorder_art(tl), "M10,18 H240 V200 H10 Z", al,
-          theta=pull(tl, max(3.0, c.at("researchers") - 0.5), 0.6), scale=1.05, lift=165, stalk=True)
+          theta=pull(tl, max(3.0, c.at("researchers") - 0.5), 0.6), scale=0.9, lift=255, stalk=True)
     vtag(F, -150.0, 150, 720, "?", tl, c.at("mysterious"), al, size=64, rot=10)
 
 
@@ -455,7 +455,7 @@ def sc2(F, tl, al, c):
     t_sweep = c.at("unwanted") - 0.2
     sw = prog(tl, t_sweep, c.end + 0.2)
     tilt = 26 * math.sin(2 * math.pi * 1.25 * sw) * smooth(prog(tl, t_sweep, t_sweep + 0.6)) if sw > 0 else 0.0
-    horn_piece(F, 140, -120, 1.2, on_hill(380, crest, -120, HW * 1.2), al, tl, tilt=tilt)
+    horn_piece(F, 140, -55, 1.2, on_hill(380, crest, -55, HW * 1.2), al, tl, tilt=tilt)
     vbanner(F, "BELL LABS", tl, FLIP + 0.05, al, zc=900.0)
     # the same hiss pinned all over the sky: one red mark wherever the horn looks
     marks = [(-300, 780), (-120, 850), (80, 800), (230, 720), (-280, 610), (190, 600), (-20, 690), (-150, 560)]
@@ -468,14 +468,14 @@ def sc2(F, tl, al, c):
                        f'<path d="{zig}" stroke="#f1e5c4" stroke-width="8" fill="none" stroke-linejoin="round"/>'
                        f'<path d="{zig}" stroke="{RED}" stroke-width="4" fill="none" stroke-linejoin="round"/>'
                        f'<circle cx="0" cy="-16" r="5" fill="{BRASS}" stroke="{BRASS_D}"/></g>', al)
-    piece(F, 560, -375, 134, 110, two_scientists(), SCI_SIL, al, theta=pull(tl, max(FLIP, c.at("Arno") - 0.4), 0.65),
-          scale=2.2, lift=110, stalk=True)
-    for (x, word, name) in ((-360, "Penzias", "A. PENZIAS"), (-190, "Wilson", "R. WILSON")):
+    piece(F, 560, -380, 134, 110, two_scientists(), SCI_SIL, al, theta=pull(tl, max(FLIP, c.at("Arno") - 0.4), 0.65),
+          scale=1.9, lift=215, stalk=True)
+    for (x, word, name) in ((-368, "Penzias", "A. PENZIAS"), (-200, "Wilson", "R. WILSON")):
         art_, w = name_tag(name)
-        piece(F, 575, x, w, 74, art_, f"M0,0 H{w:.0f} V32 H0 Z", al, theta=pull(tl, c.at(word) - 0.1, 0.5), scale=1.1, lift=325, tabs=False, op=0.2)
+        piece(F, 575, x, w, 74, art_, f"M0,0 H{w:.0f} V32 H0 Z", al, theta=pull(tl, c.at(word) - 0.1, 0.5), scale=1.05, lift=425, tabs=False, op=0.2)
     ticks = [prog(tl, c.at(w_) - 0.05, c.at(w_) + 0.2) for w_ in ("horn", "antenna", "equipment")]
     piece(F, 620, 60, 200, 250, checklist_art(ticks), "M10,10 H190 V248 H10 Z", al,
-          theta=pull(tl, max(FLIP, c.at("checked") - 0.45), 0.6), scale=0.95, lift=120, stalk=True)
+          theta=pull(tl, max(FLIP, c.at("checked") - 0.45), 0.6), scale=0.9, lift=255, stalk=True)
 
 
 def sc3(F, tl, al, c):
@@ -522,18 +522,18 @@ def sc3(F, tl, al, c):
 
 
 def sc4(F, tl, al, c):
-    crest = (120, 40)
-    art, d = vf.hills_art(800, 300, 41, crest)
-    piece(F, 120, -400, 800, 300, art, d, al, struts=((-382, 140), (382, 140)))
+    crest = (90, 40)
+    art, d = vf.hills_art(800, 330, 41, crest)
+    piece(F, 120, -400, 800, 330, art, d, al, struts=((-382, 150), (382, 150)))
     vbanner(F, "PRINCETON", tl, FLIP + 0.05, al, zc=905.0)
-    piece(F, 140, -390, 300, 230, princeton_art(), PRINCETON_SIL, al, scale=1.12, lift=on_hill(300, crest, -390, 300 * 1.12) - 6, tabs=False)
-    _, at = horn_piece(F, 150, 30, 0.82, on_hill(300, crest, 30, HW * 0.82), al, tl, mirror=True)
+    piece(F, 140, -390, 300, 230, princeton_art(), PRINCETON_SIL, al, scale=1.12, lift=on_hill(330, crest, -390, 300 * 1.12) - 6, tabs=False)
+    _, at = horn_piece(F, 150, 30, 0.82, on_hill(330, crest, 30, HW * 0.82), al, tl, mirror=True)
     piece(F, 560, -385, 166, 110, group_art(), GROUP_SIL, al, theta=pull(tl, max(FLIP, c.at("physicists") - 0.4), 0.65),
-          scale=1.85, lift=110, stalk=True)
+          scale=1.6, lift=225, stalk=True)
     slide = prog(tl, c.at("exactly") - 0.3, c.at("exactly") + 0.8)
     match = prog(tl, c.at("expected") - 0.2, c.at("expected") + 0.3)
     board = piece(F, 610, -20, 250, 206, chalkboard_art(slide, match), "M8,8 H242 V206 H8 Z", al,
-                  theta=pull(tl, max(FLIP, c.at("looking") - 0.4), 0.6), scale=1.05, lift=112, stalk=True)
+                  theta=pull(tl, max(FLIP, c.at("looking") - 0.4), 0.6), scale=1.0, lift=250, stalk=True)
     t_w = c.at("annoying") - 0.3
     if tl > t_w and al > OPEN - 1:
         m = at(hpt(1, 0, 0))
@@ -544,7 +544,7 @@ def sc4(F, tl, al, c):
             q = tuple(m[i] + (b[i] - m[i]) * u for i in range(3))
             sx, sy = s1.mp.proj(q)
             F.stage.append((q[1] - 1, f'<path d="M{sx - 11:.1f},{sy - 7:.1f} l5,9 l5,-9 l5,9 l5,-9" stroke="{RED}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'))
-    vtag(F, -640.0, 120, 560, "a perfect match", tl, c.at("expected") + 0.1, al, size=34, rot=-4)
+    vtag(F, -640.0, -40, 690, "a perfect match", tl, c.at("expected") + 0.1, al, size=34, rot=-4)
 
 
 def sc5(F, tl, al, c):
@@ -600,10 +600,10 @@ def sc5(F, tl, al, c):
     vtag(F, -170.0, 150, 515, "microwaves", tl, c.at("microwaves") - 0.1, al, size=32, rot=4, col="#7a2a1e")
     # the horn on its hill below, still hearing them
     crest = (40, 70)
-    art, d = vf.hills_art(800, 220, 51, crest)
-    piece(F, 330, -400, 800, 220, art, d, al, struts=((-382, 100), (382, 100)))
-    horn_piece(F, 340, -40, 0.72, on_hill(220, crest, -40, HW * 0.72), al, tl, hiss=smooth(prog(tl, c.at("Penzias") - 0.3, c.at("Penzias") + 0.4)))
-    vtag(F, -380.0, -205, 215, "cosmic microwave background", tl, c.at("cosmic"), al, size=24, rot=-3, col=INK)
+    art, d = vf.hills_art(800, 300, 51, crest)
+    piece(F, 330, -400, 800, 300, art, d, al, struts=((-382, 140), (382, 140)))
+    horn_piece(F, 340, -40, 0.72, on_hill(300, crest, -40, HW * 0.72), al, tl, hiss=smooth(prog(tl, c.at("Penzias") - 0.3, c.at("Penzias") + 0.4)))
+    vtag(F, -380.0, -205, 290, "cosmic microwave background", tl, c.at("cosmic"), al, size=24, rot=-3, col=INK)
 
 
 def sc6(F, tl, al, c):
@@ -622,8 +622,8 @@ def sc6(F, tl, al, c):
                f'<circle cx="120" cy="{-z - 84:.1f}" r="5" fill="none" stroke="{BRASS_D}" stroke-width="2.4"/>'
                f'<g transform="translate(120 {-z:.1f})">{medal_art()}</g></g>')
         fplace(F, -260.0, art, al)
-    piece(F, 560, 30, 134, 110, two_scientists(), SCI_SIL, al, theta=pull(tl, max(FLIP, c.at("discovery") - 0.3), 0.65),
-          scale=1.9, lift=110, stalk=True)
+    piece(F, 560, 40, 134, 110, two_scientists(), SCI_SIL, al, theta=pull(tl, max(FLIP, c.at("discovery") - 0.3), 0.65),
+          scale=1.7, lift=225, stalk=True)
     t_spin = c.at("answer", 1) - 0.9
     spin_tag(F, -170.0, -190, 640, "?", "!", ease_io(prog(tl, t_spin, t_spin + 0.8)), al)
 
