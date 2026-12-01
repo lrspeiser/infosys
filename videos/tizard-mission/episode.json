@@ -1,0 +1,98 @@
+{
+  "id": 11,
+  "slug": "tizard-mission",
+  "title": "THE SECRET SUITCASE",
+  "category": "History & invention",
+  "hook": "How Britain shared scientific secrets with America in 1940",
+  "twist": "Cooperation and manufacturing capacity multiply the value of an invention.",
+  "sources": [
+    "https://libraries.mit.edu/150books/2011/04/01/1945/"
+  ],
+  "fact_notes": "The Tizard Mission shared multiple technologies; emphasize cavity magnetron and the resulting radar collaboration, not claims that Britain gave every secret away.",
+  "music_prompt": "Quiet suspenseful strings, Atlantic journey, triumphant cooperative finale.",
+  "scenes": [
+    {
+      "label": "The secret cargo",
+      "props": [
+        "case",
+        "ship"
+      ],
+      "motion": "slide",
+      "vo": "In nineteen forty, Britain sent an extraordinary scientific mission across the Atlantic. Inside its closely guarded cargo was an invention that could change the war.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "The secret cargo. Engraved paper cutouts: case and ship. A visible brass track and pull-tab carry the second piece toward the first. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Britain's problem",
+      "props": [
+        "map",
+        "factory"
+      ],
+      "motion": "rise",
+      "vo": "Britain had brilliant research but was under immense wartime pressure. Sir Henry Tizard led a mission to share technology with American scientists and engineers.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Britain's problem. Engraved paper cutouts: map and factory. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The copper device",
+      "props": [
+        "magnetron",
+        "case"
+      ],
+      "motion": "flip",
+      "vo": "One of its prizes was the cavity magnetron: a compact device producing powerful microwaves. It made much smaller, more effective radar systems possible.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "The copper device. Engraved paper cutouts: magnetron and case. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Combine strengths",
+      "props": [
+        "dish",
+        "factory"
+      ],
+      "motion": "slide",
+      "vo": "The Americans brought industrial capacity and research resources. MIT established the Radiation Laboratory, where scientists and engineers developed more than a hundred wartime radar systems.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Combine strengths. Engraved paper cutouts: dish and factory. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Knowledge travels",
+      "props": [
+        "map",
+        "magnetron"
+      ],
+      "motion": "scan",
+      "vo": "The collaboration helped transform Allied radar. After the war, magnetron technology also found a completely different use in kitchens: microwave cooking.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "Knowledge travels. Engraved paper cutouts: map and magnetron. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A multiplying secret",
+      "props": [
+        "case",
+        "globe"
+      ],
+      "motion": "rise",
+      "vo": "The mission's lesson wasn't that Britain lacked an idea. It was that sharing the idea with the people who could develop and manufacture it multiplied its power.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "A multiplying secret. Engraved paper cutouts: case and globe. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

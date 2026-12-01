@@ -1,0 +1,100 @@
+{
+  "id": 13,
+  "slug": "grok-from-mars",
+  "title": "A WORD FROM MARS",
+  "category": "Language & technology",
+  "hook": "A fictional Martian word became the name of an AI",
+  "twist": "A science fiction concept travels through hacker culture into an AI brand.",
+  "sources": [
+    "https://www.etymonline.com/word/grok",
+    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm",
+    "https://www.reuters.com/business/musks-spacex-merge-with-xai-combined-valuation-125-trillion-bloomberg-news-reports-2026-02-02/"
+  ],
+  "fact_notes": "Heinlein coined the word in his 1961 novel. xAI named its chatbot Grok; SpaceX completed acquisition February 2, 2026. Avoid implying AI literally understands like a person.",
+  "music_prompt": "Retro science-fiction vibraphone, curious strings, gentle spaceward lift.",
+  "scenes": [
+    {
+      "label": "A Martian word",
+      "props": [
+        "mars",
+        "book"
+      ],
+      "motion": "rise",
+      "vo": "A science fiction writer invented a word for Martians in nineteen sixty-one. Sixty years later, it became the name of an artificial intelligence.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "A Martian word. Engraved paper cutouts: mars and book. Parallel-fold struts raise the second paper piece from the stage. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Stranger in a strange land",
+      "props": [
+        "book",
+        "person"
+      ],
+      "motion": "slide",
+      "vo": "In Robert Heinlein's novel Stranger in a Strange Land, a human raised on Mars returns to Earth. He brings a remarkable Martian word with him: grok.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Stranger in a strange land. Engraved paper cutouts: book and person. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Beyond memorizing",
+      "props": [
+        "cup",
+        "book"
+      ],
+      "motion": "flip",
+      "vo": "In the novel, the word literally means to drink, but its deeper meaning is to understand something so completely that it becomes part of you.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Beyond memorizing. Engraved paper cutouts: cup and book. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Hackers adopt it",
+      "props": [
+        "computer",
+        "book"
+      ],
+      "motion": "scan",
+      "vo": "The word spread through counterculture and computer programming. To grok a complicated system meant more than knowing its commands: it meant understanding how the pieces fit together.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Hackers adopt it. Engraved paper cutouts: computer and book. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "From fiction to AI",
+      "props": [
+        "chip",
+        "mars"
+      ],
+      "motion": "rise",
+      "vo": "The artificial intelligence company xAI chose Grok as its chatbot's name. Then, in February twenty twenty-six, SpaceX completed its acquisition of xAI.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "From fiction to AI. Engraved paper cutouts: chip and mars. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Back to Mars",
+      "props": [
+        "book",
+        "rocket"
+      ],
+      "motion": "orbit",
+      "vo": "A word invented for fictional Martians ended up attached to AI inside a real space company. Science fiction had supplied a name for a technology Heinlein never saw.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "Back to Mars. Engraved paper cutouts: book and rocket. A brass circular track and a paper clip guide the second piece around the first. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

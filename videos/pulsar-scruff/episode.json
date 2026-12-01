@@ -1,0 +1,99 @@
+{
+  "id": 7,
+  "slug": "pulsar-scruff",
+  "title": "LITTLE GREEN MEN",
+  "category": "Astronomy",
+  "hook": "A tiny scribble on a chart revealed a cosmic lighthouse",
+  "twist": "A recurring signal dismissed as interference turns out to be a rotating neutron star.",
+  "sources": [
+    "https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars",
+    "https://www.pbs.org/wgbh/aso/databank/entries/dp67be.html"
+  ],
+  "fact_notes": "First scruff August 1967; clear pulses November 28. The period was about 1.337 s. LGM was an informal nickname, not evidence of aliens.",
+  "music_prompt": "Sparse metronome, mysterious strings, rotating lighthouse motif.",
+  "scenes": [
+    {
+      "label": "The tiny scribble",
+      "props": [
+        "wave",
+        "person"
+      ],
+      "motion": "scan",
+      "vo": "In nineteen sixty-seven, graduate student Jocelyn Bell was reading miles of radio telescope charts when a tiny irregular mark caught her eye.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "The tiny scribble. Engraved paper cutouts: wave and person. A slotted brass rail sweeps a red index mark across the illustration. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "It returns",
+      "props": [
+        "dish",
+        "wave"
+      ],
+      "motion": "pulse",
+      "vo": "The signal kept coming from the same region of sky. A faster recorder finally revealed evenly spaced pulses, a little over one second apart.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "It returns. Engraved paper cutouts: dish and wave. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Little green men?",
+      "props": [
+        "wave",
+        "stars"
+      ],
+      "motion": "pulse",
+      "vo": "It was so regular that the researchers jokingly called the source Little Green Men. They checked other instruments and found more signals from different parts of the sky.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Little green men?. Engraved paper cutouts: wave and stars. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A cosmic lighthouse",
+      "props": [
+        "star",
+        "dish"
+      ],
+      "motion": "orbit",
+      "vo": "The explanation was remarkable: a rapidly rotating neutron star sending beams of radiation into space. When a beam sweeps across Earth, we detect a pulse.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "A cosmic lighthouse. Engraved paper cutouts: star and dish. A brass circular track and a paper clip guide the second piece around the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A natural clock",
+      "props": [
+        "star",
+        "clock"
+      ],
+      "motion": "spin",
+      "vo": "Like the beam of a lighthouse, the radiation reaches us over and over again. Some pulsars are so regular they can serve as extraordinary cosmic clocks.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "A natural clock. Engraved paper cutouts: star and clock. A visible axle and crank slowly rotate the second paper piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Trust the anomaly",
+      "props": [
+        "person",
+        "star"
+      ],
+      "motion": "rise",
+      "vo": "Bell had discovered a new class of astronomical object by noticing a mark others might have ignored. Sometimes the smallest scribble is the biggest discovery.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "Trust the anomaly. Engraved paper cutouts: person and star. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

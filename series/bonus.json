@@ -1,0 +1,11 @@
+[
+  {
+    "id": 0,
+    "slug": "sputnik-flip-60",
+    "title": "THE FLIP",
+    "category": "Space & navigation",
+    "hook": "How a satellite's beep became a way to find yourself",
+    "script": "videos/sputnik-flip-60/script.md",
+    "input": "videos/sputnik-flip-60/episode.json"
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "id": 4,
+  "slug": "hamming-code",
+  "title": "THE COMPUTER THAT FIXED ITSELF",
+  "category": "Computing",
+  "hook": "A ruined weekend inspired error-correcting codes",
+  "twist": "Use extra checks not merely to detect an error but to locate and repair it.",
+  "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/",
+    "https://doi.org/10.1002/j.1538-7305.1950.tb00463.x"
+  ],
+  "fact_notes": "Hamming's paper appeared in 1950. A single-error-correcting Hamming code cannot repair arbitrary errors; example is conceptual.",
+  "music_prompt": "Clockwork pizzicato, relay clicks, bright mathematical resolution.",
+  "scenes": [
+    {
+      "label": "Monday morning",
+      "props": [
+        "computer",
+        "clock"
+      ],
+      "motion": "pulse",
+      "vo": "Imagine leaving a computer to work all weekend, then returning Monday to discover it stopped almost immediately. Richard Hamming experienced exactly that at Bell Labs.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "Monday morning. Engraved paper cutouts: computer and clock. A mechanical crank makes the second paper piece expand and contract gently. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Detected, not fixed",
+      "props": [
+        "bits",
+        "computer"
+      ],
+      "motion": "scan",
+      "vo": "The computer could recognize a calculation error. But when nobody was around to fix it, it abandoned the work. Detecting the problem wasn't enough.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Detected, not fixed. Engraved paper cutouts: bits and computer. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A better question",
+      "props": [
+        "bits",
+        "grid"
+      ],
+      "motion": "flip",
+      "vo": "Hamming wondered: if the machine can tell something is wrong, can it also tell which bit is wrong? He added cleverly arranged extra check bits.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "A better question. Engraved paper cutouts: bits and grid. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Locate the error",
+      "props": [
+        "grid",
+        "bits"
+      ],
+      "motion": "scan",
+      "vo": "Different groups of bits are checked for even or odd totals. When one bit flips, the pattern of failed checks identifies its exact location.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Locate the error. Engraved paper cutouts: grid and bits. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Flip it back",
+      "props": [
+        "bits",
+        "check"
+      ],
+      "motion": "flip",
+      "vo": "The machine can change that bit back, automatically. Hamming published his error-correcting codes in nineteen fifty, laying foundations for an entire field.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "Flip it back. Engraved paper cutouts: bits and check. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Reliability from redundancy",
+      "props": [
+        "chip",
+        "satellite"
+      ],
+      "motion": "rise",
+      "vo": "Error correction now protects computer memory, communications and spacecraft data. Hamming's frustrated weekend taught computers something essential: how to recognize and repair certain mistakes.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "Reliability from redundancy. Engraved paper cutouts: chip and satellite. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

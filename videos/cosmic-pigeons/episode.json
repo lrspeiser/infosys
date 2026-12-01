@@ -1,0 +1,99 @@
+{
+  "id": 1,
+  "slug": "cosmic-pigeons",
+  "title": "THE NOISE",
+  "category": "Astronomy",
+  "hook": "Why two pigeons helped reveal the early universe",
+  "twist": "A persistent equipment problem was really ancient radiation.",
+  "sources": [
+    "https://www.nokia.com/bell-labs/about/history/innovation-stories/confirming-big-bang/",
+    "https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background"
+  ],
+  "fact_notes": "Measurements began in 1964; publication in 1965. CMB is cooled radiation from the early universe, not the literal sound of the Big Bang.",
+  "music_prompt": "Whimsical woodwinds, faint brushed percussion, expanding luminous strings.",
+  "scenes": [
+    {
+      "label": "An annoying hiss",
+      "props": [
+        "dish",
+        "wave"
+      ],
+      "motion": "pulse",
+      "vo": "What do pigeon droppings have to do with the Big Bang? In nineteen sixty-four, two Bell Labs researchers couldn't get rid of a mysterious radio hiss.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "An annoying hiss. Engraved paper cutouts: dish and wave. A mechanical crank makes the second paper piece expand and contract gently. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Check everything",
+      "props": [
+        "dish",
+        "radio"
+      ],
+      "motion": "scan",
+      "vo": "Arno Penzias and Robert Wilson checked their giant horn antenna and their equipment. The unwanted signal seemed to come from every direction in the sky.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Check everything. Engraved paper cutouts: dish and radio. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Blame the pigeons",
+      "props": [
+        "bird",
+        "dish"
+      ],
+      "motion": "slide",
+      "vo": "They even discovered pigeons living inside the antenna, removed them, and cleaned up the mess. But the signal didn't go away.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Blame the pigeons. Engraved paper cutouts: bird and dish. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The missing prediction",
+      "props": [
+        "wave",
+        "globe"
+      ],
+      "motion": "flip",
+      "vo": "Meanwhile, physicists at Princeton were looking for faint radiation left over from the hot early universe. The annoying noise was exactly the kind of signal they expected.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "The missing prediction. Engraved paper cutouts: wave and globe. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The oldest light",
+      "props": [
+        "stars",
+        "wave"
+      ],
+      "motion": "pulse",
+      "vo": "As the universe expanded, that ancient light stretched into microwaves. Penzias and Wilson had discovered the cosmic microwave background, powerful evidence for the Big Bang.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "The oldest light. Engraved paper cutouts: stars and wave. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A Nobel-worthy nuisance",
+      "props": [
+        "dish",
+        "medal"
+      ],
+      "motion": "rise",
+      "vo": "The discovery earned them a Nobel Prize in nineteen seventy-eight. Sometimes the noise isn't hiding the answer. Sometimes the noise is the answer.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "A Nobel-worthy nuisance. Engraved paper cutouts: dish and medal. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

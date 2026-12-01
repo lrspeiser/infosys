@@ -1,0 +1,99 @@
+{
+  "id": 18,
+  "slug": "guinness-records",
+  "title": "THE ARGUMENT BOOK",
+  "category": "Business & culture",
+  "hook": "An argument about birds inspired a record book",
+  "twist": "Turn a recurring social disagreement into a valuable reference product.",
+  "sources": [
+    "https://www.guinnessworldrecords.com/about-us/our-story",
+    "https://kids.guinnessworldrecords.com/news/2026/4/the-story-of-guinness-world-records-how-did-it-start-how-many-records-exist-and-more"
+  ],
+  "fact_notes": "Early 1950s argument; book commissioned in 1954 and published 1955. Avoid saying the disputed bird was definitively the fastest.",
+  "music_prompt": "Playful pub-like acoustic instrumentation without vocals, page-turn rhythm.",
+  "scenes": [
+    {
+      "label": "Which bird wins?",
+      "props": [
+        "bird",
+        "clock"
+      ],
+      "motion": "orbit",
+      "vo": "The Guinness Book of Records began with an argument over a bird. In the early nineteen fifties, Guinness Brewery managing director Hugh Beaver attended a shooting party in Ireland.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "Which bird wins?. Engraved paper cutouts: bird and clock. A brass circular track and a paper clip guide the second piece around the first. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "Nobody knows",
+      "props": [
+        "bird",
+        "book"
+      ],
+      "motion": "flip",
+      "vo": "The guests argued over which European game bird was fastest. They couldn't settle the disagreement, even after searching through available reference books.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "Nobody knows. Engraved paper cutouts: bird and book. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "An everyday argument",
+      "props": [
+        "cup",
+        "book"
+      ],
+      "motion": "slide",
+      "vo": "Beaver realized similar debates happened in pubs all the time. What if Guinness gave people a book of thoroughly checked facts to settle them?",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "An everyday argument. Engraved paper cutouts: cup and book. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The researchers",
+      "props": [
+        "person",
+        "book"
+      ],
+      "motion": "scan",
+      "vo": "He commissioned twins Norris and Ross McWhirter, experienced fact researchers, to compile the volume. The first Guinness Book of Records appeared in nineteen fifty-five.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "The researchers. Engraved paper cutouts: person and book. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "The idea takes off",
+      "props": [
+        "book",
+        "medal"
+      ],
+      "motion": "rise",
+      "vo": "People loved learning the biggest, fastest, tallest and strangest things in the world. A brewery promotion became an international publishing phenomenon.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "The idea takes off. Engraved paper cutouts: book and medal. Parallel-fold struts raise the second paper piece from the stage. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A question becomes a product",
+      "props": [
+        "bird",
+        "book"
+      ],
+      "motion": "rise",
+      "vo": "Guinness didn't set out to make people break records. It wanted to settle arguments. One unanswered question became a worldwide reference for extraordinary achievements.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "A question becomes a product. Engraved paper cutouts: bird and book. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}

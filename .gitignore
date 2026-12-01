@@ -10,3 +10,8 @@ videos/*/anim/*.wav
 __pycache__/
 *.pyc
 .DS_Store
+
+# Generated series artifacts (keep script and episode JSON tracked)
+/videos/*/anim/series-work/
+/videos/*/anim/music/score.mp3
+/videos/*/output/*-vertical*.mp4

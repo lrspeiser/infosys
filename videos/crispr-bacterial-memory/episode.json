@@ -1,0 +1,99 @@
+{
+  "id": 6,
+  "slug": "crispr-bacterial-memory",
+  "title": "THE BACTERIAL LIBRARY",
+  "category": "Biology",
+  "hook": "Bacteria kept a record of their attackers, inspiring gene editing",
+  "twist": "A natural immune memory becomes a programmable molecular tool.",
+  "sources": [
+    "https://www.nsf.gov/impacts/crispr",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847661/"
+  ],
+  "fact_notes": "Many researchers contributed, including Ishino, Mojica, Barrangou, Horvath, Charpentier and Doudna. This is a conceptual animation, not a laboratory protocol.",
+  "music_prompt": "Playful plucked strings, cellular rhythmic textures, gentle discovery theme.",
+  "scenes": [
+    {
+      "label": "A strange pattern",
+      "props": [
+        "dna",
+        "bacteria"
+      ],
+      "motion": "scan",
+      "vo": "One of the most powerful tools for editing DNA began with a strange pattern in bacteria. In nineteen eighty-seven, Japanese researchers reported mysterious repeated sequences.",
+      "scene": 1,
+      "target_seconds": 10,
+      "picture": "A strange pattern. Engraved paper cutouts: dna and bacteria. A slotted brass rail sweeps a red index mark across the illustration. Start with the tooled cover and a visible specimen, then tip open."
+    },
+    {
+      "label": "A genetic scrapbook",
+      "props": [
+        "dna",
+        "virus"
+      ],
+      "motion": "slide",
+      "vo": "Years later, Francisco Mojica and other scientists realized that the pieces between the repeats matched genetic material from viruses that attack microbes.",
+      "scene": 2,
+      "target_seconds": 10,
+      "picture": "A genetic scrapbook. Engraved paper cutouts: dna and virus. A visible brass track and pull-tab carry the second piece toward the first. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Remember the enemy",
+      "props": [
+        "bacteria",
+        "virus"
+      ],
+      "motion": "pulse",
+      "vo": "Bacteria can store fragments of an invader's DNA. If a matching virus returns, the stored sequence helps guide the cell's defenses to recognize it.",
+      "scene": 3,
+      "target_seconds": 10,
+      "picture": "Remember the enemy. Engraved paper cutouts: bacteria and virus. A mechanical crank makes the second paper piece expand and contract gently. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Change the target",
+      "props": [
+        "dna",
+        "scissors"
+      ],
+      "motion": "flip",
+      "vo": "In twenty twelve, Emmanuelle Charpentier, Jennifer Doudna and colleagues showed that the Cas9 system could be programmed to cut a chosen DNA target.",
+      "scene": 4,
+      "target_seconds": 10,
+      "picture": "Change the target. Engraved paper cutouts: dna and scissors. A hinged paper panel pivots on a brass pin to reveal the second piece. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "A new tool",
+      "props": [
+        "scissors",
+        "dna"
+      ],
+      "motion": "scan",
+      "vo": "That turned an ancient bacterial defense into a powerful tool for genetic research, and eventually new treatments. Scientists could direct molecular scissors using a guide.",
+      "scene": 5,
+      "target_seconds": 10,
+      "picture": "A new tool. Engraved paper cutouts: scissors and dna. A slotted brass rail sweeps a red index mark across the illustration. Calendar leaf folds the previous spread and raises the next."
+    },
+    {
+      "label": "Nature's library",
+      "props": [
+        "bacteria",
+        "book"
+      ],
+      "motion": "rise",
+      "vo": "The bacteria weren't storing meaningless repetitions. They were keeping a record of past enemies. A tiny immune system had taught humans a new way to edit DNA.",
+      "scene": 6,
+      "target_seconds": 10,
+      "picture": "Nature's library. Engraved paper cutouts: bacteria and book. Parallel-fold struts raise the second paper piece from the stage. Fold the stage and return to the opening cover for the loop."
+    }
+  ],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "seconds": 60
+  },
+  "voice": {
+    "id": "rPZcDAY6w7P5W4oOXZYc",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15
+  }
+}
