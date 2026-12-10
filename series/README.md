@@ -1,6 +1,6 @@
 # Living Pop-Up Encyclopedia: 29 stories
 
-The original 29 numbered stories, six spreads each. [The Noise](../videos/cosmic-pigeons) and [The Wrong Flash](../videos/vela-starbursts) are complete. Episode 3, *The Echo Problem*, is next in the production order. The original GPS film remains the reference, and the [bonus 60-second GPS edition](../videos/sputnik-flip-60/script.md) sits outside the numbered series.
+The original 29 numbered stories, six spreads each. [The Noise](../videos/cosmic-pigeons), [The Wrong Flash](../videos/vela-starbursts) and [The Echo Problem](../videos/wifi-from-space) are complete. Episode 4, *The Computer That Fixed Itself*, is next in the production order. The original GPS film remains the reference, and the [bonus 60-second GPS edition](../videos/sputnik-flip-60/script.md) sits outside the numbered series.
 
 | # | Title | Hook | Script |
 |---|---|---|---|

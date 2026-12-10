@@ -7,25 +7,46 @@
 
 **Format:** vertical 1080 × 1920, 30 fps, 60 s. **Voice:** ElevenLabs `rPZcDAY6w7P5W4oOXZYc`, one unbroken read per spread. **Music direction:** Space-age plucked strings, overlapping echo textures, crisp modern resolution.
 
-**Narration:** 149 words. Target storyboard timing; actual scene durations follow the measured voice.
-
-**Pictures:** not designed yet. Each row names the beat only. Before drawing, rewrite every row as a pop-up world (backdrop, floor entry, the objects cut to shape at back, middle and front, hanging pieces, and a mechanism for each beat fired on its word), as in [episode 1](../cosmic-pigeons/script.md) and [HOW_TO_MAKE_A_VIDEO.md](../../HOW_TO_MAKE_A_VIDEO.md) section 3.
+**Narration:** 150 words. Actual scene durations follow the measured voice.
 
 | # | Target time | Narration (VO) | Picture |
 |---|---|---|---|
-| 1 | 0:00–0:10 | What does the search for exploding black holes have to do with the Wi-Fi in your house? The connection is a problem of distorted radio signals. | A search in space. Hand-coloured paper cutouts of dish and stars. A red index marker travels along a visible rail. The tooled cover tips open. |
-| 2 | 0:10–0:20 | In the nineteen seventies, radio astronomer John O'Sullivan worked on techniques for finding faint, brief signals that might come from tiny exploding black holes. | Untangle faint signals. Hand-coloured paper cutouts of dish and wave. A visible crank moves a paper signal. A calendar leaf turns to reveal the next spread. |
-| 3 | 0:20–0:30 | Years later, O'Sullivan's team at Australia's CSIRO tackled high-speed wireless networking. Radio signals bounce off walls and objects, reaching the receiver by different paths. | Echoes in a room. Hand-coloured paper cutouts of house and wave. A brass track and pull-tab move the second paper piece. A calendar leaf turns to reveal the next spread. |
-| 4 | 0:30–0:40 | Those delayed copies interfere with each other, like overlapping echoes. The team applied related signal-processing mathematics to split and recover the transmitted data. | Many paths, one message. Hand-coloured paper cutouts of wave and bits. A hinged paper panel turns to reveal the second piece. A calendar leaf turns to reveal the next spread. |
-| 5 | 0:40–0:50 | The researchers demonstrated high-speed wireless networking in the nineteen nineties. Their key technique was patented, becoming part of the technology behind modern Wi-Fi standards. | A wireless breakthrough. Hand-coloured paper cutouts of chip and computer. A red index marker travels along a visible rail. A calendar leaf turns to reveal the next spread. |
-| 6 | 0:50–1:00 | Many engineers helped create Wi-Fi. But one crucial advance grew from a surprising connection: the mathematics of distant cosmic signals could also help computers communicate across a room. | Space meets your living room. Hand-coloured paper cutouts of dish and phone. Parallel-fold struts raise a second paper piece from the stage. Fold the stage and return to the opening cover. |
+| 1 | 0:00–0:10 | What could an exploding black hole have to do with the Wi-Fi in your house? The connection starts with a problem you can't hear. | A paper antenna peeks from the burgundy cover on a sliding tab. The book opens onto an inked night sky and ridges folded up at two depths. A large mesh dish rises on a paper truss. A dark disk with a copper ring hangs above it on wires, and a little illustration of a radio pulse travels down a brass rail toward the dish on “connection.” |
+| 2 | 0:10–0:20 | While searching for radio flashes from tiny black holes, John O'Sullivan had an idea. A chip could quickly do the Fourier math that sorts signals by frequency. | A second dish rises on a braced ridge under a 1970s banner. O’Sullivan stands by an amber oscilloscope and its revolving drum. On “idea,” a little brass circuit board rises along a wire. On “Fourier,” its rails fan a single trace into three colored waves, each showing a different frequency. |
+| 3 | 0:20–0:30 | His team built a Fourier chip at Australia's CSIRO. Then they turned to indoor wireless, where signals bounce off walls and arrive as echoes. | The same brass circuit board swings down into the next paper world on “chip,” with the three colored traces still attached. The cutaway room rises behind it. On “bounce,” a red paper pulse and its copies ride the direct track and two longer tracks to the laptop, passing hinged reflection points along the way. |
+| 4 | 0:30–0:40 | They spread the data across many frequencies so each stream could run slower, giving echoes time to fade. Fourier math let the receiver separate those streams. | An engraved workshop backs a bench with the Fourier chip, a gear and a punched belt. The clockwork moves a delayed pulse over the next one. On “frequencies,” three pivoted brass arms pull the traces apart. Their time slots extend on sliders at “slower.” The chip lights on “Fourier” as the receiver separates the streams. |
+| 5 | 0:40–0:50 | Their wireless design received a U.S. patent in nineteen ninety-six. It helped lay the groundwork for faster Wi-Fi alongside work by engineers around the world. | A printed lab window and racks give way to a raised 1990s test bench. A patent sheet on brass rings drops into position on “patent,” with the year embossed at its lower corner. On “faster,” a small punched strip moves along a path between a circuit board and a period computer and the green display wakes up. |
+| 6 | 0:50–1:00 | They went looking for tiny flashes from outer space. Years later, some of the same mathematics helped computers hear each other across a room. | A vignetting backdrop moves from engraved stars to lamplit wallpaper. A tiny wire-hung dish recalls the opening. A router and laptop rise beside paper furniture, and the simple radio track now carries packets across the room. The screen swings up on a hinge on “computers.” The book folds back to the opening cover. |
 
 ### Fact notes
-John O'Sullivan and colleagues applied related signal-processing ideas to multipath wireless networking at CSIRO. Their team patented a key WLAN technique in 1996; Wi-Fi standards and technologies were developed by many organizations.
+
+The black-hole illustration represents the target of the search. The 1978 study reported limits on brief bursts. O’Sullivan recalled that working with those signals led him to think about faster processing in dedicated Fourier hardware. His team and an Australian chip manufacturer built an FFT chip by 1988. The later CSIRO wireless design combined parallel frequency channels, longer symbols and additional error-control techniques. The animation traces the mathematical connection between the two projects. Graham Daniels, Terry Percival, Diet Ostry and John Deane developed the wireless design with O’Sullivan. The U.S. patent issued in 1996. Later Wi-Fi standards drew on work by many groups.
 
 ### Sources
-- https://www.nma.gov.au/defining-moments/resources/wi-fi
-- https://australian.museum/publications/200-treasures/100-people/csiro-wlan-team/
+
+- [O’Sullivan and colleagues’ 1978 radio-burst study](https://www.nature.com/articles/276590a0)
+- [O’Sullivan’s account of the hardware idea and the later wireless work](https://link.epo.org/web/osullivan_en.pdf)
+- [CSIRO’s history of its wireless LAN research](https://www.csiro.au/en/research/technology-space/it/Wireless-LAN)
+- [U.S. patent 5,487,069](https://patents.google.com/patent/US5487069A/en)
+- [Federal Circuit account of the multipath problem and the proposed solution](https://www.cafc.uscourts.gov/opinions-orders/07-1449.pdf)
+- [European Patent Office profile of the five inventors](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/john-o-sullivan-graham-daniels-terence)
+
+### Music
+
+Warm acoustic chamber ensemble with gently echoed plucked strings, soft woodwind and celesta. A searching motif becomes overlapping plucks, then resolves into three clear parallel voices.
+
+The recorded narration timed the film at 53.35 seconds. Four instrumental takes were generated at that length with ElevenLabs Music v2.5. `tools/music_check.py` chose take 1. Its level was balanced across the six spreads and the score was saved locally as `anim/music/score.mp3`.
+
+The brief called for acoustic chamber music around 94 bpm, with pizzicato viola and cello, clarinet, celesta, harp and brushed percussion.
+
+- **0.0–7.3 s** — Start with a sparse two-note plucked motif and a clarinet answer.
+- **7.3–16.9 s** — Add celesta and quiet percussion, then brighten the motif as the chip appears.
+- **16.9–25.6 s** — Stagger the woodwind and brushed percussion so the phrases echo one another.
+- **25.6–34.9 s** — Separate the echoes into three interlocking lines of harp, clarinet and pizzicato.
+- **34.9–43.3 s** — Bring the parts together over lightly bowed strings.
+- **43.3–51.7 s** — Bring back the opening melody and lead it into a settled chord.
+- **51.7–53.35 s** — Carry the final chord through the closing with a short acoustic tail.
 
 ### Review gates
-1. Approve script and still; 2. approve scene one with sound; 3. approve whole film. See [series production guide](../../SERIES_PRODUCTION.md).
+
+Review the script and silent draft, then the opening with sound, then the complete film. See the [series production guide](../../SERIES_PRODUCTION.md).
